@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kulturko//event-aggregator//SL
+X-WR-CALNAME:Mali betnavski gozd — dogodki
+X-WR-TIMEZONE:Europe/Ljubljana
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:6ad23ca490f80eab@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261208T160000
+DTEND;TZID=Europe/Ljubljana:20261208T180000
+SUMMARY:Vilinski vrtiček ob ognju
+LOCATION:Mali betnavski gozd
+DESCRIPTION:Kaj cveti decembra? Na Doživljajskem igrišču bodo med drevesi pognale svetlobne rože iz odpadnih materialov in odprle svoj vilinski vrtiček. Ko bodo zažarele\, bo tudi zimski večer dobil svojo vilinsko podobo.\n\nPribližajte se ognjišču\, prisluhnite pravljici\, sladkali se bomo s penicami\, pečenimi na https://nd-mb.si/dogodek/vilinski-vrticek-ob-ognju/
+URL:https://nd-mb.si/dogodek/vilinski-vrticek-ob-ognju/
+END:VEVENT
+END:VCALENDAR

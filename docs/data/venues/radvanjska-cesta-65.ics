@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kulturko//event-aggregator//SL
+X-WR-CALNAME:Radvanjska cesta 65 — dogodki
+X-WR-TIMEZONE:Europe/Ljubljana
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:de9c34c04884045b@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261209T170000
+DTEND;TZID=Europe/Ljubljana:20261209T190000
+SUMMARY:Družinski film: Slovenske basni in druge zgodbe
+LOCATION:Radvanjska cesta 65
+DESCRIPTION:10 kratkih filmov\, Slovenija\, 2022–2026\, 42 minut\, v slovenskem jeziku\n\nPovabljeni v svet animiranih čudes\, ki jih v Mariboru že vrsto let izdelujejo otroci\, mladi in drugi zainteresirani. Nekaj smo jih ustvarili po literarnih predlogah slovenskih basni\, pesmi in drugih pravljic sveta. Ogledali si https://nd-mb.si/dogodek/druzinski-film-slovenske-basni-in-druge-zgodbe/
+URL:https://nd-mb.si/dogodek/druzinski-film-slovenske-basni-in-druge-zgodbe/
+END:VEVENT
+END:VCALENDAR

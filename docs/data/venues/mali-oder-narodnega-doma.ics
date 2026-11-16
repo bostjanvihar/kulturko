@@ -32,6 +32,15 @@ DESCRIPTION:Na tleh   je odrsko delo ustvarjalk\, sodelavk in dolgoletnih prijat
 URL:https://nd-mb.si/dogodek/na-tleh-2/
 END:VEVENT
 BEGIN:VEVENT
+UID:caa993791d6f4596@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261204T203000
+DTEND;TZID=Europe/Ljubljana:20261204T223000
+SUMMARY:Afro Gitano
+LOCATION:Mali oder Narodnega doma
+DESCRIPTION:Afro Gitano je nova\, izjemno vznemirljiva zasedba\, v kateri se na svojevrsten način prepletajo afriški ritmi\, balkanski melos in hiphop!\n\nV središču zasedbe je makedonski kitarist\, skladatelj in producent Toni Kitanovski\, glasbenik z izjemno širokim ustvarjalnim razponom\, ki sega od jazza do glasb https://nd-mb.si/dogodek/afro-gitano/
+URL:https://nd-mb.si/dogodek/afro-gitano/
+END:VEVENT
+BEGIN:VEVENT
 UID:b08cf33814de451a@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261205T200000
 DTEND;TZID=Europe/Ljubljana:20261205T220000
@@ -39,5 +48,32 @@ SUMMARY:30 let Foltin
 LOCATION:Mali oder Narodnega doma
 DESCRIPTION:Leta 2026 skupina Foltin praznuje 30 let ustvarjalnosti\, glasbene svobode in neprekinjenega dialoga z občinstvom. Ob tej posebni obletnici se vrača v Slovenijo z jubilejnim koncertom v okviru regionalne turneje 30 let Foltin.\n\nFoltin se po več letih vračajo v Maribor. Nastopili bodo v sklopu progr https://nd-mb.si/dogodek/30-let-foltin/
 URL:https://nd-mb.si/dogodek/30-let-foltin/
+END:VEVENT
+BEGIN:VEVENT
+UID:d6f959d9a433fc83@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270113T203000
+DTEND;TZID=Europe/Ljubljana:20270113T223000
+SUMMARY:Dejan Terzić Axiom
+LOCATION:Mali oder Narodnega doma
+DESCRIPTION:Dober jazzovski kvartet ni nujno tisti\, v katerem vsak glasbenik poskuša preglasiti druge\, temveč tisti\, v katerem štiri izrazite osebnosti ustvarijo nekaj\, česar nobena od njih sama ne bi mogla.\n\nV kvartetu Axiom to uspeva naravnost briljantno: v njem namreč igrajo tudi dva najpomembnejša in najb https://nd-mb.si/dogodek/dejan-terzic-axiom/
+URL:https://nd-mb.si/dogodek/dejan-terzic-axiom/
+END:VEVENT
+BEGIN:VEVENT
+UID:a3dcc6e210b56304@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270204T203000
+DTEND;TZID=Europe/Ljubljana:20270204T223000
+SUMMARY:Mats Gustafsson & Kimmo Pohjonen
+LOCATION:Mali oder Narodnega doma
+DESCRIPTION:Srečanje dveh gigantov sodobne glasbe! Njun nastop je bil načrtovan že za leto 2026\, a ga je preprečil edini snežni metež tiste zime. Ker gre za glasbeno druženje\, ki predstavlja eno najbolj presenetljivih in impozantnih glasbenih kombinacij zadnjih let\, prvotno načrtovani koncert pa je bil nemudoma https://nd-mb.si/dogodek/mats-gustafsson-kimmo-pohjonen-2/
+URL:https://nd-mb.si/dogodek/mats-gustafsson-kimmo-pohjonen-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:01eff25224f7bda2@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270313T203000
+DTEND;TZID=Europe/Ljubljana:20270313T223000
+SUMMARY:Igor Lumpert & Innertextures
+LOCATION:Mali oder Narodnega doma
+DESCRIPTION:Kot večino kreativnih podalpskih glasbenikov je tudi Igorja Lumperta pot iz rodnega Novega mesta sprva vodila na Brucknerjev konservatorij v Linzu\, nato pa se je leta 2000 zaradi pomanjkanja enakovrednih glasbenih partnerjev in priložnosti preselil v New York. Le dve leti kasneje je bil izbran za čl https://nd-mb.si/dogodek/igor-lumpert-innertextures/
+URL:https://nd-mb.si/dogodek/igor-lumpert-innertextures/
 END:VEVENT
 END:VCALENDAR

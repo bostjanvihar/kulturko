@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kulturko//event-aggregator//SL
+X-WR-CALNAME:Slomškov trg — dogodki
+X-WR-TIMEZONE:Europe/Ljubljana
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:8176025ca83b225a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261223T190000
+DTEND;TZID=Europe/Ljubljana:20261223T210000
+SUMMARY:Ana Mrzla Mariborska: Prometej
+LOCATION:Slomškov trg
+DESCRIPTION:Po grškem mitu je Prometej bogovom ukradel ogenj in ga podaril ljudem. Ta drzna kraja je postala navdih za predstavo\, v kateri ogenj nastopa kot sila nasprotij: ustvarja in uničuje\, razsvetljuje in požira\, ubogljivo sledi roki in se ji v hipu izmakne.\n\nIzvajalca z ognjenimi pripomočki upravljata t https://nd-mb.si/dogodek/ana-mrzla-mariborska-prometej/
+URL:https://nd-mb.si/dogodek/ana-mrzla-mariborska-prometej/
+END:VEVENT
+BEGIN:VEVENT
+UID:2b4df2643345dc4c@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261226T190000
+DTEND;TZID=Europe/Ljubljana:20261226T210000
+SUMMARY:Ana Mrzla Mariborska: Ščepec soli
+LOCATION:Slomškov trg
+DESCRIPTION:Tudi vam ob koncu dneva zmanjka energije za kar koli? Kar potrebujete\, je preverjen recept za uspešno soočanje z izzivi hitrega in zahtevnega življenjskega tempa\, katerega glavna sestavina je humor. Predstavila vam ga bo sodobna ženska\, katere prihod iz službe domov ne pomeni nič drugega kot nadalje https://nd-mb.si/dogodek/ana-mrzla-mariborska-scepec-soli/
+URL:https://nd-mb.si/dogodek/ana-mrzla-mariborska-scepec-soli/
+END:VEVENT
+BEGIN:VEVENT
+UID:5cd11c27069d6340@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261227T190000
+DTEND;TZID=Europe/Ljubljana:20261227T210000
+SUMMARY:Ana Mrzla Mariborska: Rokovnjači
+LOCATION:Slomškov trg
+DESCRIPTION:Roman  Rokovnjači  Jurčiča in Kersnika\, oživi v ulično-gledališkem mashupu KD Priden možic\, Čupakabre in Noreie. Silovit ognjeni kolaž s koncertom v živo in koreografijo razkriva zgodbo dezerterjev\, ki se uprejo vojni in plačajo ceno večnega pregnanstva.\n\n Rokovnjači \, roman\, ki ga je začel Jurčič https://nd-mb.si/dogodek/ana-mrzla-mariborska-rokovnjaci/
+URL:https://nd-mb.si/dogodek/ana-mrzla-mariborska-rokovnjaci/
+END:VEVENT
+END:VCALENDAR

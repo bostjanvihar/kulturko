@@ -5,96 +5,6 @@ X-WR-CALNAME:SNG Maribor — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:19eeb3ff82bb2bd7@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261102T180000
-DTEND;TZID=Europe/Ljubljana:20261102T200000
-SUMMARY:Boji in preobrazbe neke ženske
-LOCATION:SNG Maribor
-DESCRIPTION:Édouard Louis · Mali oder https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
-URL:https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
-END:VEVENT
-BEGIN:VEVENT
-UID:c3516764441bfce4@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261103T190000
-DTEND;TZID=Europe/Ljubljana:20261103T210000
-SUMMARY:Jutra v Dženinu
-LOCATION:SNG Maribor
-DESCRIPTION:Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa · Dvorana Frana Žižka https://www.sng-mb.si/event/jutra-v-dzeninu/
-URL:https://www.sng-mb.si/event/jutra-v-dzeninu/
-END:VEVENT
-BEGIN:VEVENT
-UID:f1feaee5e1eb3ca3@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261103T200000
-DTEND;TZID=Europe/Ljubljana:20261103T220000
-SUMMARY:Boji in preobrazbe neke ženske
-LOCATION:SNG Maribor
-DESCRIPTION:Édouard Louis · Mali oder https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
-URL:https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
-END:VEVENT
-BEGIN:VEVENT
-UID:bfc5f9f74a4b5053@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261104T190000
-DTEND;TZID=Europe/Ljubljana:20261104T210000
-SUMMARY:Oče\, Hči in Sveti Duh
-LOCATION:SNG Maribor
-DESCRIPTION:Mate Matišić · Dvorana Frana Žižka https://www.sng-mb.si/event/oce-hci-in-sveti-duh/
-URL:https://www.sng-mb.si/event/oce-hci-in-sveti-duh/
-END:VEVENT
-BEGIN:VEVENT
-UID:4157fff2891e050b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261105T180000
-DTEND;TZID=Europe/Ljubljana:20261105T200000
-SUMMARY:Jutra v Dženinu
-LOCATION:SNG Maribor
-DESCRIPTION:Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa · Dvorana Frana Žižka https://www.sng-mb.si/event/jutra-v-dzeninu/
-URL:https://www.sng-mb.si/event/jutra-v-dzeninu/
-END:VEVENT
-BEGIN:VEVENT
-UID:c0809501da6af312@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261106T190000
-DTEND;TZID=Europe/Ljubljana:20261106T210000
-SUMMARY:Jutra v Dženinu
-LOCATION:SNG Maribor
-DESCRIPTION:Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa · Dvorana Frana Žižka https://www.sng-mb.si/event/jutra-v-dzeninu/
-URL:https://www.sng-mb.si/event/jutra-v-dzeninu/
-END:VEVENT
-BEGIN:VEVENT
-UID:346b95e608b34091@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261106T193000
-DTEND;TZID=Europe/Ljubljana:20261106T213000
-SUMMARY:Bajadera
-LOCATION:SNG Maribor
-DESCRIPTION:Ludwig Minkus · Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/bajadera/
-URL:https://www.sng-mb.si/event/bajadera/
-END:VEVENT
-BEGIN:VEVENT
-UID:a447002bc3187b0f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261107T200000
-DTEND;TZID=Europe/Ljubljana:20261107T220000
-SUMMARY:Usje se je dalu
-LOCATION:SNG Maribor
-DESCRIPTION:Tereza Gregorič\, Borut Petrović\, Jakob Šfiligoj · Dvorana Frana Žižka https://www.sng-mb.si/event/usje-se-je-dalu/
-URL:https://www.sng-mb.si/event/usje-se-je-dalu/
-END:VEVENT
-BEGIN:VEVENT
-UID:9e95f86fdca1eea9@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261107T200000
-DTEND;TZID=Europe/Ljubljana:20261107T220000
-SUMMARY:Immaculata
-LOCATION:SNG Maribor
-DESCRIPTION:Kazalište Marina Držića\, Dubrovnik\, Hrvaška https://www.sng-mb.si/event/immaculata/
-URL:https://www.sng-mb.si/event/immaculata/
-END:VEVENT
-BEGIN:VEVENT
-UID:bbb5637cbcf973aa@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261108T170000
-DTEND;TZID=Europe/Ljubljana:20261108T190000
-SUMMARY:Bajadera
-LOCATION:SNG Maribor
-DESCRIPTION:Ludwig Minkus · Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/bajadera/
-URL:https://www.sng-mb.si/event/bajadera/
-END:VEVENT
-BEGIN:VEVENT
 UID:5fbd368954db024a@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261110T100000
 DTEND;TZID=Europe/Ljubljana:20261110T120000
@@ -347,15 +257,6 @@ DESCRIPTION:Johann Strauss ml. · Dvorana Ondine Otta Klasinc https://www.sng-mb
 URL:https://www.sng-mb.si/event/netopir-3/
 END:VEVENT
 BEGIN:VEVENT
-UID:e7328a03517db444@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261130T200000
-DTEND;TZID=Europe/Ljubljana:20261130T220000
-SUMMARY:Kakšno ime pa je to?!
-LOCATION:SNG Maribor
-DESCRIPTION:Matthieu Delaporte\, Alexandre de La Patellière · Dvorana Frana Žižka https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
-URL:https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
-END:VEVENT
-BEGIN:VEVENT
 UID:56b06130aef8f09f@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261130T200000
 DTEND;TZID=Europe/Ljubljana:20261130T220000
@@ -363,6 +264,15 @@ SUMMARY:Boji in preobrazbe neke ženske
 LOCATION:SNG Maribor
 DESCRIPTION:Édouard Louis · Mali oder https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
 URL:https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
+END:VEVENT
+BEGIN:VEVENT
+UID:e7328a03517db444@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261130T200000
+DTEND;TZID=Europe/Ljubljana:20261130T220000
+SUMMARY:Kakšno ime pa je to?!
+LOCATION:SNG Maribor
+DESCRIPTION:Matthieu Delaporte\, Alexandre de La Patellière · Dvorana Frana Žižka https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
+URL:https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
 END:VEVENT
 BEGIN:VEVENT
 UID:18db271ea4c85f55@kulturko
@@ -374,15 +284,6 @@ DESCRIPTION:Johann Strauss ml. · Dvorana Ondine Otta Klasinc https://www.sng-mb
 URL:https://www.sng-mb.si/event/netopir-3/
 END:VEVENT
 BEGIN:VEVENT
-UID:8fc8b73cdd660cbb@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261201T200000
-DTEND;TZID=Europe/Ljubljana:20261201T220000
-SUMMARY:Boji in preobrazbe neke ženske
-LOCATION:SNG Maribor
-DESCRIPTION:Édouard Louis · Mali oder https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
-URL:https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
-END:VEVENT
-BEGIN:VEVENT
 UID:9fd41e0c07f60314@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261201T200000
 DTEND;TZID=Europe/Ljubljana:20261201T220000
@@ -390,6 +291,15 @@ SUMMARY:Kakšno ime pa je to?!
 LOCATION:SNG Maribor
 DESCRIPTION:Matthieu Delaporte\, Alexandre de La Patellière · Dvorana Frana Žižka https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
 URL:https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
+END:VEVENT
+BEGIN:VEVENT
+UID:8fc8b73cdd660cbb@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261201T200000
+DTEND;TZID=Europe/Ljubljana:20261201T220000
+SUMMARY:Boji in preobrazbe neke ženske
+LOCATION:SNG Maribor
+DESCRIPTION:Édouard Louis · Mali oder https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
+URL:https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
 END:VEVENT
 BEGIN:VEVENT
 UID:4b95037e4964c0da@kulturko
@@ -473,6 +383,15 @@ DESCRIPTION:Ken Ludwig · Dvorana Frana Žižka https://www.sng-mb.si/event/kje-
 URL:https://www.sng-mb.si/event/kje-je-primadona/
 END:VEVENT
 BEGIN:VEVENT
+UID:3edb0eab3f2ca2fd@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261209T193000
+DTEND;TZID=Europe/Ljubljana:20261209T213000
+SUMMARY:Koncert Toti big band
+LOCATION:SNG Maribor
+DESCRIPTION:Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/koncert-toti-big-band/
+URL:https://www.sng-mb.si/event/koncert-toti-big-band/
+END:VEVENT
+BEGIN:VEVENT
 UID:7fdc6c8555a14da2@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261209T200000
 DTEND;TZID=Europe/Ljubljana:20261209T220000
@@ -516,6 +435,15 @@ SUMMARY:Antonton
 LOCATION:SNG Maribor
 DESCRIPTION:Grigor Vitez · Dvorana Frana Žižka https://www.sng-mb.si/event/antonton/
 URL:https://www.sng-mb.si/event/antonton/
+END:VEVENT
+BEGIN:VEVENT
+UID:e7d5b2a6dba0d04f@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261214T190000
+DTEND;TZID=Europe/Ljubljana:20261214T210000
+SUMMARY:Jutra v Dženinu
+LOCATION:SNG Maribor
+DESCRIPTION:Žiga Divjak in Gregor Zorc po romanu Susan Abulhawa · Dvorana Frana Žižka https://www.sng-mb.si/event/jutra-v-dzeninu/
+URL:https://www.sng-mb.si/event/jutra-v-dzeninu/
 END:VEVENT
 BEGIN:VEVENT
 UID:20c87b2d7d6608b3@kulturko

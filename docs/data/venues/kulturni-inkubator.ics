@@ -14,31 +14,22 @@ DESCRIPTION: https://mkc.si/koledar/2026/11/10/razstava-nova-krila
 URL:https://mkc.si/koledar/2026/11/10/razstava-nova-krila
 END:VEVENT
 BEGIN:VEVENT
-UID:0edb2699cd7ef17e@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261112T190000
-DTEND;TZID=Europe/Ljubljana:20261112T210000
-SUMMARY:Stand up večer: Skrajno resno
+UID:52abd50a33049a2b@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261115T100000
+DTEND;TZID=Europe/Ljubljana:20261220T100000
+SUMMARY:Kreativni val v Kulturnem inkubatorju
 LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/11/12/stand-up-vecer-skrajno-resno
-URL:https://mkc.si/koledar/2026/11/12/stand-up-vecer-skrajno-resno
+DESCRIPTION: https://mkc.si/koledar/2026/11/15/kreativni-val-v-kulturnem-inkubatorju
+URL:https://mkc.si/koledar/2026/11/15/kreativni-val-v-kulturnem-inkubatorju
 END:VEVENT
 BEGIN:VEVENT
-UID:1b1372faab390553@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261113T200000
-DTEND;TZID=Europe/Ljubljana:20261113T220000
-SUMMARY:Rock 'ma mlade 2026 #2: Fallen Division
+UID:7ebdb356dc9e7d28@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261124T140000
+DTEND;TZID=Europe/Ljubljana:20261125T160000
+SUMMARY:[DELAVNICA] Izdelovanje prazničnih okraskov
 LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/11/13/rock-ma-mlade-2026-fallen-division
-URL:https://mkc.si/koledar/2026/11/13/rock-ma-mlade-2026-fallen-division
-END:VEVENT
-BEGIN:VEVENT
-UID:90cc315f3ad3ffa6@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T140000
-DTEND;TZID=Europe/Ljubljana:20261114T180000
-SUMMARY:Delavnica odrske tehnike: zvok in osvetlitev
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/11/14/delavnica-odrske-tehnike-zvok-in-osvetlitev
-URL:https://mkc.si/koledar/2026/11/14/delavnica-odrske-tehnike-zvok-in-osvetlitev
+DESCRIPTION: https://mkc.si/koledar/2026/11/24/delavnica-izdelovanje-praznicnih-okraskov
+URL:https://mkc.si/koledar/2026/11/24/delavnica-izdelovanje-praznicnih-okraskov
 END:VEVENT
 BEGIN:VEVENT
 UID:9f6b3ea581885c4b@kulturko
@@ -66,6 +57,15 @@ SUMMARY:Jazz 'ma mlade 2026 #4: Standards Quartet Vol.2
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2026/11/27/jazz-ma-mlade-2026-standards-quartet
 URL:https://mkc.si/koledar/2026/11/27/jazz-ma-mlade-2026-standards-quartet
+END:VEVENT
+BEGIN:VEVENT
+UID:d79e0f2afb08404d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261201T120000
+DTEND;TZID=Europe/Ljubljana:20261204T180000
+SUMMARY:Muzej spolno prenosljivih okužb
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2026/12/1/muzej-spolno-prenosljivih-okub
+URL:https://mkc.si/koledar/2026/12/1/muzej-spolno-prenosljivih-okub
 END:VEVENT
 BEGIN:VEVENT
 UID:4001dd4926935921@kulturko
@@ -102,5 +102,95 @@ SUMMARY:Rock 'ma mlade 2026 #3: Štala
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2026/12/11/rock-ma-mlade-2026-stala
 URL:https://mkc.si/koledar/2026/12/11/rock-ma-mlade-2026-stala
+END:VEVENT
+BEGIN:VEVENT
+UID:7e6857c5b035574e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270120T170000
+DTEND;TZID=Europe/Ljubljana:20270120T200000
+SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/1/20/amulet-d20-druzenja-kjer-fantazija-ozivi
+URL:https://mkc.si/koledar/2027/1/20/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:6249890d98afaef6@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270217T170000
+DTEND;TZID=Europe/Ljubljana:20270217T200000
+SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/2/17/amulet-d20-druzenja-kjer-fantazija-ozivi
+URL:https://mkc.si/koledar/2027/2/17/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:3ec35b967f0ed77d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270317T170000
+DTEND;TZID=Europe/Ljubljana:20270317T200000
+SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/3/17/amulet-d20-druzenja-kjer-fantazija-ozivi
+URL:https://mkc.si/koledar/2027/3/17/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:088651206efbff9d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270421T170000
+DTEND;TZID=Europe/Ljubljana:20270421T200000
+SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/4/21/amulet-d20-druzenja-kjer-fantazija-ozivi
+URL:https://mkc.si/koledar/2027/4/21/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:0ee7078a1885412a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270519T170000
+DTEND;TZID=Europe/Ljubljana:20270519T200000
+SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/5/19/amulet-d20-druzenja-kjer-fantazija-ozivi
+URL:https://mkc.si/koledar/2027/5/19/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:6a58327d10de7e89@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270616T170000
+DTEND;TZID=Europe/Ljubljana:20270616T200000
+SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/6/16/amulet-d20-druzenja-kjer-fantazija-ozivi
+URL:https://mkc.si/koledar/2027/6/16/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:7c1d179eb330405e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270721T170000
+DTEND;TZID=Europe/Ljubljana:20270721T200000
+SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/7/21/amulet-d20-druzenja-kjer-fantazija-ozivi
+URL:https://mkc.si/koledar/2027/7/21/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:d9a3516cf177bf25@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270818T170000
+DTEND;TZID=Europe/Ljubljana:20270818T200000
+SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/8/18/amulet-d20-druzenja-kjer-fantazija-ozivi
+URL:https://mkc.si/koledar/2027/8/18/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:5c8f2cd4cd7c14ba@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270915T170000
+DTEND;TZID=Europe/Ljubljana:20270915T200000
+SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/9/15/amulet-d20-druzenja-kjer-fantazija-ozivi
+URL:https://mkc.si/koledar/2027/9/15/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:7b880d48735d70f2@kulturko
+DTSTART;TZID=Europe/Ljubljana:20271020T170000
+DTEND;TZID=Europe/Ljubljana:20271020T200000
+SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/10/20/amulet-d20-druzenja-kjer-fantazija-ozivi
+URL:https://mkc.si/koledar/2027/10/20/amulet-d20-druzenja-kjer-fantazija-ozivi
 END:VEVENT
 END:VCALENDAR

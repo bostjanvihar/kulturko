@@ -5,24 +5,6 @@ X-WR-CALNAME:MC Pekarna — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:691faed6a00981a6@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261113T210000
-DTEND;TZID=Europe/Ljubljana:20261113T230000
-SUMMARY:VRAŽEVERJE na petek trinajstega
-LOCATION:MC Pekarna
-DESCRIPTION: https://www.pekarna.net/napovednik/vrazeverje-na-petek-trinajstega/
-URL:https://www.pekarna.net/napovednik/vrazeverje-na-petek-trinajstega/
-END:VEVENT
-BEGIN:VEVENT
-UID:b23ff6c4a5310f51@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T210000
-DTEND;TZID=Europe/Ljubljana:20261114T230000
-SUMMARY:RAGE AGAINST THE MACHINE + KORN tribute koncert
-LOCATION:MC Pekarna
-DESCRIPTION: https://www.pekarna.net/napovednik/rage-against-the-machine-korn-tribute-koncert/
-URL:https://www.pekarna.net/napovednik/rage-against-the-machine-korn-tribute-koncert/
-END:VEVENT
-BEGIN:VEVENT
 UID:e4161e49756df376@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261120T200000
 DTEND;TZID=Europe/Ljubljana:20261120T220000

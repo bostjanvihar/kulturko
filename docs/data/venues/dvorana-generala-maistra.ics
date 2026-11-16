@@ -5,57 +5,12 @@ X-WR-CALNAME:Dvorana generala Maistra — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:eea268b8051b436f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261102T193000
-DTEND;TZID=Europe/Ljubljana:20261102T213000
-SUMMARY:Sprehod skozi brezčasne šansone
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:Soroptimist International je mednarodno združenje poklicno uspešnih in družbeno aktivnih žensk\, ki si prizadevajo za izboljšanje človekovih pravic in položaja žensk po vsem svetu. Združuje več kot 62.000 članic v 106 državah.\n V duhu solidarnosti in dobrodelnosti združenje organizira koncert\, kater https://nd-mb.si/dogodek/sprehod-skozi-brezcasne-sansone/
-URL:https://nd-mb.si/dogodek/sprehod-skozi-brezcasne-sansone/
-END:VEVENT
-BEGIN:VEVENT
-UID:83acffb31daa0f64@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261104T200000
-DTEND;TZID=Europe/Ljubljana:20261104T220000
-SUMMARY:Črnogorec v postelji – Peđa Šuškavčević
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Črnogorsko kulturno društvo ''KOMOVI'' Maribor \n\n \n\nČrnogorec v postelji je komedija\, ki spregovori o vseh življenjskih obdobjih\, še posebej duhovito pa o vsakdanjih težavah povsem običajnega črnog https://nd-mb.si/dogodek/crnogorec-v-postelji-peda-suskavcevic/
-URL:https://nd-mb.si/dogodek/crnogorec-v-postelji-peda-suskavcevic/
-END:VEVENT
-BEGIN:VEVENT
-UID:8d99589ad76dff0e@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261105T200000
-DTEND;TZID=Europe/Ljubljana:20261105T220000
-SUMMARY:Jaz sem najboljši fotr na svetu
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Tukaj in zdaj d.o.o. \n\n \n\n PET FOTROV\, TISOČ IDEJ O VZGOJI\, NIČ POJMA \n\nPravijo\, da so očetje najpomembnejši izmed manj pomembnih članov vsake družine. So zlati prinašalci nakupovalnih vrečk\, čas https://nd-mb.si/dogodek/jaz-sem-najboljsi-fotr-na-svetu/
-URL:https://nd-mb.si/dogodek/jaz-sem-najboljsi-fotr-na-svetu/
-END:VEVENT
-BEGIN:VEVENT
-UID:e7fafcd3e14ecd50@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261110T200000
-DTEND;TZID=Europe/Ljubljana:20261110T220000
-SUMMARY:Tadej Toš: Resno? Ne se hecat!
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:Tadej Toš: Resno?!? Ne se hecat   \n  O življenju\, odnosih\, svetu\, ki postaja vedno bolj resen\, in človeku\, ki ga skuša preživeti z nekaj zdravega humorja.  \n  Ker vsega res ne gre jemati resno.  \n   Resno?!? Ne se hecat   \nVečer smeha\, dobre volje in stvari\, ki jih vsi živimo\, samo Toš jih pove  https://nd-mb.si/dogodek/tadej-tos-resno-ne-se-hecat/
-URL:https://nd-mb.si/dogodek/tadej-tos-resno-ne-se-hecat/
-END:VEVENT
-BEGIN:VEVENT
-UID:5952e892afa580d5@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261113T190000
-DTEND;TZID=Europe/Ljubljana:20261113T210000
-SUMMARY:Pridi gola!
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Špas teater \n\n \n\n Zgodba?\n Preprosta … vsaj na začetku. Mož načrtuje popoln vikend s svojo ljubico\, medtem ko ima žena načrtovan obisk pri mami. A načrti se začnejo podirati\, ker žena ostane doma  https://nd-mb.si/dogodek/pridi-gola-2/
-URL:https://nd-mb.si/dogodek/pridi-gola-2/
-END:VEVENT
-BEGIN:VEVENT
 UID:e339175693cc6fc6@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261115T110000
 DTEND;TZID=Europe/Ljubljana:20261115T130000
 SUMMARY:Kako je Mravljica postala Huda
 LOCATION:Dvorana generala Maistra
-DESCRIPTION:1. predstava abonmaja Kekec 2026/2027 \n\n \n\nRomana Krajnčan\, najbolj priljubljena slovenska ustvarjalka za otroke\, se vrača na oder z novo čarobno glasbeno pustolovščino!\n\nDružinski muzikal  Kako je Mravljica postala Huda  nas popelje v glasbeno vesolje zavozlanih pesmic. Da bi jih razvozlali\,  https://nd-mb.si/dogodek/kako-je-mravljica-postala-huda/
+DESCRIPTION:1. predstava Abonmaja Kekec 2026/2027 \n\n \n\nRomana Krajnčan\, najbolj priljubljena slovenska ustvarjalka za otroke\, se vrača na oder z novo čarobno glasbeno pustolovščino!\n\nDružinski muzikal  Kako je Mravljica postala Huda  nas popelje v glasbeno vesolje zavozlanih pesmic. Da bi jih razvozlali\,  https://nd-mb.si/dogodek/kako-je-mravljica-postala-huda/
 URL:https://nd-mb.si/dogodek/kako-je-mravljica-postala-huda/
 END:VEVENT
 BEGIN:VEVENT
@@ -64,7 +19,7 @@ DTSTART;TZID=Europe/Ljubljana:20261116T200000
 DTEND;TZID=Europe/Ljubljana:20261116T220000
 SUMMARY:Zadnja večerja
 LOCATION:Dvorana generala Maistra
-DESCRIPTION:Zadnja večerja je predstava o dveh čisto običajnih ljudeh\, ki se v enem samem popoldnevu znajdeta ujeta v vrtincu nesporazumov\, naključij in »dobronamernih« ljudi okoli sebe.\n\nGre za toplo\, igrivo in povsem odbito komedijo\, ki občinstvo drži v smehu od prve do zadnje replike.\n\nPredstava traja 1  https://nd-mb.si/dogodek/zadnja-vecerja/
+DESCRIPTION:1. predstava Abonmaja Komedja 2026/2027 \n\n \n\nZadnja večerja je predstava o dveh čisto običajnih ljudeh\, ki se v enem samem popoldnevu znajdeta ujeta v vrtincu nesporazumov\, naključij in »dobronamernih« ljudi okoli sebe.\n\nGre za toplo\, igrivo in povsem odbito komedijo\, ki občinstvo drži v smehu https://nd-mb.si/dogodek/zadnja-vecerja/
 URL:https://nd-mb.si/dogodek/zadnja-vecerja/
 END:VEVENT
 BEGIN:VEVENT
@@ -127,7 +82,7 @@ DTSTART;TZID=Europe/Ljubljana:20261204T200000
 DTEND;TZID=Europe/Ljubljana:20261204T220000
 SUMMARY:Žival si!
 LOCATION:Dvorana generala Maistra
-DESCRIPTION:Glavni junak Viskovitz v svojih različnih živalskih inkarnacijah preizprašuje svojo in našo identiteto\, smisel bivanja\, kaj človeka razlikuje od živali in kaj ga dela žival. Na svojem potovanju po živalskem kraljestvu neustavljivo išče ljubezen svojega življenja\, ki v vsaki epizodi nosi enako ime –  https://nd-mb.si/dogodek/zival-si/
+DESCRIPTION:2. predstava Abonmaja Komedja 2026/2027 \n\n \n\nGlavni junak Viskovitz v svojih različnih živalskih inkarnacijah preizprašuje svojo in našo identiteto\, smisel bivanja\, kaj človeka razlikuje od živali in kaj ga dela žival. Na svojem potovanju po živalskem kraljestvu neustavljivo išče ljubezen svojeg https://nd-mb.si/dogodek/zival-si/
 URL:https://nd-mb.si/dogodek/zival-si/
 END:VEVENT
 BEGIN:VEVENT
@@ -149,6 +104,24 @@ DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informa
 URL:https://nd-mb.si/dogodek/bozicna-sreca/
 END:VEVENT
 BEGIN:VEVENT
+UID:a9cc5a92b563d371@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261212T200000
+DTEND;TZID=Europe/Ljubljana:20261212T220000
+SUMMARY:Tadej Toš: Resno? Ne se hecat!
+LOCATION:Dvorana generala Maistra
+DESCRIPTION:Tadej Toš: Resno?!? Ne se hecat   \n  O življenju\, odnosih\, svetu\, ki postaja vedno bolj resen\, in človeku\, ki ga skuša preživeti z nekaj zdravega humorja.  \n  Ker vsega res ne gre jemati resno.  \n   Resno?!? Ne se hecat   \nVečer smeha\, dobre volje in stvari\, ki jih vsi živimo\, samo Toš jih pove  https://nd-mb.si/dogodek/tadej-tos-resno-ne-se-hecat/
+URL:https://nd-mb.si/dogodek/tadej-tos-resno-ne-se-hecat/
+END:VEVENT
+BEGIN:VEVENT
+UID:3c752690618a45a6@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261216T180000
+DTEND;TZID=Europe/Ljubljana:20261216T200000
+SUMMARY:Pridi gola!
+LOCATION:Dvorana generala Maistra
+DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Špas teater \n\n \n\n Zgodba?\n Preprosta … vsaj na začetku. Mož načrtuje popoln vikend s svojo ljubico\, medtem ko ima žena načrtovan obisk pri mami. A načrti se začnejo podirati\, ker žena ostane doma  https://nd-mb.si/dogodek/pridi-gola-2/
+URL:https://nd-mb.si/dogodek/pridi-gola-2/
+END:VEVENT
+BEGIN:VEVENT
 UID:48a1b9581aa4c33a@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261220T110000
 DTEND;TZID=Europe/Ljubljana:20261220T130000
@@ -163,7 +136,7 @@ DTSTART;TZID=Europe/Ljubljana:20270115T200000
 DTEND;TZID=Europe/Ljubljana:20270115T220000
 SUMMARY:PERICA 2.0 Pro Max
 LOCATION:Dvorana generala Maistra
-DESCRIPTION:V nov svet umetne inteligence smo že vstopili. Naše travnike kosijo avtonomni roboti\, naše poslovne zagate in domače naloge naših otrok rešuje ChatGPT. Kaj pa DeepSeek\, ste kaj domači z njim? Kaj pa Copilot\, Gemini\, Claude in Perplexity\, poznate? Veste\, kaj pomeni .ml?\n\nTežko dohajate\, kajne? Peri https://nd-mb.si/dogodek/perica-2-0-pro-max/
+DESCRIPTION:3. predstava Abonmaja Komedja 2026/2027 \n\n \n\nV nov svet umetne inteligence smo že vstopili. Naše travnike kosijo avtonomni roboti\, naše poslovne zagate in domače naloge naših otrok rešuje ChatGPT. Kaj pa DeepSeek\, ste kaj domači z njim? Kaj pa Copilot\, Gemini\, Claude in Perplexity\, poznate? Vest https://nd-mb.si/dogodek/perica-2-0-pro-max/
 URL:https://nd-mb.si/dogodek/perica-2-0-pro-max/
 END:VEVENT
 BEGIN:VEVENT
@@ -181,7 +154,7 @@ DTSTART;TZID=Europe/Ljubljana:20270118T200000
 DTEND;TZID=Europe/Ljubljana:20270118T220000
 SUMMARY:Pridi gola!
 LOCATION:Dvorana generala Maistra
-DESCRIPTION:Preprosta … vsaj na začetku. Mož načrtuje popoln vikend s svojo ljubico\, medtem ko ima žena načrtovan obisk pri mami. A načrti se začnejo podirati\, ker žena ostane doma – in to še ni vse! Na prizorišče pridejo še najboljši prijatelj\, Cordon bleu kuharica in kup nesporazumov\, ki sprožijo verižno reak https://nd-mb.si/dogodek/pridi-gola/
+DESCRIPTION:4. predstava Abonmaja Komedja 2026/2027 \n\n \n\nPreprosta … vsaj na začetku. Mož načrtuje popoln vikend s svojo ljubico\, medtem ko ima žena načrtovan obisk pri mami. A načrti se začnejo podirati\, ker žena ostane doma – in to še ni vse! Na prizorišče pridejo še najboljši prijatelj\, Cordon bleu kuhar https://nd-mb.si/dogodek/pridi-gola/
 URL:https://nd-mb.si/dogodek/pridi-gola/
 END:VEVENT
 BEGIN:VEVENT
@@ -217,7 +190,7 @@ DTSTART;TZID=Europe/Ljubljana:20270319T200000
 DTEND;TZID=Europe/Ljubljana:20270319T220000
 SUMMARY:Naključna smrt nekega anarhista
 LOCATION:Dvorana generala Maistra
-DESCRIPTION:Dario Fo velja za enega najpomembnejših komediografov 20. stoletja. Na gledališko pot se je podal skupaj s svojo soprogo Franco\, potomko stoletje stare potujoče gledališke družine Rame. Komedija  Naključna smrt nekega anarhista  temelji na resničnih dogodkih iz leta 1969\, povezanih z bombnim napadom https://nd-mb.si/dogodek/nakljucna-smrt-nekega-anarhista/
+DESCRIPTION:5. predstava Abonmaja Komedja 2026/2027 \n\n \n\nDario Fo velja za enega najpomembnejših komediografov 20. stoletja. Na gledališko pot se je podal skupaj s svojo soprogo Franco\, potomko stoletje stare potujoče gledališke družine Rame. Komedija  Naključna smrt nekega anarhista  temelji na resničnih d https://nd-mb.si/dogodek/nakljucna-smrt-nekega-anarhista/
 URL:https://nd-mb.si/dogodek/nakljucna-smrt-nekega-anarhista/
 END:VEVENT
 BEGIN:VEVENT
@@ -235,7 +208,7 @@ DTSTART;TZID=Europe/Ljubljana:20270416T200000
 DTEND;TZID=Europe/Ljubljana:20270416T220000
 SUMMARY:Kredit
 LOCATION:Dvorana generala Maistra
-DESCRIPTION:Ko banka stranki odreče kredit\, na videz preprosta zavrnitev razkrije veliko več kot finančno nemoč. Kredit je komedija o neusmiljenem svetu\, v katerem kapital ne določa le tega\, kaj si lahko privoščimo\, temveč tudi\, kako daleč smo pripravljeni iti\, ko nam sistem reče ne.     \n\n \n\n Pomembno: pre https://nd-mb.si/dogodek/jordi-galceran-kredit/
+DESCRIPTION:6. predstava Abonmaja Komedja 2026/2027 \n\n \n\nKo banka stranki odreče kredit\, na videz preprosta zavrnitev razkrije veliko več kot finančno nemoč. Kredit je komedija o neusmiljenem svetu\, v katerem kapital ne določa le tega\, kaj si lahko privoščimo\, temveč tudi\, kako daleč smo pripravljeni iti\, k https://nd-mb.si/dogodek/jordi-galceran-kredit/
 URL:https://nd-mb.si/dogodek/jordi-galceran-kredit/
 END:VEVENT
 END:VCALENDAR

@@ -23,6 +23,69 @@ DESCRIPTION: https://mkc.si/koledar/2027/1/27/testiranja-na-spolno-prenosljive-o
 URL:https://mkc.si/koledar/2027/1/27/testiranja-na-spolno-prenosljive-okuzbe-za-moske
 END:VEVENT
 BEGIN:VEVENT
+UID:b9a71ea7f70af336@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270224T170000
+DTEND;TZID=Europe/Ljubljana:20270224T190000
+SUMMARY:Testiranja na spolno prenosljive okužbe za moške\, ki imajo spolne odnose z moškimi
+LOCATION:MKC Maribor
+DESCRIPTION: https://mkc.si/koledar/2027/02/24/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+URL:https://mkc.si/koledar/2027/02/24/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+END:VEVENT
+BEGIN:VEVENT
+UID:889869ae4642d9b9@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270324T170000
+DTEND;TZID=Europe/Ljubljana:20270324T190000
+SUMMARY:Testiranja na spolno prenosljive okužbe za moške\, ki imajo spolne odnose z moškimi
+LOCATION:MKC Maribor
+DESCRIPTION: https://mkc.si/koledar/2027/03/24/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+URL:https://mkc.si/koledar/2027/03/24/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+END:VEVENT
+BEGIN:VEVENT
+UID:3a06d6eb42e6c1c0@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270428T170000
+DTEND;TZID=Europe/Ljubljana:20270428T190000
+SUMMARY:Testiranja na spolno prenosljive okužbe za moške\, ki imajo spolne odnose z moškimi
+LOCATION:MKC Maribor
+DESCRIPTION: https://mkc.si/koledar/2027/04/28/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+URL:https://mkc.si/koledar/2027/04/28/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+END:VEVENT
+BEGIN:VEVENT
+UID:48783e80793361cb@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270526T170000
+DTEND;TZID=Europe/Ljubljana:20270526T190000
+SUMMARY:Testiranja na spolno prenosljive okužbe za moške\, ki imajo spolne odnose z moškimi
+LOCATION:MKC Maribor
+DESCRIPTION: https://mkc.si/koledar/2027/05/26/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+URL:https://mkc.si/koledar/2027/05/26/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+END:VEVENT
+BEGIN:VEVENT
+UID:e8de872ab8ac5b5e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270630T170000
+DTEND;TZID=Europe/Ljubljana:20270630T190000
+SUMMARY:Testiranja na spolno prenosljive okužbe za moške\, ki imajo spolne odnose z moškimi
+LOCATION:MKC Maribor
+DESCRIPTION: https://mkc.si/koledar/2027/06/30/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+URL:https://mkc.si/koledar/2027/06/30/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+END:VEVENT
+BEGIN:VEVENT
+UID:712519e1f28ce24c@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270728T170000
+DTEND;TZID=Europe/Ljubljana:20270728T190000
+SUMMARY:Testiranja na spolno prenosljive okužbe za moške\, ki imajo spolne odnose z moškimi
+LOCATION:MKC Maribor
+DESCRIPTION: https://mkc.si/koledar/2027/07/28/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+URL:https://mkc.si/koledar/2027/07/28/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+END:VEVENT
+BEGIN:VEVENT
+UID:4c40e2178a36719d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270825T170000
+DTEND;TZID=Europe/Ljubljana:20270825T190000
+SUMMARY:Testiranja na spolno prenosljive okužbe za moške\, ki imajo spolne odnose z moškimi
+LOCATION:MKC Maribor
+DESCRIPTION: https://mkc.si/koledar/2027/08/25/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+URL:https://mkc.si/koledar/2027/08/25/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+END:VEVENT
+BEGIN:VEVENT
 UID:5267043d6763e5e4@kulturko
 DTSTART;TZID=Europe/Ljubljana:20270929T170000
 DTEND;TZID=Europe/Ljubljana:20270929T190000

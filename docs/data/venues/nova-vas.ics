@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kulturko//event-aggregator//SL
+X-WR-CALNAME:Nova vas — dogodki
+X-WR-TIMEZONE:Europe/Ljubljana
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:83b44c23d20aec03@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261214T170000
+DTEND;TZID=Europe/Ljubljana:20261214T190000
+SUMMARY:Maček Muri
+LOCATION:Nova vas
+DESCRIPTION:Zgodba o Mačku Muriju je nastala leta 1975\, zato je mačji junak Kajetana Koviča lani praznoval že 50 let. A leta mu očitno ne pridejo do živega: Muri ostaja enako živahen\, nagajiv in domač tudi novim generacijam otrok. V šolskem letu 2026/2027 je zaživel na odru Pravljičnega odra III. gimnazije Mari https://nd-mb.si/dogodek/macek-muri/
+URL:https://nd-mb.si/dogodek/macek-muri/
+END:VEVENT
+END:VCALENDAR

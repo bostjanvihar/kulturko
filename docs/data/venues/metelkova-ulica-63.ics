@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kulturko//event-aggregator//SL
+X-WR-CALNAME:Metelkova ulica 63 — dogodki
+X-WR-TIMEZONE:Europe/Ljubljana
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:1d35811fe9ebe0d2@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261207T170000
+DTEND;TZID=Europe/Ljubljana:20261207T190000
+SUMMARY:Zarja in skrivnost prazničnih lučk
+LOCATION:Metelkova ulica 63
+DESCRIPTION:Drobna vila Zarja\, ki s svojo čarobno paličico prižiga praznične lučke\, potrebuje vašo pomoč. Velika zlata zvezda na vrhu smreke namreč noče zasvetiti! Le kakšno skrivnost skriva? \n\n Pridružite se nam na pravljičnem popoldnevu\, kjer nam bo Petra ob slikah iz svojega malega lesenega gledališča – ka https://nd-mb.si/dogodek/zarja-in-skrivnost-praznicnih-luck-2/
+URL:https://nd-mb.si/dogodek/zarja-in-skrivnost-praznicnih-luck-2/
+END:VEVENT
+END:VCALENDAR

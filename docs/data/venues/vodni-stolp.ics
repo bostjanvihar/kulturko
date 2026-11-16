@@ -5,12 +5,12 @@ X-WR-CALNAME:Vodni stolp — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:b4b8bd34f6a8de86@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261022T100000
-DTEND;TZID=Europe/Ljubljana:20261022T120000
-SUMMARY:Med svetlobo in transcendenco
+UID:bda83a6c80e4493d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261226T153000
+DTEND;TZID=Europe/Ljubljana:20261226T173000
+SUMMARY:Dobri možje iz reke Drave
 LOCATION:Vodni stolp
-DESCRIPTION:Otvoritev razstave bo v četrtek\, 1. oktobra ob 19.30.\n Na otvoritvi razstave bosta nastopila sopranistka Nilda Luketič in pianist Matej Luketič. O razstavi bo spregovoril Mario Berdič. \n \n\n \n\nRazstava Zdravka Luketiča v Vodnem stolpu predstavlja izbor novejših del\, v katerih umetnik skozi simb https://nd-mb.si/dogodek/med-svetlobo-in-transcendenco/
-URL:https://nd-mb.si/dogodek/med-svetlobo-in-transcendenco/
+DESCRIPTION:V vsakem mestu živijo dobri možje\, le najti jih moramo znati. Radovedno moramo pokukati v vsak njegov kotiček\, tudi na najbolj nenavadna mesta. Pod gladino reke Drave\, recimo! Ne verjamete? Pridite! Dobimo se pri Vodnem stolpu\, kjer bodo iz ledeno mrzle reke na površje stopili možje toplih src. Z da https://nd-mb.si/dogodek/dobri-mozje-iz-reke-drave-3/
+URL:https://nd-mb.si/dogodek/dobri-mozje-iz-reke-drave-3/
 END:VEVENT
 END:VCALENDAR

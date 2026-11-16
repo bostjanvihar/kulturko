@@ -5,15 +5,6 @@ X-WR-CALNAME:Dvorana Union — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:316054516a027f82@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261106T193000
-DTEND;TZID=Europe/Ljubljana:20261106T213000
-SUMMARY:Filharmonični orkester iz Luksemburga
-LOCATION:Dvorana Union
-DESCRIPTION:1. koncert Orkestrskega cikla 2026/2027 \n\n \n\n  FILHARMONIČNI ORKESTER IZ LUKSEMBURGA\nMartin Rajna  \, dirigent\n  Kirill Gerstein  \, klavir    \n\n \n\n Claude Debussy:    Preludij k favnovemu popoldnevu\, L 86\n   Béla Bartók:    Koncert za klavir in orkester št. 3 v E-duru\, Sz. 119\n   ***\n  L https://nd-mb.si/dogodek/filharmonicni-orkester-iz-luksemburga/
-URL:https://nd-mb.si/dogodek/filharmonicni-orkester-iz-luksemburga/
-END:VEVENT
-BEGIN:VEVENT
 UID:8f99e42c6636d7df@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261109T180000
 DTEND;TZID=Europe/Ljubljana:20261109T200000
@@ -21,24 +12,6 @@ SUMMARY:Večer v živo: Sanela Peresciutti ex. Banović
 LOCATION:Dvorana Union
 DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Večer   \n\n\n \n Sanela Peresciutti (ex. Banović) ponovno prihaja med nas! Njena predavanja niso le predavanja. So večeri\, ki se dotaknejo srca. S toplino\, humorjem in iskrenostjo odpira pomembne živl https://nd-mb.si/dogodek/vecer-v-zivo-sanela-peresciutti-ex-banovic-2/
 URL:https://nd-mb.si/dogodek/vecer-v-zivo-sanela-peresciutti-ex-banovic-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:a6977c328154d0d5@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261113T180000
-DTEND;TZID=Europe/Ljubljana:20261113T200000
-SUMMARY:Candlelight: Predstavljamo Štiri letne čase Vivaldija in še več
-LOCATION:Dvorana Union
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Eventos Singulares Flander S.L.U.  \n\n \n\n Koncerti  Candlelight  prinašajo čarobnost veččutnega glasbenega doživetja v živo na osupljive lokacije\, ki jih mesto Mariboru ni videlo še nikoli. Prejmi v https://nd-mb.si/dogodek/candlelight-predstavljamo-stiri-letne-case-vivaldija-in-se-vec/
-URL:https://nd-mb.si/dogodek/candlelight-predstavljamo-stiri-letne-case-vivaldija-in-se-vec/
-END:VEVENT
-BEGIN:VEVENT
-UID:5743e7c8b760f671@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261113T203000
-DTEND;TZID=Europe/Ljubljana:20261113T223000
-SUMMARY:Candlelight: Coldplay in Imagine Dragons
-LOCATION:Dvorana Union
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Eventos Singulares Flander S.L.U.  \n\n \n\n Koncerti    Candlelight    prinašajo čarobnost veččutnega glasbenega doživetja v živo na osupljive lokacije\, ki jih mesto Mariboru ni videlo še nikoli. Prej https://nd-mb.si/dogodek/candlelight-coldplay-in-imagine-dragons/
-URL:https://nd-mb.si/dogodek/candlelight-coldplay-in-imagine-dragons/
 END:VEVENT
 BEGIN:VEVENT
 UID:f2e990d92c3f110a@kulturko
@@ -55,8 +28,17 @@ DTSTART;TZID=Europe/Ljubljana:20261118T193000
 DTEND;TZID=Europe/Ljubljana:20261118T213000
 SUMMARY:Mozart!
 LOCATION:Dvorana Union
-DESCRIPTION:2. koncert Komornega cikla 2026/2027 \n\n \n\n  Dejan Lazić  \, klavir  \n  Tom Owen  \, oboa\;   Tevž Kupljenik  \, oboa\;   Ognjen Popović  \, klarinet\;   Urška Zu  pan\, klarinet\;   Maximiliano Martín  \, basetni rog\;   Andraž Golob  \, basetni rog\;   Hanno Dönneweg  \, fagot\;   Eva Fritz  \, fagot\;   Boštj https://nd-mb.si/dogodek/mozart/
+DESCRIPTION:2. koncert Komornega cikla 2026/2027 \n\n \n\n  Dejan Lazić  \, klavir  \n  Tom Owen  \, oboa\;   Tevž Kupljenik  \, oboa\;   Ognjen Popović  \, klarinet\;   Urška   Zu   pan \, klarinet\;   Maximiliano Martín  \, basetni rog\;   Andraž Golob  \, basetni rog\;   Hanno Dönneweg  \, fagot\;   Eva Fritz  \, fagot\;   B https://nd-mb.si/dogodek/mozart/
 URL:https://nd-mb.si/dogodek/mozart/
+END:VEVENT
+BEGIN:VEVENT
+UID:d45276417b28d485@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261121T170000
+DTEND;TZID=Europe/Ljubljana:20261121T190000
+SUMMARY:Dobra žurka
+LOCATION:Dvorana Union
+DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja   KUD Pošta Maribor \n\n \n Šesti tradicionalni koncert Godbe veteranov Štajerske Ervina Hartmana pri KUD Pošta Maribor \n Glasbenice in glasbeniki veteranske godbe zagotavljajo\, da bo letošnji koncert  https://nd-mb.si/dogodek/dobra-zurka/
+URL:https://nd-mb.si/dogodek/dobra-zurka/
 END:VEVENT
 BEGIN:VEVENT
 UID:fdbeb699ba03c953@kulturko
@@ -66,6 +48,15 @@ SUMMARY:Piaz20lleky
 LOCATION:Dvorana Union
 DESCRIPTION:»Nedelja\, ko bi še sam Astor Piazzolla\, revolucionar tanga\, prišel tja dol. Na Minorite. In videl\, kaj je za časa življenja pognal.«\n(Jaša Lorenčič)  \n  Dvajset let že poganjamo. Ja\, že več kot polovico življenja igramo skupaj. Igramo\, se učimo\, pozabimo\, se spet spomnimo in vse skupaj nekako vedn https://nd-mb.si/dogodek/piazzolleky/
 URL:https://nd-mb.si/dogodek/piazzolleky/
+END:VEVENT
+BEGIN:VEVENT
+UID:0bbf6e8a9dc9a06e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261126T200000
+DTEND;TZID=Europe/Ljubljana:20261126T220000
+SUMMARY:Vivaldi glasba ob svečah
+LOCATION:Dvorana Union
+DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Slovaki Organizator - AZ Event Production SK S.R.O. \n\n \n\n Ne zamudite tega edinstvenega koncerta\,   na katerem bodo zazvenela nesmrtna klasična dela italijanskega skladatelja Antonia Vivaldija – Št https://nd-mb.si/dogodek/vivaldi-glasba-ob-svecah/
+URL:https://nd-mb.si/dogodek/vivaldi-glasba-ob-svecah/
 END:VEVENT
 BEGIN:VEVENT
 UID:af31644a353e19e9@kulturko
@@ -82,8 +73,17 @@ DTSTART;TZID=Europe/Ljubljana:20261203T193000
 DTEND;TZID=Europe/Ljubljana:20261203T213000
 SUMMARY:Beneški baročni orkester\, Andrea Marcon\, Chouchane Siranossian
 LOCATION:Dvorana Union
-DESCRIPTION:2. koncert Orkestrskega cikla 2026/2027\n \n\n \n\n  Beneški baročni orkester\n  Andrea Marcon  \, vodja\n  Chouchane Siranossian  \, violina  \n\n \n\n  DVOBOJ GODAL  \n\n Antonio Vivaldi:    Sinfonia v G-duru za godalni orkester in basso continuo\, RV 149\n   Antonio Vivaldi:    Koncert za dva violon https://nd-mb.si/dogodek/beneski-barocni-orkester/
+DESCRIPTION:2. koncert Orkestrskega cikla 2026/2027\n \n\n \n\n  Beneški baročni orkester\n  Andrea Marcon  \, vodja\n  Chouchane Siranossian  \, violina  \n\n \n\n  DVOBOJ GODAL  \n\n Antonio Vivaldi:    Sinfonia v G-duru za godalni orkester in basso continuo\, RV 149\n   Antonio Vivaldi:  Koncert za violončelo\,  https://nd-mb.si/dogodek/beneski-barocni-orkester/
 URL:https://nd-mb.si/dogodek/beneski-barocni-orkester/
+END:VEVENT
+BEGIN:VEVENT
+UID:4aae1cdfd578267c@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261211T180000
+DTEND;TZID=Europe/Ljubljana:20261211T200000
+SUMMARY:Candlelight: Predstavljamo Štiri letne čase Vivaldija in še več
+LOCATION:Dvorana Union
+DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Eventos Singulares Flander S.L.U.  \n\n \n\n Koncerti  Candlelight  prinašajo čarobnost veččutnega glasbenega doživetja v živo na osupljive lokacije\, ki jih mesto Mariboru ni videlo še nikoli. Prejmi v https://nd-mb.si/dogodek/candlelight-predstavljamo-stiri-letne-case-vivaldija-in-se-vec/
+URL:https://nd-mb.si/dogodek/candlelight-predstavljamo-stiri-letne-case-vivaldija-in-se-vec/
 END:VEVENT
 BEGIN:VEVENT
 UID:d326e3dc6c39ab4f@kulturko
@@ -93,6 +93,15 @@ SUMMARY:Candlelight: Queen vs. ABBA
 LOCATION:Dvorana Union
 DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Eventos Singulares Flander S.L.U.  \n\n \n\n Koncerti  Candlelight  prinašajo čarobnost veččutnega glasbenega doživetja v živo na osupljive lokacije\, ki jih mesto Mariboru ni videlo še nikoli. Prejmi v https://nd-mb.si/dogodek/candlelight-queen-vs-abba/
 URL:https://nd-mb.si/dogodek/candlelight-queen-vs-abba/
+END:VEVENT
+BEGIN:VEVENT
+UID:10f8be66c97bcf1a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270107T180000
+DTEND;TZID=Europe/Ljubljana:20270107T200000
+SUMMARY:Candlelight: Coldplay in Imagine Dragons
+LOCATION:Dvorana Union
+DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Eventos Singulares Flander S.L.U.  \n\n \n\n Koncerti    Candlelight    prinašajo čarobnost veččutnega glasbenega doživetja v živo na osupljive lokacije\, ki jih mesto Mariboru ni videlo še nikoli. Prej https://nd-mb.si/dogodek/candlelight-coldplay-in-imagine-dragons/
+URL:https://nd-mb.si/dogodek/candlelight-coldplay-in-imagine-dragons/
 END:VEVENT
 BEGIN:VEVENT
 UID:782144920679151b@kulturko

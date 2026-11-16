@@ -5,15 +5,6 @@ X-WR-CALNAME:Botanični vrt — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:5ca85edead0d4bbc@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261107T100000
-DTEND;TZID=Europe/Ljubljana:20261107T120000
-SUMMARY:Jesensko sajenje in zaščita vrtnic
-LOCATION:Botanični vrt
-DESCRIPTION: https://botanicnivrt.um.si/?ajde_events=jesensko-sajenje-in-zascita-vrtnic
-URL:https://botanicnivrt.um.si/?ajde_events=jesensko-sajenje-in-zascita-vrtnic
-END:VEVENT
-BEGIN:VEVENT
 UID:b237816f0b67231c@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261121T100000
 DTEND;TZID=Europe/Ljubljana:20261121T120000

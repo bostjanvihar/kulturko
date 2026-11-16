@@ -5,15 +5,6 @@ X-WR-CALNAME:Dvorana Tabor — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:18424e995dbadd7f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261106T200000
-DTEND;TZID=Europe/Ljubljana:20261106T220000
-SUMMARY:Jakov Jozinović
-LOCATION:Dvorana Tabor
-DESCRIPTION: https://www.facebook.com/events/2137008773539446/
-URL:https://www.facebook.com/events/2137008773539446/
-END:VEVENT
-BEGIN:VEVENT
 UID:6e1e69ed6edf744f@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261114T200000
 DTEND;TZID=Europe/Ljubljana:20261114T220000

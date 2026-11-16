@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kulturko//event-aggregator//SL
+X-WR-CALNAME:Ulica heroja Staneta 3 — dogodki
+X-WR-TIMEZONE:Europe/Ljubljana
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:148176eae4827e35@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261208T160000
+DTEND;TZID=Europe/Ljubljana:20261208T180000
+SUMMARY:Dedku Mrazu pišemo z legendarnim penkalom!
+LOCATION:Ulica heroja Staneta 3
+DESCRIPTION:V okviru letošnjega Vilinskega mesta bo Trafika ob parku zaživela v prav posebni vlogi – spremenila se bo v praznično pisarno\, namenjeno mladim ustvarjalcem. \n\n Ob tem bomo gostili razstavo Muzeja grada Zagreba\, posvečeno Slavoljubu Penkali in njegovim znamenitim pisalom. Penkala ni le del zgodovi https://nd-mb.si/dogodek/dedku-mrazu-pisemo-z-legendarnim-penkalom/
+URL:https://nd-mb.si/dogodek/dedku-mrazu-pisemo-z-legendarnim-penkalom/
+END:VEVENT
+END:VCALENDAR

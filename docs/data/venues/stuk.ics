@@ -5,33 +5,6 @@ X-WR-CALNAME:ŠTUK — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:89f79594bf85333c@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261102T190000
-DTEND;TZID=Europe/Ljubljana:20261102T210000
-SUMMARY:Trivia night || ROZA vs MODRO
-LOCATION:ŠTUK
-DESCRIPTION:📅 2. november 2026 🕖 19.00 📍 Dvorana ŠTUK\, Maribor 👥 Ekipe po 3-4 člane 🔢 40 ekip + 5 ekip v čakalni vrsti Čaka vas večer zanimivih vprašanj\, tekmovalnega vzdušja\, druženja in nagrad za najboljše ekipe! 🏆 PRIJAVE: https://www.soum.si/events/trivia-night-roza-vs-modro/ 🩵🩷 TRIVIA NIGHT – ROZA VS. MODR https://vstopnice.stuk.org/izdelek/trivia-night-roza-vs-modro/
-URL:https://vstopnice.stuk.org/izdelek/trivia-night-roza-vs-modro/
-END:VEVENT
-BEGIN:VEVENT
-UID:b20555a76c475ae5@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261103T190000
-DTEND;TZID=Europe/Ljubljana:20261103T210000
-SUMMARY:Kifl fešta v Mariboru || DEMM & MI2
-LOCATION:ŠTUK
-DESCRIPTION:📅 3. november 2026 📍 ŠTUK\, Maribor 🎟️ Vstopnice na Entrio.si “🥐 KIFL FEŠTA SE VRAČA! Od Posavja do Primorske\, Ljubljane in Maribora – skozi leta je menjala lokacije\, ampak nikoli svojega značaja. Eden najstarejših in najbolj legendarnih projektov KPŠ je nekoč povezoval generacije posavskih študentov https://vstopnice.stuk.org/izdelek/kifl-festa-v-mariboru-demm-mi2/
-URL:https://vstopnice.stuk.org/izdelek/kifl-festa-v-mariboru-demm-mi2/
-END:VEVENT
-BEGIN:VEVENT
-UID:f40f16909627ecc1@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261104T190000
-DTEND;TZID=Europe/Ljubljana:20261104T210000
-SUMMARY:Brucovanje medicincev || MODRIJANI
-LOCATION:ŠTUK
-DESCRIPTION:Vstopnice na ŠTUK-u so razprodane. Ostale vstopnice na voljo na medicinski fakulteti UM. 📅 sreda\, 4. november 2026 📍 ŠTUK\, Maribor https://vstopnice.stuk.org/izdelek/brucovanje-medicincev-modrijani/
-URL:https://vstopnice.stuk.org/izdelek/brucovanje-medicincev-modrijani/
-END:VEVENT
-BEGIN:VEVENT
 UID:953e791b5aff39ac@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261110T160000
 DTEND;TZID=Europe/Ljubljana:20261110T180000
@@ -48,15 +21,6 @@ SUMMARY:Študentsko martinovanje || POSKOČNI MUZIKANTI
 LOCATION:ŠTUK
 DESCRIPTION:📅 torek\, 10. november 2026 🕘 21.00 📍 ŠTUK\, Maribor Zdravje Martinu\, študentom pa vino! Tradicionalno študentsko martinovanje na ŠTUK-u! Letos nas bodo zabavali in nas spomnili\, da ne moremo vode pit\, ansambel Poskočni Muzikantje. Se vidimo v torek\, 10. 11. 2026\, na najboljšem študentskem prizorišču  https://vstopnice.stuk.org/izdelek/studentsko-martinovanje-poskocni-muzikanti/
 URL:https://vstopnice.stuk.org/izdelek/studentsko-martinovanje-poskocni-muzikanti/
-END:VEVENT
-BEGIN:VEVENT
-UID:db61f36ee2373408@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261111T190000
-DTEND;TZID=Europe/Ljubljana:20261111T210000
-SUMMARY:Študentsko martinovanje || Dejan Vunjak & Brendijeve barabeì
-LOCATION:ŠTUK
-DESCRIPTION:KAJ: Študentsko martinovanje KDAJ: torek\, 11. november\, 21.00 ​Pripravljeni na nepozabno študentsko martinovanje na Štuku?🍷 Največji štajerski praznik se vrača na Štuk! Za pravo martinovo vzdušje bo poskrbela skupina Dejan Vunjak & Brendijeve barabe. Zabava\, ples in dobra družba – vse kar potrebujet https://vstopnice.stuk.org/izdelek/dasfgsgabvsgavgfaagagv/
-URL:https://vstopnice.stuk.org/izdelek/dasfgsgabvsgavgfaagagv/
 END:VEVENT
 BEGIN:VEVENT
 UID:eaf38ee27c718f32@kulturko
@@ -95,6 +59,15 @@ DESCRIPTION:SHTROM prihaja na ŠTUK! Dolgoletni dogodek se tokrat seli v Maribo
 URL:https://vstopnice.stuk.org/izdelek/shtrom/
 END:VEVENT
 BEGIN:VEVENT
+UID:d1c9070d7be51189@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261201T190000
+DTEND;TZID=Europe/Ljubljana:20261201T210000
+SUMMARY:Zobl žur v Mariboru || MODRIJANI & Recesija band
+LOCATION:ŠTUK
+DESCRIPTION:📅 torek\, 1. december 2026 🕘 21.00 📍 ŠTUK\, Maribor https://vstopnice.stuk.org/izdelek/zobl-zur-2026/
+URL:https://vstopnice.stuk.org/izdelek/zobl-zur-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:910e089e2294d3b5@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261202T190000
 DTEND;TZID=Europe/Ljubljana:20261202T210000
@@ -111,6 +84,24 @@ SUMMARY:Gledališka predstava »Oprosti\, druže Stari«
 LOCATION:ŠTUK
 DESCRIPTION:Gledališka predstava »Oprosti\, druže Stari« – Datum: Petek\, 4. december 2026 – Ura: 19.00 – Lokacija: ŠTUK\, Maribor – Izvajalec: Teatar 303\, Kotor\, Črna gora – Organizator: Črnogorsko kulturno društvo Komovi Maribor – Sofinancer: Ministrstvo za kulturo Republike Slovenije Po uprizoritvah v Kotorju\,  https://vstopnice.stuk.org/izdelek/gledaliska-predstava-oprosti-druze-stari/
 URL:https://vstopnice.stuk.org/izdelek/gledaliska-predstava-oprosti-druze-stari/
+END:VEVENT
+BEGIN:VEVENT
+UID:fd1b4e1b8ce13717@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261211T220000
+DTEND;TZID=Europe/Ljubljana:20261212T000000
+SUMMARY:ČUNGA LUNGA || odŠTUKani vikendi
+LOCATION:ŠTUK
+DESCRIPTION:📅 11.12. ⏰ Začnemo ob 22.00 📍 ŠTUK ❄️ ODŠTUKANI VIKENDI: ZIMSKA ČUNGA LUNGA! 🪩 Čunga Lunga se vrača na ŠTUK\, tokrat v zimski preobleki! Pripravi se na novo rundo nostalgije\, največjih hitov 2000-ih in nekaj prazničnega vzdušja. 🎶 Od Rihanne\, Pitbulla\, Lady Gaga in Black Eyed Peas do Mariah Carey in  https://vstopnice.stuk.org/izdelek/cunga-lunga-odstukani-vikendi/
+URL:https://vstopnice.stuk.org/izdelek/cunga-lunga-odstukani-vikendi/
+END:VEVENT
+BEGIN:VEVENT
+UID:3e16414c35ef7ab4@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261212T220000
+DTEND;TZID=Europe/Ljubljana:20261213T000000
+SUMMARY:BONBONIERA w / Marko Nastic
+LOCATION:ŠTUK
+DESCRIPTION:📅 12. december 22:00–05:00​ BONBONIERA — Kjer se sladkost sreča s temo. Vstopite v podzemlje. Začutite vzdušje. 12. decembra BONBONIERA prevzema mariborski ŠTUK. Združuje mednarodne zvoke in lokalne talente\, plesišče pa bodo poganjali ritmi zvrsti house\, tech house in minimal. Pričakujte globoke bas https://vstopnice.stuk.org/izdelek/bonboniera-w-marko-nastic/
+URL:https://vstopnice.stuk.org/izdelek/bonboniera-w-marko-nastic/
 END:VEVENT
 BEGIN:VEVENT
 UID:618666af8c25252b@kulturko
@@ -203,15 +194,6 @@ DESCRIPTION:Trk dveh svetov. En oder. Ena noč. En svet diši po domačem\, drug
 URL:https://vstopnice.stuk.org/izdelek/ftrgatev-2025-dsfsdgdssdgadf/
 END:VEVENT
 BEGIN:VEVENT
-UID:ace7eb2b5ff5ffe3@kulturko
-DTSTART;TZID=Europe/Ljubljana:20271106T190000
-DTEND;TZID=Europe/Ljubljana:20271106T210000
-SUMMARY:SERBUS\, NAŠ CAJT! || odŠTUKani vikendi
-LOCATION:ŠTUK
-DESCRIPTION:SERBUS\, NAŠ CAJT! NA ŠTUKU | 6. 11. 🌀 Tretji petek prve runde OdŠTUKanih vikendov vrtimo čas nazaj v 80. in 90. leta. V cajt\, ko je MTV še vrtel muziko\, najljubše komade smo snemali na kasete in besedila znali na pamet brez Googla. 📺 Čaka nas večer največjih hitov 80. in 90. let\, ob katerih smo prvi https://vstopnice.stuk.org/izdelek/serbus-nas-cajt/
-URL:https://vstopnice.stuk.org/izdelek/serbus-nas-cajt/
-END:VEVENT
-BEGIN:VEVENT
 UID:af6d5fa8d8fc5fc1@kulturko
 DTSTART;TZID=Europe/Ljubljana:20271108T190000
 DTEND;TZID=Europe/Ljubljana:20271108T210000
@@ -255,5 +237,14 @@ SUMMARY:aFTeR/sk8 contest/electric beats 2025 || LEKKER\, ROTOR MOTOR\, LEANNE
 LOCATION:ŠTUK
 DESCRIPTION:Skejt do teme\, vajb do jutra! Tudi letos se vrača sk8\, tokrat v novi preobleki – aFTeR. S skejterji se vidimo 8. 11. na Štuku. Čaka vas cel dan furanja\, hudi triki\, par crashov in itak preveč smeha. (In ja – najboljši triki ti lahko prinesejo tudi keš ). Pripelji frende\, vzemi skejt in se vidimo na  https://vstopnice.stuk.org/izdelek/after-sk8-contest-electric-beats-2025-fgdghgfsdgfsdfgsgfs/
 URL:https://vstopnice.stuk.org/izdelek/after-sk8-contest-electric-beats-2025-fgdghgfsdgfsdfgsgfs/
+END:VEVENT
+BEGIN:VEVENT
+UID:9e0aa0b6f5bc7948@kulturko
+DTSTART;TZID=Europe/Ljubljana:20271111T190000
+DTEND;TZID=Europe/Ljubljana:20271111T210000
+SUMMARY:Študentsko martinovanje || Dejan Vunjak & Brendijeve barabeì
+LOCATION:ŠTUK
+DESCRIPTION:KAJ: Študentsko martinovanje KDAJ: torek\, 11. november\, 21.00 ​Pripravljeni na nepozabno študentsko martinovanje na Štuku?🍷 Največji štajerski praznik se vrača na Štuk! Za pravo martinovo vzdušje bo poskrbela skupina Dejan Vunjak & Brendijeve barabe. Zabava\, ples in dobra družba – vse kar potrebujet https://vstopnice.stuk.org/izdelek/dasfgsgabvsgavgfaagagv/
+URL:https://vstopnice.stuk.org/izdelek/dasfgsgabvsgavgfaagagv/
 END:VEVENT
 END:VCALENDAR

@@ -31,4 +31,13 @@ LOCATION:Klub KGB
 DESCRIPTION: https://klub-kgb.si/dogodki/2026/dec/panika-reunion
 URL:https://klub-kgb.si/dogodki/2026/dec/panika-reunion
 END:VEVENT
+BEGIN:VEVENT
+UID:e33352c43a43d6ad@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261216T190000
+DTEND;TZID=Europe/Ljubljana:20261216T210000
+SUMMARY:Martina Ipša – stand-up večer
+LOCATION:Klub KGB
+DESCRIPTION: https://klub-kgb.si/dogodki/2026/dec/martina-ipsa-stand-up-vecer
+URL:https://klub-kgb.si/dogodki/2026/dec/martina-ipsa-stand-up-vecer
+END:VEVENT
 END:VCALENDAR

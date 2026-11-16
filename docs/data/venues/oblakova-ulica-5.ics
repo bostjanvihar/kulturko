@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//kulturko//event-aggregator//SL
+X-WR-CALNAME:Oblakova ulica 5 — dogodki
+X-WR-TIMEZONE:Europe/Ljubljana
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:0fd860e4ab4f41f1@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261215T170000
+DTEND;TZID=Europe/Ljubljana:20261215T190000
+SUMMARY:Zarja in skrivnost prazničnih lučk
+LOCATION:Oblakova ulica 5
+DESCRIPTION:Drobna vila Zarja\, ki s svojo čarobno paličico prižiga praznične lučke\, potrebuje vašo pomoč. Velika zlata zvezda na vrhu smreke namreč noče zasvetiti! Le kakšno skrivnost skriva?\n\nPridružite se nam na pravljičnem popoldnevu\, kjer nam bo Petra ob slikah iz svojega malega lesenega gledališča – kami https://nd-mb.si/dogodek/zarja-in-skrivnost-praznicnih-luck/
+URL:https://nd-mb.si/dogodek/zarja-in-skrivnost-praznicnih-luck/
+END:VEVENT
+END:VCALENDAR
