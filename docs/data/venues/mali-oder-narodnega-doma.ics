@@ -5,24 +5,6 @@ X-WR-CALNAME:Mali oder Narodnega doma — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:038b41f8ec58d1e0@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261112T203000
-DTEND;TZID=Europe/Ljubljana:20261112T223000
-SUMMARY:Eyal Maoz’s Edom
-LOCATION:Mali oder Narodnega doma
-DESCRIPTION:Ko je leta 2014 mali oder Narodnega doma prvič zasedla skupina Abraxas\, najbrž nihče ni pričakoval vulkana\, ki je z odra bruhnil v občinstvo in ustvaril enega najbolj neponovljivih večerov v več kot 25-letni zgodovini cikla. Ključna odgovorna za zvočno atako sta bila varovanca Johna Zorna\, basist Sh https://nd-mb.si/dogodek/eyal-maozs-edom/
-URL:https://nd-mb.si/dogodek/eyal-maozs-edom/
-END:VEVENT
-BEGIN:VEVENT
-UID:db686917c3734b2b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T190000
-DTEND;TZID=Europe/Ljubljana:20261114T210000
-SUMMARY:Mutivator
-LOCATION:Mali oder Narodnega doma
-DESCRIPTION:Mutivator je topla monokomedija o človeku\, ki prodaja upanje drugim\, medtem ko ga sam najbolj potrebuje. O velikih sanjah\, majhnih katastrofah in o tem\, kako daleč lahko človeka pripelje samozavest. Tudi kadar nima popolnoma nobene zveze z realnostjo.\n\nToda Bruno Hakl ni poraženec. Bruno je človek https://nd-mb.si/dogodek/mutivator/
-URL:https://nd-mb.si/dogodek/mutivator/
-END:VEVENT
-BEGIN:VEVENT
 UID:d20976a705984ab7@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261121T203000
 DTEND;TZID=Europe/Ljubljana:20261121T223000

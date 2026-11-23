@@ -5,24 +5,6 @@ X-WR-CALNAME:Dvorana Union — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:8f99e42c6636d7df@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261109T180000
-DTEND;TZID=Europe/Ljubljana:20261109T200000
-SUMMARY:Večer v živo: Sanela Peresciutti ex. Banović
-LOCATION:Dvorana Union
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Večer   \n\n\n \n Sanela Peresciutti (ex. Banović) ponovno prihaja med nas! Njena predavanja niso le predavanja. So večeri\, ki se dotaknejo srca. S toplino\, humorjem in iskrenostjo odpira pomembne živl https://nd-mb.si/dogodek/vecer-v-zivo-sanela-peresciutti-ex-banovic-2/
-URL:https://nd-mb.si/dogodek/vecer-v-zivo-sanela-peresciutti-ex-banovic-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:f2e990d92c3f110a@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261117T100000
-DTEND;TZID=Europe/Ljubljana:20261117T120000
-SUMMARY:Klasično: Marimba
-LOCATION:Dvorana Union
-DESCRIPTION:2. koncert Mladinskega cikla 2026/2027\n\n \n\n   Nežka Prosenjak \, marimba  \n\n \n\n  Komentirani koncert  \n\n  Nežka Prosenjak  je uveljavljena slovenska tolkalka\, ki se osredotoča predvsem na marimbo. Živi in ustvarja v Švici\, kjer nastopa kot solistka\, orkestrska glasbenica in članica različni https://nd-mb.si/dogodek/klasicno-marimba/
-URL:https://nd-mb.si/dogodek/klasicno-marimba/
-END:VEVENT
-BEGIN:VEVENT
 UID:dcbc1f7535f48a30@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261118T193000
 DTEND;TZID=Europe/Ljubljana:20261118T213000
@@ -30,6 +12,15 @@ SUMMARY:Mozart!
 LOCATION:Dvorana Union
 DESCRIPTION:2. koncert Komornega cikla 2026/2027 \n\n \n\n  Dejan Lazić  \, klavir  \n  Tom Owen  \, oboa\;   Tevž Kupljenik  \, oboa\;   Ognjen Popović  \, klarinet\;   Urška   Zu   pan \, klarinet\;   Maximiliano Martín  \, basetni rog\;   Andraž Golob  \, basetni rog\;   Hanno Dönneweg  \, fagot\;   Eva Fritz  \, fagot\;   B https://nd-mb.si/dogodek/mozart/
 URL:https://nd-mb.si/dogodek/mozart/
+END:VEVENT
+BEGIN:VEVENT
+UID:821e977bda3b5548@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261119T150000
+DTEND;TZID=Europe/Ljubljana:20261119T170000
+SUMMARY:Klasično: Marimba
+LOCATION:Dvorana Union
+DESCRIPTION:2. koncert Mladinskega cikla 2026/2027\n\n \n\n   Nežka Prosenjak \, marimba  \n\n \n\n  Komentirani koncert  \n\n  Nežka Prosenjak  je uveljavljena slovenska tolkalka\, ki se osredotoča predvsem na marimbo. Živi in ustvarja v Švici\, kjer nastopa kot solistka\, orkestrska glasbenica in članica različni https://nd-mb.si/dogodek/klasicno-marimba/
+URL:https://nd-mb.si/dogodek/klasicno-marimba/
 END:VEVENT
 BEGIN:VEVENT
 UID:d45276417b28d485@kulturko

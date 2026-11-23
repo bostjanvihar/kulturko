@@ -5,40 +5,13 @@ X-WR-CALNAME:Dvorana generala Maistra — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:e339175693cc6fc6@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261115T110000
-DTEND;TZID=Europe/Ljubljana:20261115T130000
-SUMMARY:Kako je Mravljica postala Huda
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:1. predstava Abonmaja Kekec 2026/2027 \n\n \n\nRomana Krajnčan\, najbolj priljubljena slovenska ustvarjalka za otroke\, se vrača na oder z novo čarobno glasbeno pustolovščino!\n\nDružinski muzikal  Kako je Mravljica postala Huda  nas popelje v glasbeno vesolje zavozlanih pesmic. Da bi jih razvozlali\,  https://nd-mb.si/dogodek/kako-je-mravljica-postala-huda/
-URL:https://nd-mb.si/dogodek/kako-je-mravljica-postala-huda/
-END:VEVENT
-BEGIN:VEVENT
-UID:c20d7d815b9eb048@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261116T200000
-DTEND;TZID=Europe/Ljubljana:20261116T220000
+UID:ef8149510a02218e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261120T200000
+DTEND;TZID=Europe/Ljubljana:20261120T220000
 SUMMARY:Zadnja večerja
 LOCATION:Dvorana generala Maistra
 DESCRIPTION:1. predstava Abonmaja Komedja 2026/2027 \n\n \n\nZadnja večerja je predstava o dveh čisto običajnih ljudeh\, ki se v enem samem popoldnevu znajdeta ujeta v vrtincu nesporazumov\, naključij in »dobronamernih« ljudi okoli sebe.\n\nGre za toplo\, igrivo in povsem odbito komedijo\, ki občinstvo drži v smehu https://nd-mb.si/dogodek/zadnja-vecerja/
 URL:https://nd-mb.si/dogodek/zadnja-vecerja/
-END:VEVENT
-BEGIN:VEVENT
-UID:617a74bee65b89f6@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261117T180000
-DTEND;TZID=Europe/Ljubljana:20261117T200000
-SUMMARY:Alpski Ranko
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja Kontrabant d.o.o. \n\n \n\nTretji\, zadnji del komične trilogije superzabavnega Ranka Babića!\n\n 10 polnih let\, skupaj več kot 630 ponovitev pred polnimi dvoranami širom po Sloveniji in skoraj 200.000 o https://nd-mb.si/dogodek/alpski-ranko-6/
-URL:https://nd-mb.si/dogodek/alpski-ranko-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:61ad56649ba80725@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261119T190000
-DTEND;TZID=Europe/Ljubljana:20261119T210000
-SUMMARY:TV Poper v živo
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:Tv Poper je nazaj!  \n\nŠe bolj aktualen\, še bolj drzen in še bolj v živo\, ker bo dejansko v živo. Prvaki družbene in politične satire\, so se po 20ih letih ponovno zbrali\, da nas spet nasmejijo s svojimi pogledi in komentarji na današnji svet. Boris Kobal\, Gojc Lešnjak\, Nataša Tič Ralijan\, Boris Dev https://nd-mb.si/dogodek/tv-poper-v-zivo/
-URL:https://nd-mb.si/dogodek/tv-poper-v-zivo/
 END:VEVENT
 BEGIN:VEVENT
 UID:abd641fcee32d426@kulturko
@@ -48,15 +21,6 @@ SUMMARY:Penziči
 LOCATION:Dvorana generala Maistra
 DESCRIPTION:Na mladih svet stoji\, »penziči« so ga pa zgradil.\n\nJaka Šraufciger oz. Vinko Šimek se vrača na slovenske odre\, Boris Kobal tudi\, Franci Kek bo prvič nastopil kot stand-up komik\, Boštjan Meglič – Peška pa je poštarsko uniformo za nekaj časa obesil v omaro. Štiri ikone slovenske komedije\, ki že dese https://nd-mb.si/dogodek/penzici-3/
 URL:https://nd-mb.si/dogodek/penzici-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:45f586d88513ae13@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261126T200000
-DTEND;TZID=Europe/Ljubljana:20261126T220000
-SUMMARY:Trio Vivere
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Večer  \n\n \n\nMatjaž Robavs\, Aljaž Farasin in Rok Ferenčak – so izjemni vokalisti s profesionalno izobrazbo in dolgoletnimi izkušnjami v svetu operne\, koncertne in zabavne glasbe. Izvajajo lastne avt https://nd-mb.si/dogodek/trio-vivere-2/
-URL:https://nd-mb.si/dogodek/trio-vivere-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:06b4ad49be3e8522@kulturko
@@ -131,6 +95,15 @@ DESCRIPTION:2. predstava abonmaja Kekec 2026/2027 \n\n \n\nSte se pripravlje
 URL:https://nd-mb.si/dogodek/pu/
 END:VEVENT
 BEGIN:VEVENT
+UID:e343f092609b501e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270108T190000
+DTEND;TZID=Europe/Ljubljana:20270108T210000
+SUMMARY:TV Poper v živo
+LOCATION:Dvorana generala Maistra
+DESCRIPTION:Predstava  TV Poper v živo \, ki bo na sporedu  8. januarja 2027 \, je hkrati nadomestni termin za predstavo\, prvotno napovedano 19. novembra 2026\, ki je zaradi nepredvidljivih okoliščin odpadla. Vstopnice\, kupljene za prvotni termin\, veljajo tudi za novi termin. Če vam ta ne ustreza\, ste upravičeni d https://nd-mb.si/dogodek/tv-poper-v-zivo/
+URL:https://nd-mb.si/dogodek/tv-poper-v-zivo/
+END:VEVENT
+BEGIN:VEVENT
 UID:89aad50c817b9d4b@kulturko
 DTSTART;TZID=Europe/Ljubljana:20270115T200000
 DTEND;TZID=Europe/Ljubljana:20270115T220000
@@ -156,6 +129,24 @@ SUMMARY:Pridi gola!
 LOCATION:Dvorana generala Maistra
 DESCRIPTION:4. predstava Abonmaja Komedja 2026/2027 \n\n \n\nPreprosta … vsaj na začetku. Mož načrtuje popoln vikend s svojo ljubico\, medtem ko ima žena načrtovan obisk pri mami. A načrti se začnejo podirati\, ker žena ostane doma – in to še ni vse! Na prizorišče pridejo še najboljši prijatelj\, Cordon bleu kuhar https://nd-mb.si/dogodek/pridi-gola/
 URL:https://nd-mb.si/dogodek/pridi-gola/
+END:VEVENT
+BEGIN:VEVENT
+UID:473347af0374831d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270122T180000
+DTEND;TZID=Europe/Ljubljana:20270122T200000
+SUMMARY:Alpski Ranko
+LOCATION:Dvorana generala Maistra
+DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja Kontrabant d.o.o. \n\n \n\nTretji\, zadnji del komične trilogije superzabavnega Ranka Babića!\n\n 10 polnih let\, skupaj več kot 630 ponovitev pred polnimi dvoranami širom po Sloveniji in skoraj 200.000 o https://nd-mb.si/dogodek/alpski-ranko-6/
+URL:https://nd-mb.si/dogodek/alpski-ranko-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc6ef8a3fb8ea891@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270128T180000
+DTEND;TZID=Europe/Ljubljana:20270128T200000
+SUMMARY:Večer v živo: Tone Partljič
+LOCATION:Dvorana generala Maistra
+DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Večer   \n \n\n \n\n \n  \n Smeh je resna stvar \n \n Čaka nas večer z enim največjih mojstrov slovenske besede\, humorja in pripovedovanja\, človekom\, ki je znal iz majhnega človeka narediti velikega ju https://nd-mb.si/dogodek/vecer-v-zivo-tone-partljic/
+URL:https://nd-mb.si/dogodek/vecer-v-zivo-tone-partljic/
 END:VEVENT
 BEGIN:VEVENT
 UID:1a53a4a9bbe9d5ef@kulturko

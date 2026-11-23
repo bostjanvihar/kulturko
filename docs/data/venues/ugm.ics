@@ -5,12 +5,21 @@ X-WR-CALNAME:UGM — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:df5961c42b7a8431@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261109T190000
-DTEND;TZID=Europe/Ljubljana:20261109T210000
-SUMMARY:Na zemlji svet stoji: Mladi o prihodnosti učenja arhitekture / Okrogla miza in javna razprava
+UID:c0ac3402e34697f7@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T190000
+DTEND;TZID=Europe/Ljubljana:20261205T210000
+SUMMARY:Pop-up majice z držo v kiosku K67
 LOCATION:UGM
-DESCRIPTION: https://www.ugm.si/dogodki/na-zemlji-svet-stoji-mladi-o-prihodnosti-ucenja-arhitekture
-URL:https://www.ugm.si/dogodki/na-zemlji-svet-stoji-mladi-o-prihodnosti-ucenja-arhitekture
+DESCRIPTION: https://www.ugm.si/dogodki/pop-up-majice-z-drzo-v-kiosku-k67
+URL:https://www.ugm.si/dogodki/pop-up-majice-z-drzo-v-kiosku-k67
+END:VEVENT
+BEGIN:VEVENT
+UID:b30960949134d7b5@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T190000
+DTEND;TZID=Europe/Ljubljana:20261205T210000
+SUMMARY:Praznične ustvarjalnice za otroke v UGM
+LOCATION:UGM
+DESCRIPTION: https://www.ugm.si/dogodki/praznicne-ustvarjalnice-za-otroke-v-ugm
+URL:https://www.ugm.si/dogodki/praznicne-ustvarjalnice-za-otroke-v-ugm
 END:VEVENT
 END:VCALENDAR

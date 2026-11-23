@@ -5,15 +5,6 @@ X-WR-CALNAME:Dvorana Tabor — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:6e1e69ed6edf744f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T200000
-DTEND;TZID=Europe/Ljubljana:20261114T220000
-SUMMARY:Željko Bebek
-LOCATION:Dvorana Tabor
-DESCRIPTION: https://www.facebook.com/events/koresova-ulica-7-2000-maribor-slovenija/%C5%BEeljko-bebek-maribor-dvorana-tabor/1465541275123555/
-URL:https://www.facebook.com/events/koresova-ulica-7-2000-maribor-slovenija/%C5%BEeljko-bebek-maribor-dvorana-tabor/1465541275123555/
-END:VEVENT
-BEGIN:VEVENT
 UID:ad685f4b9c1cccf5@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261120T200000
 DTEND;TZID=Europe/Ljubljana:20261120T220000

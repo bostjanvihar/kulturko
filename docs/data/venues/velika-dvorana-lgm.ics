@@ -5,15 +5,6 @@ X-WR-CALNAME:Velika dvorana LGM — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2f30c9b96c306970@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T100000
-DTEND;TZID=Europe/Ljubljana:20261114T120000
-SUMMARY:Arhitekta bova!
-LOCATION:Velika dvorana LGM
-DESCRIPTION: https://www.minoriti.si/dogodki/arhitektabova-34710
-URL:https://www.minoriti.si/dogodki/arhitektabova-34710
-END:VEVENT
-BEGIN:VEVENT
 UID:56afde2ac03bf9d7@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261119T200000
 DTEND;TZID=Europe/Ljubljana:20261119T220000

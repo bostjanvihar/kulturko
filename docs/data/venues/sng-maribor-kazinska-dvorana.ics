@@ -5,15 +5,6 @@ X-WR-CALNAME:SNG Maribor: Kazinska dvorana — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ec339e72d6a02014@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261111T193000
-DTEND;TZID=Europe/Ljubljana:20261111T213000
-SUMMARY:Glasovi nove generacije
-LOCATION:SNG Maribor: Kazinska dvorana
-DESCRIPTION: https://www.carpeartem.eu/cikel-carpe-artem-2627/glasovi-nove-generacije/
-URL:https://www.carpeartem.eu/cikel-carpe-artem-2627/glasovi-nove-generacije/
-END:VEVENT
-BEGIN:VEVENT
 UID:f81db5852209f20c@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261126T193000
 DTEND;TZID=Europe/Ljubljana:20261126T213000

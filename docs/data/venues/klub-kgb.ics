@@ -5,24 +5,6 @@ X-WR-CALNAME:Klub KGB — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:a3cb38119c0e454d@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261109T190000
-DTEND;TZID=Europe/Ljubljana:20261109T210000
-SUMMARY:Omer Hodžić: Normala
-LOCATION:Klub KGB
-DESCRIPTION: https://klub-kgb.si/dogodki/2026/nov/omer-hodzic-normala
-URL:https://klub-kgb.si/dogodki/2026/nov/omer-hodzic-normala
-END:VEVENT
-BEGIN:VEVENT
-UID:31f3da5da9666703@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261113T190000
-DTEND;TZID=Europe/Ljubljana:20261113T210000
-SUMMARY:Hrup
-LOCATION:Klub KGB
-DESCRIPTION: https://klub-kgb.si/dogodki/2026/nov/hrup
-URL:https://klub-kgb.si/dogodki/2026/nov/hrup
-END:VEVENT
-BEGIN:VEVENT
 UID:cc5b7d87538c7e1a@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261204T190000
 DTEND;TZID=Europe/Ljubljana:20261204T210000
@@ -30,6 +12,24 @@ SUMMARY:PANIKA: Reunion
 LOCATION:Klub KGB
 DESCRIPTION: https://klub-kgb.si/dogodki/2026/dec/panika-reunion
 URL:https://klub-kgb.si/dogodki/2026/dec/panika-reunion
+END:VEVENT
+BEGIN:VEVENT
+UID:aa52341f6260a994@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T190000
+DTEND;TZID=Europe/Ljubljana:20261205T210000
+SUMMARY:Banda Ferdamana: Classic!
+LOCATION:Klub KGB
+DESCRIPTION: https://klub-kgb.si/dogodki/2026/dec/banda-ferdamana-classic
+URL:https://klub-kgb.si/dogodki/2026/dec/banda-ferdamana-classic
+END:VEVENT
+BEGIN:VEVENT
+UID:27f44f772f1fdf2a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261212T190000
+DTEND;TZID=Europe/Ljubljana:20261212T210000
+SUMMARY:Đoko
+LOCATION:Klub KGB
+DESCRIPTION: https://klub-kgb.si/dogodki/2026/dec/doko
+URL:https://klub-kgb.si/dogodki/2026/dec/doko
 END:VEVENT
 BEGIN:VEVENT
 UID:e33352c43a43d6ad@kulturko

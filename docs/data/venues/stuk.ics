@@ -5,42 +5,6 @@ X-WR-CALNAME:ŠTUK — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:953e791b5aff39ac@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261110T160000
-DTEND;TZID=Europe/Ljubljana:20261110T180000
-SUMMARY:Martinovanje 2026 || Martinova večerja
-LOCATION:ŠTUK
-DESCRIPTION:📅 10. november 2026 🕖 16.00 📍 Dvorana ŠTUK\, Maribor Za martinovanje si vsi želimo čim manj sikiranja\, več degustiranja. Število kart je omejeno – na voljo so v predprodaji SAMO v kavarni ŠTUK po ceni 12 €. Vsi\, ki kupite karto za Martinovo večerjo\, boste na dan dogodka brezplačno prejeli tudi vstopn https://vstopnice.stuk.org/izdelek/martinovanje-2026-martinova-vecerja/
-URL:https://vstopnice.stuk.org/izdelek/martinovanje-2026-martinova-vecerja/
-END:VEVENT
-BEGIN:VEVENT
-UID:43eaf0590a2bbada@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261110T210000
-DTEND;TZID=Europe/Ljubljana:20261110T230000
-SUMMARY:Študentsko martinovanje || POSKOČNI MUZIKANTI
-LOCATION:ŠTUK
-DESCRIPTION:📅 torek\, 10. november 2026 🕘 21.00 📍 ŠTUK\, Maribor Zdravje Martinu\, študentom pa vino! Tradicionalno študentsko martinovanje na ŠTUK-u! Letos nas bodo zabavali in nas spomnili\, da ne moremo vode pit\, ansambel Poskočni Muzikantje. Se vidimo v torek\, 10. 11. 2026\, na najboljšem študentskem prizorišču  https://vstopnice.stuk.org/izdelek/studentsko-martinovanje-poskocni-muzikanti/
-URL:https://vstopnice.stuk.org/izdelek/studentsko-martinovanje-poskocni-muzikanti/
-END:VEVENT
-BEGIN:VEVENT
-UID:eaf38ee27c718f32@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261117T230000
-DTEND;TZID=Europe/Ljubljana:20261118T010000
-SUMMARY:KMŠ FUREŽ || Kingston
-LOCATION:ŠTUK
-DESCRIPTION:📅 17. november 2026 📍 ŠTUK\, Maribor 🎟️ 🕘 14.00–19.00: furež na pokritem atriju 🕘 23.00–3.00: Skupina Kingston v dvorani Čtiva še nam ni zmanjkalo. Furež je nazaj! 📚🐷 KMŠ FUREŽ se 17. novembra vrača na ŠTUK. Spet bo z nami mesar Franček\, ki nam bo kot izkušeni bralec delil obvezno čtivo za prihajajoč https://vstopnice.stuk.org/izdelek/kms-furez-kingston/
-URL:https://vstopnice.stuk.org/izdelek/kms-furez-kingston/
-END:VEVENT
-BEGIN:VEVENT
-UID:b0c379f936b237d2@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261118T190000
-DTEND;TZID=Europe/Ljubljana:20261118T210000
-SUMMARY:Večer družabnih iger
-LOCATION:ŠTUK
-DESCRIPTION:📅 18. november ⏰ od 17.00 dalje Si za malo druženja in tekmovanja? Pridi na ŠTUK\, kjer te čaka večer družabnih iger in različnih izzivov. 🏆 Osrednji del večera: turnir v Activityju ⚽️ Namizni nogomet 🎯 Pikado 🏀 Met na koš 🎲 In še kup družabnih iger za sproščeno igranje. Najdi partnerja za Activity\,  https://vstopnice.stuk.org/izdelek/vecer-druzabnih-iger-2/
-URL:https://vstopnice.stuk.org/izdelek/vecer-druzabnih-iger-2/
-END:VEVENT
-BEGIN:VEVENT
 UID:5978b35bf4e5b784@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261120T180000
 DTEND;TZID=Europe/Ljubljana:20261120T200000
@@ -55,7 +19,7 @@ DTSTART;TZID=Europe/Ljubljana:20261128T190000
 DTEND;TZID=Europe/Ljubljana:20261128T210000
 SUMMARY:SHTROM || ELY OAKS / TALLBOY / REDHEDII / LEANNE b2b ALIA
 LOCATION:ŠTUK
-DESCRIPTION:SHTROM prihaja na ŠTUK! Dolgoletni dogodek se tokrat seli v Maribor\, na ŠTUK-a. V soboto 28.11.\, se bo odvijal največji elektronski dogodek v Mariboru. Pride svetovno znan DJ\, ki ga pa razkrijemo kmalu. Lokacija: Štuk\, Maribor Datum: Petek\, 28. 11. Line-up: DJ razkrijemo kmalux Kontakt organizatorja https://vstopnice.stuk.org/izdelek/shtrom/
+DESCRIPTION:SHTROM prihaja na ŠTUK! Dolgoletni dogodek se tokrat seli v Maribor\, na ŠTUK-a. V soboto 28.11. Line-up: ELY OAKS DJ TALLBOY REDHEDII LEANNE B2B ALIA Lokacija: Štuk\, Maribor Datum: Petek\, 28. 11. Line-up: DJ razkrijemo kmalux Kontakt organizatorja: shtromslovenia@gmail.com https://vstopnice.stuk.org/izdelek/shtrom/
 URL:https://vstopnice.stuk.org/izdelek/shtrom/
 END:VEVENT
 BEGIN:VEVENT
@@ -86,12 +50,30 @@ DESCRIPTION:Gledališka predstava »Oprosti\, druže Stari« – Datum: Petek\, 
 URL:https://vstopnice.stuk.org/izdelek/gledaliska-predstava-oprosti-druze-stari/
 END:VEVENT
 BEGIN:VEVENT
-UID:fd1b4e1b8ce13717@kulturko
+UID:5b26870f1dbabc2c@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261207T190000
+DTEND;TZID=Europe/Ljubljana:20261207T210000
+SUMMARY:Trivia night || RISANKE
+LOCATION:ŠTUK
+DESCRIPTION:📺 TRIVIA NIGHT – RISANKE 📺 Decembrska trivia nas bo popeljala nazaj v otroštvo. Obujali bomo spomine na risane junake\, nostalgične melodije in brezskrben smeh. Če si kot otrok rad gledal risanke\, imaš zdaj priložnost\, da pokažeš svoje znanje. Čim prej prijavi svojo ekipo\, saj se mesta hitro zapolnij https://vstopnice.stuk.org/izdelek/trivia-night-risanke/
+URL:https://vstopnice.stuk.org/izdelek/trivia-night-risanke/
+END:VEVENT
+BEGIN:VEVENT
+UID:fc7dba66e67b2d59@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261208T190000
+DTEND;TZID=Europe/Ljubljana:20261208T210000
+SUMMARY:Torek v peklu || D’Kwaschen Retashy
+LOCATION:ŠTUK
+DESCRIPTION:👹 SKUPINE PARKLJEV\, EN MIKLAVŽ IN CEL HUDIČ NA ŠTUK-u! 8. decembra bo pred ŠTUK-om rožljalo\, ropotalo in smrdelo po peklu! 🔥 Za red bo skrbel Miklavž\, za nered šest skupin parkljev\, za čago pa D’Kwaschen Retashy! 🎺 Da ne bo vse samo peklensko\, bomo poskrbeli še za palačinke in kuhano vino. 📅 TOREK\,  https://vstopnice.stuk.org/izdelek/torek-v-peklu-dkwaschen-retashy/
+URL:https://vstopnice.stuk.org/izdelek/torek-v-peklu-dkwaschen-retashy/
+END:VEVENT
+BEGIN:VEVENT
+UID:4049c8255ebf28d0@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261211T220000
 DTEND;TZID=Europe/Ljubljana:20261212T000000
-SUMMARY:ČUNGA LUNGA || odŠTUKani vikendi
+SUMMARY:Zimska ČUNGA LUNGA || odŠTUKani vikendi
 LOCATION:ŠTUK
-DESCRIPTION:📅 11.12. ⏰ Začnemo ob 22.00 📍 ŠTUK ❄️ ODŠTUKANI VIKENDI: ZIMSKA ČUNGA LUNGA! 🪩 Čunga Lunga se vrača na ŠTUK\, tokrat v zimski preobleki! Pripravi se na novo rundo nostalgije\, največjih hitov 2000-ih in nekaj prazničnega vzdušja. 🎶 Od Rihanne\, Pitbulla\, Lady Gaga in Black Eyed Peas do Mariah Carey in  https://vstopnice.stuk.org/izdelek/cunga-lunga-odstukani-vikendi/
+DESCRIPTION:❄️ ODŠTUKANI VIKENDI: ZIMSKA ČUNGA LUNGA! 🪩 Čunga Lunga se vrača na ŠTUK\, tokrat v zimski preobleki! Pripravi se na novo rundo nostalgije\, največjih hitov 2000-ih in nekaj prazničnega vzdušja. 🎶 Od Rihanne\, Pitbulla\, Lady Gaga in Black Eyed Peas do Mariah Carey in drugih prazničnih klasik\, ki jih de https://vstopnice.stuk.org/izdelek/cunga-lunga-odstukani-vikendi/
 URL:https://vstopnice.stuk.org/izdelek/cunga-lunga-odstukani-vikendi/
 END:VEVENT
 BEGIN:VEVENT
@@ -102,6 +84,24 @@ SUMMARY:BONBONIERA w / Marko Nastic
 LOCATION:ŠTUK
 DESCRIPTION:📅 12. december 22:00–05:00​ BONBONIERA — Kjer se sladkost sreča s temo. Vstopite v podzemlje. Začutite vzdušje. 12. decembra BONBONIERA prevzema mariborski ŠTUK. Združuje mednarodne zvoke in lokalne talente\, plesišče pa bodo poganjali ritmi zvrsti house\, tech house in minimal. Pričakujte globoke bas https://vstopnice.stuk.org/izdelek/bonboniera-w-marko-nastic/
 URL:https://vstopnice.stuk.org/izdelek/bonboniera-w-marko-nastic/
+END:VEVENT
+BEGIN:VEVENT
+UID:1f5bbd0328e714bc@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T210000
+DTEND;TZID=Europe/Ljubljana:20261218T230000
+SUMMARY:YU GO KOLEKTIV || odŠTUKani vikendi
+LOCATION:ŠTUK
+DESCRIPTION:🚗 ODŠTUKANI VIKENDI: YU-GO KOLEKTIV! 📼 Kasetofon na glas\, šipe dol in gas do ŠTUKA! Tokrat potujemo nazaj v čase\, ko so se največje ljubezni rojevale na plesiščih\, najljubši komadi pa presnemavali s kasete na kaseto. 🪩 Yugo Kolektiv prinaša največje pop in dance uspešnice bivše Jugoslavije! Od nalez https://vstopnice.stuk.org/izdelek/yu-go-kolektiv/
+URL:https://vstopnice.stuk.org/izdelek/yu-go-kolektiv/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc7f73e447412a20@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261225T190000
+DTEND;TZID=Europe/Ljubljana:20261225T210000
+SUMMARY:DEMM || Punk Christmas
+LOCATION:ŠTUK
+DESCRIPTION:📅 PETEK\, 25. DECEMBER | ŠTUK Dovolj je generičnega prazničnega kiča – DEMM 25. 12. na Štuku s svojim pussy punk božičem! DEMM bodo letošnji božič praznovali na Štuku. Siti neizvirnih in dolgočasnih (pred)prazničnih programov ter praznovanj so\, tako kot že kdaj prej\, vzeli stvari v svoje roke in se o https://vstopnice.stuk.org/izdelek/demm-punk-christmas/
+URL:https://vstopnice.stuk.org/izdelek/demm-punk-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:618666af8c25252b@kulturko
@@ -140,12 +140,12 @@ DESCRIPTION:📅 sobota\, 6. 3. 2027 ⏰ Začnemo ob 21.00 🌹 ODŠTUKANI VIKEN
 URL:https://vstopnice.stuk.org/izdelek/vlado-kreslin-odstukani-vikendi/
 END:VEVENT
 BEGIN:VEVENT
-UID:11381a92e8d339cb@kulturko
-DTSTART;TZID=Europe/Ljubljana:20270320T210000
-DTEND;TZID=Europe/Ljubljana:20270320T230000
+UID:acd9001fe24fbb30@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270312T210000
+DTEND;TZID=Europe/Ljubljana:20270312T230000
 SUMMARY:SLON IN SADEŽ || odŠTUKani vikendi
 LOCATION:ŠTUK
-DESCRIPTION:📅 sobota\, 20. 3. 2027 ⏰ Začnemo ob 21.00 🎸 ODŠTUKANI VIKENDI: VEČER SMEHA IN R’N’R S SLONOM IN SADEŽEM! 🐘 6. marca na ŠTUK prihajata Slon in Sadež! Legendarni dvojec\, ki že več kot 20 let dokazuje\, da gredo dobra glasba\, oster humor in kanček provokacije odlično skupaj. 🎤 Jure Karas in Igor Bračič b https://vstopnice.stuk.org/izdelek/slon-in-sadez-odstukani-vikendi/
+DESCRIPTION:📅 sobota\, 12. 3. 2027 ⏰ Začnemo ob 21.00 🎸 ODŠTUKANI VIKENDI: VEČER SMEHA IN R’N’R S SLONOM IN SADEŽEM! 🐘 12. marca na ŠTUK prihajata Slon in Sadež! Legendarni dvojec\, ki že več kot 20 let dokazuje\, da gredo dobra glasba\, oster humor in kanček provokacije odlično skupaj. 🎤 Jure Karas in Igor Bračič  https://vstopnice.stuk.org/izdelek/slon-in-sadez-odstukani-vikendi/
 URL:https://vstopnice.stuk.org/izdelek/slon-in-sadez-odstukani-vikendi/
 END:VEVENT
 BEGIN:VEVENT
@@ -165,6 +165,15 @@ SUMMARY:KMŠ X NORD SPLAV
 LOCATION:ŠTUK
 DESCRIPTION:Ker očitno en ni bil dovolj\, gremo (za ziher) spet na splav! 😝🌊 KMŠ x Nord splav se avgusta vrača na Dravsko nabrežje. 🔥 Za vse\, kar rabi uspešen splav\, bo poskrbljeno. Za pit? Nord. 💦 Za raztur? Rotor Motor. 🔥 Za vprašljive življenjske odločitve? To pa je na tebi. Po po po pristanku pa zabave še ne https://vstopnice.stuk.org/izdelek/kms-x-nord-splav/
 URL:https://vstopnice.stuk.org/izdelek/kms-x-nord-splav/
+END:VEVENT
+BEGIN:VEVENT
+UID:1689951a742d4cdf@kulturko
+DTSTART;TZID=Europe/Ljubljana:20271009T190000
+DTEND;TZID=Europe/Ljubljana:20271009T210000
+SUMMARY:TABU || odŠTUKani vikendi
+LOCATION:ŠTUK
+DESCRIPTION:🎸 ODŠTUKANI VIKENDI: TABU NA ŠTUKU! ❤️ 9. oktobra se na ŠTUK vračajo stari znanci njegovega odra – skupina TABU! 🎶 Ena najbolj prepoznavnih slovenskih rock zasedb se vrača v sklopu OdŠTUKanih vikendov. Poljubljena\, Dobra vila\, Angel\, Hvala za ribe … Njihove uspešnice poznajo različne generacije\, na  https://vstopnice.stuk.org/izdelek/tabu-odstukani-vikendi/
+URL:https://vstopnice.stuk.org/izdelek/tabu-odstukani-vikendi/
 END:VEVENT
 BEGIN:VEVENT
 UID:74301e1d5999dc77@kulturko
@@ -246,5 +255,14 @@ SUMMARY:Študentsko martinovanje || Dejan Vunjak & Brendijeve barabeì
 LOCATION:ŠTUK
 DESCRIPTION:KAJ: Študentsko martinovanje KDAJ: torek\, 11. november\, 21.00 ​Pripravljeni na nepozabno študentsko martinovanje na Štuku?🍷 Največji štajerski praznik se vrača na Štuk! Za pravo martinovo vzdušje bo poskrbela skupina Dejan Vunjak & Brendijeve barabe. Zabava\, ples in dobra družba – vse kar potrebujet https://vstopnice.stuk.org/izdelek/dasfgsgabvsgavgfaagagv/
 URL:https://vstopnice.stuk.org/izdelek/dasfgsgabvsgavgfaagagv/
+END:VEVENT
+BEGIN:VEVENT
+UID:b4c4f7b28d13bd67@kulturko
+DTSTART;TZID=Europe/Ljubljana:20271118T190000
+DTEND;TZID=Europe/Ljubljana:20271118T210000
+SUMMARY:Večer družabnih iger
+LOCATION:ŠTUK
+DESCRIPTION:📅 18. november ⏰ od 17.00 dalje Si za malo druženja in tekmovanja? Pridi na ŠTUK\, kjer te čaka večer družabnih iger in različnih izzivov. 🏆 Osrednji del večera: turnir v Activityju ⚽️ Namizni nogomet 🎯 Pikado 🏀 Met na koš 🎲 In še kup družabnih iger za sproščeno igranje. Najdi partnerja za Activity\,  https://vstopnice.stuk.org/izdelek/vecer-druzabnih-iger-2/
+URL:https://vstopnice.stuk.org/izdelek/vecer-druzabnih-iger-2/
 END:VEVENT
 END:VCALENDAR

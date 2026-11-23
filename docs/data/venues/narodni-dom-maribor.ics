@@ -5,21 +5,12 @@ X-WR-CALNAME:Narodni dom Maribor — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:72f0f82fd5a9d3ef@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261112T190000
-DTEND;TZID=Europe/Ljubljana:20261112T210000
-SUMMARY:Pesmi\, prigode in panorame s poti
+UID:d8c6c0232a52f620@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261119T190000
+DTEND;TZID=Europe/Ljubljana:20261119T210000
+SUMMARY:Bolivija in Peru
 LOCATION:Narodni dom Maribor
-DESCRIPTION:Bojan Sedmak (1958\, Maribor)\, diplomirani slovenist in filozof\, avtor dvajsetih knjig poezije\, esejev\, kritik\, kolumn\, dnevnikov\, maksim\, aforizmov in intervjujev ter nosilcev zvoka s kantavtorsko glasbo\, bo na literarnem večeru PESMI\, PRIGODE IN PANORAME S POTI ob fotografijah predstavil različna b https://nd-mb.si/dogodek/pesmi-prigode-in-panorame-s-poti/
-URL:https://nd-mb.si/dogodek/pesmi-prigode-in-panorame-s-poti/
-END:VEVENT
-BEGIN:VEVENT
-UID:854c79eb8694f4f4@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261115T010000
-DTEND;TZID=Europe/Ljubljana:20261115T030000
-SUMMARY:16. ENIMATION: Stopimo izven okvirjev!
-LOCATION:Narodni dom Maribor
-DESCRIPTION:Vabimo vas na 16. mednarodni festival otroškega in mladinskega filma ENIMATION!\n\nMed 12. in 15. novembrom bo Vetrinjski dvor v Mariboru ponovno postal prostor mladih filmskih zgodb\, ustvarjalnih idej in neomejene domišljije. Letos vas vabimo\, da skupaj z nami pogledate  IZVEN OKVIRJEV / OUT OF THE https://nd-mb.si/dogodek/16-enimation-stopimo-izven-okvirjev-3/
-URL:https://nd-mb.si/dogodek/16-enimation-stopimo-izven-okvirjev-3/
+DESCRIPTION:Leta 2017 sva se z ženo Tanjo v lastni režiji podala na enomesečno potovanje po Boliviji in Peruju. Pot naju je vodila od kolonialnih mest Sucre in Potosi\, kjer je bil svoj čas eden največjih rudnikov srebra na svetu na nadmorski višini več kot 4000 m\, preko Altiplana od Tupize do slanih ravnin Sala https://nd-mb.si/dogodek/bolivija-in-peru/
+URL:https://nd-mb.si/dogodek/bolivija-in-peru/
 END:VEVENT
 END:VCALENDAR

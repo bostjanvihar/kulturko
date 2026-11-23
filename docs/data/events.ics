@@ -5,393 +5,6 @@ X-WR-CALNAME:Kultura Maribor
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:8f99e42c6636d7df@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261109T180000
-DTEND;TZID=Europe/Ljubljana:20261109T200000
-SUMMARY:Večer v živo: Sanela Peresciutti ex. Banović
-LOCATION:Dvorana Union
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Večer   \n\n\n \n Sanela Peresciutti (ex. Banović) ponovno prihaja med nas! Njena predavanja niso le predavanja. So večeri\, ki se dotaknejo srca. S toplino\, humorjem in iskrenostjo odpira pomembne živl https://nd-mb.si/dogodek/vecer-v-zivo-sanela-peresciutti-ex-banovic-2/
-URL:https://nd-mb.si/dogodek/vecer-v-zivo-sanela-peresciutti-ex-banovic-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:a3cb38119c0e454d@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261109T190000
-DTEND;TZID=Europe/Ljubljana:20261109T210000
-SUMMARY:Omer Hodžić: Normala
-LOCATION:Klub KGB
-DESCRIPTION: https://klub-kgb.si/dogodki/2026/nov/omer-hodzic-normala
-URL:https://klub-kgb.si/dogodki/2026/nov/omer-hodzic-normala
-END:VEVENT
-BEGIN:VEVENT
-UID:bca6cd2ca61d8824@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261110T000000
-DTEND;TZID=Europe/Ljubljana:20261110T020000
-SUMMARY:Enimation\, mednarodni festival otroškega in mladinskega filma
-LOCATION:Maribor
-DESCRIPTION: https://www.enimation.si
-URL:https://www.enimation.si
-END:VEVENT
-BEGIN:VEVENT
-UID:5fbd368954db024a@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261110T100000
-DTEND;TZID=Europe/Ljubljana:20261110T120000
-SUMMARY:Kot noč in dan
-LOCATION:SNG Maribor
-DESCRIPTION:Cvetka Sokolov\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kot-noc-in-dan/
-URL:https://www.sng-mb.si/event/kot-noc-in-dan/
-END:VEVENT
-BEGIN:VEVENT
-UID:953e791b5aff39ac@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261110T160000
-DTEND;TZID=Europe/Ljubljana:20261110T180000
-SUMMARY:Martinovanje 2026 || Martinova večerja
-LOCATION:ŠTUK
-DESCRIPTION:📅 10. november 2026 🕖 16.00 📍 Dvorana ŠTUK\, Maribor Za martinovanje si vsi želimo čim manj sikiranja\, več degustiranja. Število kart je omejeno – na voljo so v predprodaji SAMO v kavarni ŠTUK po ceni 12 €. Vsi\, ki kupite karto za Martinovo večerjo\, boste na dan dogodka brezplačno prejeli tudi vstopn https://vstopnice.stuk.org/izdelek/martinovanje-2026-martinova-vecerja/
-URL:https://vstopnice.stuk.org/izdelek/martinovanje-2026-martinova-vecerja/
-END:VEVENT
-BEGIN:VEVENT
-UID:f7f341427168cb9d@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261110T170000
-DTEND;TZID=Europe/Ljubljana:20261110T190000
-SUMMARY:Le ta nam županil ne bo!
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Vabimo vas na predstavitev edinstvene slikanice in odprtje razstave originalnih ilustracij\, ki prinašata neverjetno zgodbo o združitvi dveh velikanov – olimpionika ter slikarja  Josipa Primožiča   - Toša  in književnika  Miroslava Vilharja . Ko so v mariborskem družinskem depoju po sedmih desetletji https://nd-mb.si/dogodek/le-ta-nam-zupanil-ne-bo/
-URL:https://nd-mb.si/dogodek/le-ta-nam-zupanil-ne-bo/
-END:VEVENT
-BEGIN:VEVENT
-UID:08689b41df6c2ed4@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261110T180000
-DTEND;TZID=Europe/Ljubljana:20261129T150000
-SUMMARY:[RAZSTAVA] Nova krila
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/11/10/razstava-nova-krila
-URL:https://mkc.si/koledar/2026/11/10/razstava-nova-krila
-END:VEVENT
-BEGIN:VEVENT
-UID:3855295d4c89bd25@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261110T193000
-DTEND;TZID=Europe/Ljubljana:20261110T213000
-SUMMARY:Bajadera
-LOCATION:SNG Maribor
-DESCRIPTION:Ludwig Minkus · Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/bajadera/
-URL:https://www.sng-mb.si/event/bajadera/
-END:VEVENT
-BEGIN:VEVENT
-UID:bf2e952e5d802f38@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261110T200000
-DTEND;TZID=Europe/Ljubljana:20261110T220000
-SUMMARY:Jazz jam v Vetrinjcu | 100 let Johna Coltrana
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Ob stoti obletnici rojstva enega najpomembnejših glasbenikov v zgodovini jazza se bomo poklonili Johnu Coltranu – saksofonistu\, skladatelju in vizionarju\, ki je s svojim raziskovanjem zvoka\, improvizacije in duhovnosti za vedno zaznamoval jazz.\n\nS krajšim koncertom bomo obudili njegovo glasbo in u https://nd-mb.si/dogodek/jazz-jam-v-vetrinjcu-100-let-johna-coltrana/
-URL:https://nd-mb.si/dogodek/jazz-jam-v-vetrinjcu-100-let-johna-coltrana/
-END:VEVENT
-BEGIN:VEVENT
-UID:43eaf0590a2bbada@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261110T210000
-DTEND;TZID=Europe/Ljubljana:20261110T230000
-SUMMARY:Študentsko martinovanje || POSKOČNI MUZIKANTI
-LOCATION:ŠTUK
-DESCRIPTION:📅 torek\, 10. november 2026 🕘 21.00 📍 ŠTUK\, Maribor Zdravje Martinu\, študentom pa vino! Tradicionalno študentsko martinovanje na ŠTUK-u! Letos nas bodo zabavali in nas spomnili\, da ne moremo vode pit\, ansambel Poskočni Muzikantje. Se vidimo v torek\, 10. 11. 2026\, na najboljšem študentskem prizorišču  https://vstopnice.stuk.org/izdelek/studentsko-martinovanje-poskocni-muzikanti/
-URL:https://vstopnice.stuk.org/izdelek/studentsko-martinovanje-poskocni-muzikanti/
-END:VEVENT
-BEGIN:VEVENT
-UID:ca9ad14978597640@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261111T100000
-DTEND;TZID=Europe/Ljubljana:20261111T120000
-SUMMARY:Kot noč in dan
-LOCATION:SNG Maribor
-DESCRIPTION:Cvetka Sokolov\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kot-noc-in-dan/
-URL:https://www.sng-mb.si/event/kot-noc-in-dan/
-END:VEVENT
-BEGIN:VEVENT
-UID:cac695d9ffcce866@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261111T180000
-DTEND;TZID=Europe/Ljubljana:20261111T200000
-SUMMARY:Maribere: Kako je umrl Vivek Oji
-LOCATION:Vetrinjski dvor
-DESCRIPTION:Za nami je prvo srečanje te sezone in se že veselim naslednjega.  11. novembra  se bomo pogovarjali o knjigi  Akwaeke Emezi: Kako je umrl Vivek Oji . Pogovor bo v  prostoru Freske  (1. nadstropje Vetrinjskega dvora)  ob 18. uri. \n\nRoman se začne z naslednjimi besedami: " Na dan\, ko je umrl Vivek O https://nd-mb.si/dogodek/maribere-kako-je-umrl-vivek-oji/
-URL:https://nd-mb.si/dogodek/maribere-kako-je-umrl-vivek-oji/
-END:VEVENT
-BEGIN:VEVENT
-UID:728ef21a08af7528@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261111T190000
-DTEND;TZID=Europe/Ljubljana:20261111T210000
-SUMMARY:Martinovanje v Mariboru
-LOCATION:Hiša Stare trte
-DESCRIPTION: https://najstarejsatrta.si/dogodek-naslov/
-URL:https://najstarejsatrta.si/dogodek-naslov/
-END:VEVENT
-BEGIN:VEVENT
-UID:c9c660e90457153d@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261111T193000
-DTEND;TZID=Europe/Ljubljana:20261111T213000
-SUMMARY:2. koncert cikla Carpe artem »Glasovi nove generacije«
-LOCATION:SNG Maribor
-DESCRIPTION:Kazinska dvorana https://www.sng-mb.si/event/2-koncert-cikla-carpe-artem-glasovi-nove-generacije/
-URL:https://www.sng-mb.si/event/2-koncert-cikla-carpe-artem-glasovi-nove-generacije/
-END:VEVENT
-BEGIN:VEVENT
-UID:b08d91dc51abb98c@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261111T193000
-DTEND;TZID=Europe/Ljubljana:20261111T213000
-SUMMARY:2. koncert cikla Carpe artem
-LOCATION:Kazinska dvorana Maribor
-DESCRIPTION: https://sngmb.mojekarte.si/si/2-koncert-cikla-carpe-artem/vstopnice-1213609.html
-URL:https://sngmb.mojekarte.si/si/2-koncert-cikla-carpe-artem/vstopnice-1213609.html
-END:VEVENT
-BEGIN:VEVENT
-UID:ec339e72d6a02014@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261111T193000
-DTEND;TZID=Europe/Ljubljana:20261111T213000
-SUMMARY:Glasovi nove generacije
-LOCATION:SNG Maribor: Kazinska dvorana
-DESCRIPTION: https://www.carpeartem.eu/cikel-carpe-artem-2627/glasovi-nove-generacije/
-URL:https://www.carpeartem.eu/cikel-carpe-artem-2627/glasovi-nove-generacije/
-END:VEVENT
-BEGIN:VEVENT
-UID:fc5425951c6a7824@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261112T100000
-DTEND;TZID=Europe/Ljubljana:20261112T120000
-SUMMARY:Kot noč in dan
-LOCATION:SNG Maribor
-DESCRIPTION:Cvetka Sokolov\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kot-noc-in-dan/
-URL:https://www.sng-mb.si/event/kot-noc-in-dan/
-END:VEVENT
-BEGIN:VEVENT
-UID:c5d5cb827561d37d@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261112T163000
-DTEND;TZID=Europe/Ljubljana:20261112T183000
-SUMMARY:16. ENIMATION: Stopimo izven okvirjev!
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Pred nami je 16. mednarodni festival otroškega in mladinskega filma ENIMATION!  Med 12. in 15. novembrom bo Vetrinjski dvor v Mariboru ponovno postal prostor mladih filmskih zgodb\, ustvarjalnih idej in neomejene domišljije. Letos vas vabimo\, da skupaj z nami pogledate  IZVEN OKVIRJEV / OUT OF THE BO https://nd-mb.si/dogodek/16-enimation-stopimo-izven-okvirjev/
-URL:https://nd-mb.si/dogodek/16-enimation-stopimo-izven-okvirjev/
-END:VEVENT
-BEGIN:VEVENT
-UID:f3baef5f7f5f6a63@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261112T180000
-DTEND;TZID=Europe/Ljubljana:20261112T200000
-SUMMARY:Jesenski TriviART
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Pridružite se nam na jesenski izdaji našega kviza o umetnosti\, kjer boste v dobri družbi lahko pokazali svoje znanje (ali spretnosti ugibanja) o literaturi\, glasbi\, vizualni umetnosti\, gledališču in filmu.\n\n \n\nPovežite se v ekipe (2–3 člani) ter ob prigrizkih in pijači preživite zabaven večer z  https://nd-mb.si/dogodek/jesenski-triviart/
-URL:https://nd-mb.si/dogodek/jesenski-triviart/
-END:VEVENT
-BEGIN:VEVENT
-UID:72f0f82fd5a9d3ef@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261112T190000
-DTEND;TZID=Europe/Ljubljana:20261112T210000
-SUMMARY:Pesmi\, prigode in panorame s poti
-LOCATION:Narodni dom Maribor
-DESCRIPTION:Bojan Sedmak (1958\, Maribor)\, diplomirani slovenist in filozof\, avtor dvajsetih knjig poezije\, esejev\, kritik\, kolumn\, dnevnikov\, maksim\, aforizmov in intervjujev ter nosilcev zvoka s kantavtorsko glasbo\, bo na literarnem večeru PESMI\, PRIGODE IN PANORAME S POTI ob fotografijah predstavil različna b https://nd-mb.si/dogodek/pesmi-prigode-in-panorame-s-poti/
-URL:https://nd-mb.si/dogodek/pesmi-prigode-in-panorame-s-poti/
-END:VEVENT
-BEGIN:VEVENT
-UID:107302e695df0f84@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261112T193000
-DTEND;TZID=Europe/Ljubljana:20261112T213000
-SUMMARY:Bajadera
-LOCATION:SNG Maribor
-DESCRIPTION:Ludwig Minkus · Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/bajadera/
-URL:https://www.sng-mb.si/event/bajadera/
-END:VEVENT
-BEGIN:VEVENT
-UID:038b41f8ec58d1e0@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261112T203000
-DTEND;TZID=Europe/Ljubljana:20261112T223000
-SUMMARY:Eyal Maoz’s Edom
-LOCATION:Mali oder Narodnega doma
-DESCRIPTION:Ko je leta 2014 mali oder Narodnega doma prvič zasedla skupina Abraxas\, najbrž nihče ni pričakoval vulkana\, ki je z odra bruhnil v občinstvo in ustvaril enega najbolj neponovljivih večerov v več kot 25-letni zgodovini cikla. Ključna odgovorna za zvočno atako sta bila varovanca Johna Zorna\, basist Sh https://nd-mb.si/dogodek/eyal-maozs-edom/
-URL:https://nd-mb.si/dogodek/eyal-maozs-edom/
-END:VEVENT
-BEGIN:VEVENT
-UID:9a653a760e66f68f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261113T100000
-DTEND;TZID=Europe/Ljubljana:20261113T120000
-SUMMARY:Kot noč in dan
-LOCATION:SNG Maribor
-DESCRIPTION:Cvetka Sokolov\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kot-noc-in-dan/
-URL:https://www.sng-mb.si/event/kot-noc-in-dan/
-END:VEVENT
-BEGIN:VEVENT
-UID:ffc1ffe92e5c330b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261113T163000
-DTEND;TZID=Europe/Ljubljana:20261113T183000
-SUMMARY:16. ENIMATION: Stopimo izven okvirjev!
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Vabimo vas na 16. mednarodni festival otroškega in mladinskega filma ENIMATION!\n\nMed 12. in 15. novembrom bo Vetrinjski dvor v Mariboru ponovno postal prostor mladih filmskih zgodb\, ustvarjalnih idej in neomejene domišljije. Letos vas vabimo\, da skupaj z nami pogledate  IZVEN OKVIRJEV / OUT OF THE https://nd-mb.si/dogodek/16-enimation-stopimo-izven-okvirjev-4/
-URL:https://nd-mb.si/dogodek/16-enimation-stopimo-izven-okvirjev-4/
-END:VEVENT
-BEGIN:VEVENT
-UID:31f3da5da9666703@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261113T190000
-DTEND;TZID=Europe/Ljubljana:20261113T210000
-SUMMARY:Hrup
-LOCATION:Klub KGB
-DESCRIPTION: https://klub-kgb.si/dogodki/2026/nov/hrup
-URL:https://klub-kgb.si/dogodki/2026/nov/hrup
-END:VEVENT
-BEGIN:VEVENT
-UID:ee5e75cff849b270@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261113T193000
-DTEND;TZID=Europe/Ljubljana:20261113T213000
-SUMMARY:Bajadera
-LOCATION:SNG Maribor
-DESCRIPTION:Ludwig Minkus · Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/bajadera/
-URL:https://www.sng-mb.si/event/bajadera/
-END:VEVENT
-BEGIN:VEVENT
-UID:4e6bce3b545e25c4@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261113T200000
-DTEND;TZID=Europe/Ljubljana:20261113T220000
-SUMMARY:Julijan Erič & Midnight Lightnin’
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Midnight Lightnin' je slovenska psyhadelic blues-rockovska zasedba\, ki jo sestavljajo trije člani Prismojenih Profesorjev Bluesa. Kitarist Julijan Erič je tudi izjemna slovenska reinkarnacija enega največjih virtuozov na električni kitari.\n\n \n\nPredprodaja na šanku in v spletni  Coda štacuni : 15 https://nd-mb.si/dogodek/julijan-eric-midnight-lightnin/
-URL:https://nd-mb.si/dogodek/julijan-eric-midnight-lightnin/
-END:VEVENT
-BEGIN:VEVENT
-UID:04a220af0672b9ef@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T100000
-DTEND;TZID=Europe/Ljubljana:20261114T120000
-SUMMARY:16. ENIMATION: Stopimo izven okvirjev!
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Vabimo vas na 16. mednarodni festival otroškega in mladinskega filma ENIMATION!\n\nMed 12. in 15. novembrom bo Vetrinjski dvor v Mariboru ponovno postal prostor mladih filmskih zgodb\, ustvarjalnih idej in neomejene domišljije. Letos vas vabimo\, da skupaj z nami pogledate  IZVEN OKVIRJEV / OUT OF THE https://nd-mb.si/dogodek/16-enimation-stopimo-izven-okvirjev-2/
-URL:https://nd-mb.si/dogodek/16-enimation-stopimo-izven-okvirjev-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:3642e212d6acbb1f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T100000
-DTEND;TZID=Europe/Ljubljana:20261114T120000
-SUMMARY:Nočne lučke z Anjo Kozel
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Na novembrski ustvarjalni delavnici bomo iz gline oblikovali nočne lučke\, skozi katere bo svetloba nežno prosevala skozi drobne luknjice in izrezane vzorce. Spoznali bomo osnovne tehnike ročnega oblikovanja ter ustvarili unikatne svetlobne objekte\, ki bodo v dom prinesli toplino in čarobno igro senc https://nd-mb.si/dogodek/nocne-lucke-z-anjo-kozel/
-URL:https://nd-mb.si/dogodek/nocne-lucke-z-anjo-kozel/
-END:VEVENT
-BEGIN:VEVENT
-UID:2f30c9b96c306970@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T100000
-DTEND;TZID=Europe/Ljubljana:20261114T120000
-SUMMARY:Arhitekta bova!
-LOCATION:Velika dvorana LGM
-DESCRIPTION: https://www.minoriti.si/dogodki/arhitektabova-34710
-URL:https://www.minoriti.si/dogodki/arhitektabova-34710
-END:VEVENT
-BEGIN:VEVENT
-UID:07f86275303eb21a@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T183000
-DTEND;TZID=Europe/Ljubljana:20261114T203000
-SUMMARY:speča hiša v Vetrinjcu | predstavitev prvenke Alje Pušič
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Vabljeni na predstavitev pesniške prvenke  speča hiša \, ki je pravkar izšla pri JSKD v sklopu Festivala mlade literature Urška. Literarni večer bo v soboto\, 14. 11. 2026\, ob 18:30.\n\nAvtorica\, Alja Pušič\, in moderatorka ter nekdanja mentorica\, Nina Medved\, vas bosta s pogovorom popeljali skozi pros https://nd-mb.si/dogodek/speca-hisa-v-vetrinjcu-predstavitev-prvenke-alje-pusic/
-URL:https://nd-mb.si/dogodek/speca-hisa-v-vetrinjcu-predstavitev-prvenke-alje-pusic/
-END:VEVENT
-BEGIN:VEVENT
-UID:db686917c3734b2b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T190000
-DTEND;TZID=Europe/Ljubljana:20261114T210000
-SUMMARY:Mutivator
-LOCATION:Mali oder Narodnega doma
-DESCRIPTION:Mutivator je topla monokomedija o človeku\, ki prodaja upanje drugim\, medtem ko ga sam najbolj potrebuje. O velikih sanjah\, majhnih katastrofah in o tem\, kako daleč lahko človeka pripelje samozavest. Tudi kadar nima popolnoma nobene zveze z realnostjo.\n\nToda Bruno Hakl ni poraženec. Bruno je človek https://nd-mb.si/dogodek/mutivator/
-URL:https://nd-mb.si/dogodek/mutivator/
-END:VEVENT
-BEGIN:VEVENT
-UID:ab466273d7409fde@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T190000
-DTEND;TZID=Europe/Ljubljana:20261114T210000
-SUMMARY:I LOVE 80'S PARTY
-LOCATION:Rozmarin
-DESCRIPTION: https://www.rozmaringroup.si/Dogodki/dogodek/i-love-80-s-party-25
-URL:https://www.rozmaringroup.si/Dogodki/dogodek/i-love-80-s-party-25
-END:VEVENT
-BEGIN:VEVENT
-UID:f29213721225a0c5@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T193000
-DTEND;TZID=Europe/Ljubljana:20261114T213000
-SUMMARY:Bajadera
-LOCATION:SNG Maribor
-DESCRIPTION:Ludwig Minkus · Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/bajadera/
-URL:https://www.sng-mb.si/event/bajadera/
-END:VEVENT
-BEGIN:VEVENT
-UID:6e1e69ed6edf744f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261114T200000
-DTEND;TZID=Europe/Ljubljana:20261114T220000
-SUMMARY:Željko Bebek
-LOCATION:Dvorana Tabor
-DESCRIPTION: https://www.facebook.com/events/koresova-ulica-7-2000-maribor-slovenija/%C5%BEeljko-bebek-maribor-dvorana-tabor/1465541275123555/
-URL:https://www.facebook.com/events/koresova-ulica-7-2000-maribor-slovenija/%C5%BEeljko-bebek-maribor-dvorana-tabor/1465541275123555/
-END:VEVENT
-BEGIN:VEVENT
-UID:854c79eb8694f4f4@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261115T010000
-DTEND;TZID=Europe/Ljubljana:20261115T030000
-SUMMARY:16. ENIMATION: Stopimo izven okvirjev!
-LOCATION:Narodni dom Maribor
-DESCRIPTION:Vabimo vas na 16. mednarodni festival otroškega in mladinskega filma ENIMATION!\n\nMed 12. in 15. novembrom bo Vetrinjski dvor v Mariboru ponovno postal prostor mladih filmskih zgodb\, ustvarjalnih idej in neomejene domišljije. Letos vas vabimo\, da skupaj z nami pogledate  IZVEN OKVIRJEV / OUT OF THE https://nd-mb.si/dogodek/16-enimation-stopimo-izven-okvirjev-3/
-URL:https://nd-mb.si/dogodek/16-enimation-stopimo-izven-okvirjev-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:52abd50a33049a2b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261115T100000
-DTEND;TZID=Europe/Ljubljana:20261220T100000
-SUMMARY:Kreativni val v Kulturnem inkubatorju
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/11/15/kreativni-val-v-kulturnem-inkubatorju
-URL:https://mkc.si/koledar/2026/11/15/kreativni-val-v-kulturnem-inkubatorju
-END:VEVENT
-BEGIN:VEVENT
-UID:e339175693cc6fc6@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261115T110000
-DTEND;TZID=Europe/Ljubljana:20261115T130000
-SUMMARY:Kako je Mravljica postala Huda
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:1. predstava Abonmaja Kekec 2026/2027 \n\n \n\nRomana Krajnčan\, najbolj priljubljena slovenska ustvarjalka za otroke\, se vrača na oder z novo čarobno glasbeno pustolovščino!\n\nDružinski muzikal  Kako je Mravljica postala Huda  nas popelje v glasbeno vesolje zavozlanih pesmic. Da bi jih razvozlali\,  https://nd-mb.si/dogodek/kako-je-mravljica-postala-huda/
-URL:https://nd-mb.si/dogodek/kako-je-mravljica-postala-huda/
-END:VEVENT
-BEGIN:VEVENT
-UID:e1cb3c4ce638ca58@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261116T100000
-DTEND;TZID=Europe/Ljubljana:20261116T120000
-SUMMARY:Likovna semena 2026
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:V mesecu novembru bo v razstavišču Vetrinjski dvor gostila razstava Likovna semena 2026\, ki jo pripravljajo Društvo likovnih pedagogov Pedagoški liki\, Društvo Mars in Narodni dom Maribor. Razstava bo na ogled med 6. in 20. novembrom 2026 ter bo predstavila izbor otroških in mladinskih likovnih del u https://nd-mb.si/dogodek/likovna-semena-2026/
-URL:https://nd-mb.si/dogodek/likovna-semena-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:08f447243bb17c35@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261116T110000
-DTEND;TZID=Europe/Ljubljana:20261120T120000
-SUMMARY:Festival Mladi Maribor 2026
-LOCATION:Različne lokacije v Mariboru
-DESCRIPTION: https://mkc.si/koledar/2026/11/16/festival-mladi-maribor-2026
-URL:https://mkc.si/koledar/2026/11/16/festival-mladi-maribor-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:fbea1ffa42c51ebd@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261116T163000
-DTEND;TZID=Europe/Ljubljana:20261116T183000
-SUMMARY:Likovna šola s Polono\, 6+
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kjer radovednost sreča umetnost \n\nKaj vidimo in občutimo\, če pogledamo svet malo drugače – bolj pozorno in zavzeto? V kakšne fantazijske svetove in čudovite podobe nas lahko popeljejo domišljija\, ostro oko in spretni prsti? Kako iz črte\, madeža\, barv in oblik nastane nekaj čisto našega in osupljiv https://nd-mb.si/dogodek/likovna-sola-s-polono-6/
-URL:https://nd-mb.si/dogodek/likovna-sola-s-polono-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:9a6f3abad925f7fd@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261116T163000
-DTEND;TZID=Europe/Ljubljana:20261116T183000
-SUMMARY:Šola animiranega filma\, 8+
-LOCATION:Partizanska cesta 12
-DESCRIPTION:Ko se risba premakne. Ko predmet oživi. Ko ideja postane film.\n\nKako doseči\, da risba oživi? Kako premakniti predmet\, ne da bi ga zares premaknili? In kako iz množice fotografij ustvariti čisto pravi animirani film?\n\nV laboratoriju za animacijo oz. šoli animiranega filma bodo otroci skozi igro\,  https://nd-mb.si/dogodek/sola-animiranega-filma-8/
-URL:https://nd-mb.si/dogodek/sola-animiranega-filma-8/
-END:VEVENT
-BEGIN:VEVENT
-UID:c20d7d815b9eb048@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261116T200000
-DTEND;TZID=Europe/Ljubljana:20261116T220000
-SUMMARY:Zadnja večerja
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:1. predstava Abonmaja Komedja 2026/2027 \n\n \n\nZadnja večerja je predstava o dveh čisto običajnih ljudeh\, ki se v enem samem popoldnevu znajdeta ujeta v vrtincu nesporazumov\, naključij in »dobronamernih« ljudi okoli sebe.\n\nGre za toplo\, igrivo in povsem odbito komedijo\, ki občinstvo drži v smehu https://nd-mb.si/dogodek/zadnja-vecerja/
-URL:https://nd-mb.si/dogodek/zadnja-vecerja/
-END:VEVENT
-BEGIN:VEVENT
 UID:762f795218a2aa90@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261117T100000
 DTEND;TZID=Europe/Ljubljana:20261117T120000
@@ -399,42 +12,6 @@ SUMMARY:Kako sta Bibi in Gusti sipala srečo
 LOCATION:SNG Maribor
 DESCRIPTION:Ida Mlakar\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
 URL:https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
-END:VEVENT
-BEGIN:VEVENT
-UID:f2e990d92c3f110a@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261117T100000
-DTEND;TZID=Europe/Ljubljana:20261117T120000
-SUMMARY:Klasično: Marimba
-LOCATION:Dvorana Union
-DESCRIPTION:2. koncert Mladinskega cikla 2026/2027\n\n \n\n   Nežka Prosenjak \, marimba  \n\n \n\n  Komentirani koncert  \n\n  Nežka Prosenjak  je uveljavljena slovenska tolkalka\, ki se osredotoča predvsem na marimbo. Živi in ustvarja v Švici\, kjer nastopa kot solistka\, orkestrska glasbenica in članica različni https://nd-mb.si/dogodek/klasicno-marimba/
-URL:https://nd-mb.si/dogodek/klasicno-marimba/
-END:VEVENT
-BEGIN:VEVENT
-UID:223385ed896f6c33@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261117T163000
-DTEND;TZID=Europe/Ljubljana:20261117T183000
-SUMMARY:Mali modni studio\, 6+
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Iz blaga\, niti in domišljije ustvarjamo čisto svoje izdelke.\n\nKaj vse lahko nastane iz blaga\, preje\, šivanke in malo domišljije? Na celoletnem tečaju Mali modni studio oz. moda za najmlajše bodo otroci raziskovali svet tekstila\, spoznavali različne materiale in tehnike ter se učili\, kako svoje ide https://nd-mb.si/dogodek/mali-modni-studio-6/
-URL:https://nd-mb.si/dogodek/mali-modni-studio-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:925a6c76c2be63e6@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261117T173000
-DTEND;TZID=Europe/Ljubljana:20261117T193000
-SUMMARY:Mladinski modni studio\, 10+
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kaj bi si zašil_a\, če bi lahko ustvaril_a čisto svoj modni kos?\n\nMladinski modni studio je prostor za vse\, ki jih zanima moda\, tekstil\, oblikovanje in ustvarjanje z rokami. Skozi leto bomo raziskovali\, kako iz ideje nastane izdelek – od prve skice in izbire materiala do krojenja\, šivanja in končne https://nd-mb.si/dogodek/mladinski-modni-studio-10/
-URL:https://nd-mb.si/dogodek/mladinski-modni-studio-10/
-END:VEVENT
-BEGIN:VEVENT
-UID:617a74bee65b89f6@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261117T180000
-DTEND;TZID=Europe/Ljubljana:20261117T200000
-SUMMARY:Alpski Ranko
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja Kontrabant d.o.o. \n\n \n\nTretji\, zadnji del komične trilogije superzabavnega Ranka Babića!\n\n 10 polnih let\, skupaj več kot 630 ponovitev pred polnimi dvoranami širom po Sloveniji in skoraj 200.000 o https://nd-mb.si/dogodek/alpski-ranko-6/
-URL:https://nd-mb.si/dogodek/alpski-ranko-6/
 END:VEVENT
 BEGIN:VEVENT
 UID:9c850d55c1a3cc7a@kulturko
@@ -446,24 +23,6 @@ DESCRIPTION:Društvo Trafika je v zadnjih letih v sodelovanju s fotografom in sn
 URL:https://nd-mb.si/dogodek/skok-cez-plot/
 END:VEVENT
 BEGIN:VEVENT
-UID:eaf38ee27c718f32@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261117T230000
-DTEND;TZID=Europe/Ljubljana:20261118T010000
-SUMMARY:KMŠ FUREŽ || Kingston
-LOCATION:ŠTUK
-DESCRIPTION:📅 17. november 2026 📍 ŠTUK\, Maribor 🎟️ 🕘 14.00–19.00: furež na pokritem atriju 🕘 23.00–3.00: Skupina Kingston v dvorani Čtiva še nam ni zmanjkalo. Furež je nazaj! 📚🐷 KMŠ FUREŽ se 17. novembra vrača na ŠTUK. Spet bo z nami mesar Franček\, ki nam bo kot izkušeni bralec delil obvezno čtivo za prihajajoč https://vstopnice.stuk.org/izdelek/kms-furez-kingston/
-URL:https://vstopnice.stuk.org/izdelek/kms-furez-kingston/
-END:VEVENT
-BEGIN:VEVENT
-UID:af8af3d5ee987508@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261118T080000
-DTEND;TZID=Europe/Ljubljana:20261119T160000
-SUMMARY:MKC Maribor na Kariernem sejmu 2026
-LOCATION:UŠC Leona Štuklja
-DESCRIPTION: https://mkc.si/koledar/2026/11/18/mkc-maribor-na-kariernem-sejmu-2026
-URL:https://mkc.si/koledar/2026/11/18/mkc-maribor-na-kariernem-sejmu-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:2a1969853fc7b251@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261118T100000
 DTEND;TZID=Europe/Ljubljana:20261118T120000
@@ -471,42 +30,6 @@ SUMMARY:Kako sta Bibi in Gusti sipala srečo
 LOCATION:SNG Maribor
 DESCRIPTION:Ida Mlakar\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
 URL:https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
-END:VEVENT
-BEGIN:VEVENT
-UID:063f8ed9ebb216fc@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261118T100000
-DTEND;TZID=Europe/Ljubljana:20261118T120000
-SUMMARY:Festival Enimation
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:FESTIVAL ENIMATION \, 16. Mednarodni festival otroškega in mladinskega filma \n Festival ENIMATION že šestnajsto leto odpira prostor domišljiji\, ustvarjalnosti in glasu mladih filmskih ustvarjalcev z vsega sveta. Skupaj bomo raziskovali moč zgodb\, domišljijo in svet skozi oči mladih ustvarjalcev na t https://nd-mb.si/dogodek/festival-enimation-6/
-URL:https://nd-mb.si/dogodek/festival-enimation-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:078eb36acd70a4ff@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261118T163000
-DTEND;TZID=Europe/Ljubljana:20261118T183000
-SUMMARY:Mala šola mozaika
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kamenček\, košček stekla\, malo domišljije – in nastane mozaik.\n\nMozaik je ena najstarejših likovnih tehnik na svetu. A čeprav so z njim okraševali tla in stene že pred tisočletji\, je lahko danes prav tako igriv\, barvit in čisto naš.\n\nNa Mali šoli mozaika bomo raziskovali\, kaj vse lahko ustvarimo  https://nd-mb.si/dogodek/mala-sola-mozaika/
-URL:https://nd-mb.si/dogodek/mala-sola-mozaika/
-END:VEVENT
-BEGIN:VEVENT
-UID:2a1382a923fb8c61@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261118T180000
-DTEND;TZID=Europe/Ljubljana:20261118T200000
-SUMMARY:Šola mozaika\, 15+
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Od majhnih koščkov do velike ideje.\n\nMozaik je umetnost sestavljanja. Iz kamna\, keramike\, stekla in drugih materialov nastajajo podobe\, vzorci\, teksture in predmeti\, pri katerih ima svoje mesto vsak posamezen košček.\n\nNa celoletni Šoli mozaika bomo raziskovali tako klasične kot sodobne pristope  https://nd-mb.si/dogodek/sola-mozaika-15/
-URL:https://nd-mb.si/dogodek/sola-mozaika-15/
-END:VEVENT
-BEGIN:VEVENT
-UID:b0c379f936b237d2@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261118T190000
-DTEND;TZID=Europe/Ljubljana:20261118T210000
-SUMMARY:Večer družabnih iger
-LOCATION:ŠTUK
-DESCRIPTION:📅 18. november ⏰ od 17.00 dalje Si za malo druženja in tekmovanja? Pridi na ŠTUK\, kjer te čaka večer družabnih iger in različnih izzivov. 🏆 Osrednji del večera: turnir v Activityju ⚽️ Namizni nogomet 🎯 Pikado 🏀 Met na koš 🎲 In še kup družabnih iger za sproščeno igranje. Najdi partnerja za Activity\,  https://vstopnice.stuk.org/izdelek/vecer-druzabnih-iger-2/
-URL:https://vstopnice.stuk.org/izdelek/vecer-druzabnih-iger-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:dcbc1f7535f48a30@kulturko
@@ -518,40 +41,22 @@ DESCRIPTION:2. koncert Komornega cikla 2026/2027 \n\n \n\n  Dejan Lazić  \,
 URL:https://nd-mb.si/dogodek/mozart/
 END:VEVENT
 BEGIN:VEVENT
-UID:1479570c09ade4d5@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261118T200000
-DTEND;TZID=Europe/Ljubljana:20261118T220000
-SUMMARY:Studio za animirani film – odrasli
-LOCATION:Partizanska cesta 12
-DESCRIPTION:Animacija za vse\, ki bi radi nekaj naredili z rokami\, slikami\, predmeti in domišljijo.\n\nAnimacijski atelje je namenjen vsem\, ki jih zanima animirani film\, pa naj se z njim srečujete prvič ali pa bi radi preizkusili tehnike\, ki jih še ne poznate.\n\nVsak tematski sklop bo prinesel nov ustvarjalni i https://nd-mb.si/dogodek/studio-za-animirani-film-odrasli/
-URL:https://nd-mb.si/dogodek/studio-za-animirani-film-odrasli/
+UID:821e977bda3b5548@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261119T150000
+DTEND;TZID=Europe/Ljubljana:20261119T170000
+SUMMARY:Klasično: Marimba
+LOCATION:Dvorana Union
+DESCRIPTION:2. koncert Mladinskega cikla 2026/2027\n\n \n\n   Nežka Prosenjak \, marimba  \n\n \n\n  Komentirani koncert  \n\n  Nežka Prosenjak  je uveljavljena slovenska tolkalka\, ki se osredotoča predvsem na marimbo. Živi in ustvarja v Švici\, kjer nastopa kot solistka\, orkestrska glasbenica in članica različni https://nd-mb.si/dogodek/klasicno-marimba/
+URL:https://nd-mb.si/dogodek/klasicno-marimba/
 END:VEVENT
 BEGIN:VEVENT
-UID:424ebb4fa0677160@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261119T163000
-DTEND;TZID=Europe/Ljubljana:20261119T183000
-SUMMARY:Likovna šola s Polono\, 9+
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kjer radovednost sreča umetnost \n\nKaj vidimo in občutimo\, če pogledamo svet malo drugače – bolj pozorno in zavzeto? V kakšne fantazijske svetove in čudovite podobe nas lahko popeljejo domišljija\, ostro oko in spretni prsti? Kako iz črte\, madeža\, barv in oblik nastane nekaj čisto našega in osupljiv https://nd-mb.si/dogodek/likovna-sola-s-polono-9/
-URL:https://nd-mb.si/dogodek/likovna-sola-s-polono-9/
-END:VEVENT
-BEGIN:VEVENT
-UID:5051569563600dae@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261119T163000
-DTEND;TZID=Europe/Ljubljana:20261119T183000
-SUMMARY:Studio za animirani film – mladi
-LOCATION:Partizanska cesta 12
-DESCRIPTION:Animacija ni samo tehnika. Je način\, kako lahko idejo spraviš v gibanje.\n\nKaj lahko poveš z animacijo\, česar ne moreš povedati z eno samo sliko? Kako nastane gibanje? Kaj se zgodi\, ko fotografiji dodaš še eno – in še eno?\n\nAnimacijski laboratorij za mlade je prostor za raziskovanje animiranega f https://nd-mb.si/dogodek/studio-za-animirani-film-mladi/
-URL:https://nd-mb.si/dogodek/studio-za-animirani-film-mladi/
-END:VEVENT
-BEGIN:VEVENT
-UID:61ad56649ba80725@kulturko
+UID:d8c6c0232a52f620@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261119T190000
 DTEND;TZID=Europe/Ljubljana:20261119T210000
-SUMMARY:TV Poper v živo
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:Tv Poper je nazaj!  \n\nŠe bolj aktualen\, še bolj drzen in še bolj v živo\, ker bo dejansko v živo. Prvaki družbene in politične satire\, so se po 20ih letih ponovno zbrali\, da nas spet nasmejijo s svojimi pogledi in komentarji na današnji svet. Boris Kobal\, Gojc Lešnjak\, Nataša Tič Ralijan\, Boris Dev https://nd-mb.si/dogodek/tv-poper-v-zivo/
-URL:https://nd-mb.si/dogodek/tv-poper-v-zivo/
+SUMMARY:Bolivija in Peru
+LOCATION:Narodni dom Maribor
+DESCRIPTION:Leta 2017 sva se z ženo Tanjo v lastni režiji podala na enomesečno potovanje po Boliviji in Peruju. Pot naju je vodila od kolonialnih mest Sucre in Potosi\, kjer je bil svoj čas eden največjih rudnikov srebra na svetu na nadmorski višini več kot 4000 m\, preko Altiplana od Tupize do slanih ravnin Sala https://nd-mb.si/dogodek/bolivija-in-peru/
+URL:https://nd-mb.si/dogodek/bolivija-in-peru/
 END:VEVENT
 BEGIN:VEVENT
 UID:56afde2ac03bf9d7@kulturko
@@ -570,6 +75,15 @@ SUMMARY:Kako sta Bibi in Gusti sipala srečo
 LOCATION:SNG Maribor
 DESCRIPTION:Ida Mlakar\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
 URL:https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
+END:VEVENT
+BEGIN:VEVENT
+UID:f4526daac1576c0c@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261120T100000
+DTEND;TZID=Europe/Ljubljana:20261120T120000
+SUMMARY:Likovna semena 2026
+LOCATION:Vetrinjski Dvor
+DESCRIPTION:V mesecu novembru bo v razstavišču Vetrinjski dvor gostila razstava Likovna semena 2026\, ki jo pripravljajo Društvo likovnih pedagogov Pedagoški liki\, Društvo Mars in Narodni dom Maribor. Razstava bo na ogled med 6. in 20. novembrom 2026 ter bo predstavila izbor otroških in mladinskih likovnih del u https://nd-mb.si/dogodek/likovna-semena-2026/
+URL:https://nd-mb.si/dogodek/likovna-semena-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:5978b35bf4e5b784@kulturko
@@ -599,6 +113,15 @@ DESCRIPTION:RANR  so eno izmed vidnejših imen novega vala slovenske glasbene sc
 URL:https://nd-mb.si/dogodek/raner-on-the-plateau-v-vetrinjcu/
 END:VEVENT
 BEGIN:VEVENT
+UID:ef8149510a02218e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261120T200000
+DTEND;TZID=Europe/Ljubljana:20261120T220000
+SUMMARY:Zadnja večerja
+LOCATION:Dvorana generala Maistra
+DESCRIPTION:1. predstava Abonmaja Komedja 2026/2027 \n\n \n\nZadnja večerja je predstava o dveh čisto običajnih ljudeh\, ki se v enem samem popoldnevu znajdeta ujeta v vrtincu nesporazumov\, naključij in »dobronamernih« ljudi okoli sebe.\n\nGre za toplo\, igrivo in povsem odbito komedijo\, ki občinstvo drži v smehu https://nd-mb.si/dogodek/zadnja-vecerja/
+URL:https://nd-mb.si/dogodek/zadnja-vecerja/
+END:VEVENT
+BEGIN:VEVENT
 UID:ad685f4b9c1cccf5@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261120T200000
 DTEND;TZID=Europe/Ljubljana:20261120T220000
@@ -615,15 +138,6 @@ SUMMARY:40 let Brendijeve glasbe
 LOCATION:Dvorana Tabor
 DESCRIPTION: https://www.facebook.com/events/965770649184332/
 URL:https://www.facebook.com/events/965770649184332/
-END:VEVENT
-BEGIN:VEVENT
-UID:e4161e49756df376@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261120T200000
-DTEND;TZID=Europe/Ljubljana:20261120T220000
-SUMMARY:ELVIS JACKSON\, The Last Supper\, Blame Betty\, NUFO
-LOCATION:MC Pekarna
-DESCRIPTION: https://www.pekarna.net/napovednik/elvis-jackson-the-last-supper-blame-betty/
-URL:https://www.pekarna.net/napovednik/elvis-jackson-the-last-supper-blame-betty/
 END:VEVENT
 BEGIN:VEVENT
 UID:29af338064d649db@kulturko
@@ -680,15 +194,6 @@ DESCRIPTION: https://gt22.si/premiera-pissed/
 URL:https://gt22.si/premiera-pissed/
 END:VEVENT
 BEGIN:VEVENT
-UID:d3233bc113b31443@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261121T200000
-DTEND;TZID=Europe/Ljubljana:20261121T220000
-SUMMARY:Überkrajina
-LOCATION:SNG Maribor
-DESCRIPTION:Nina Ramšak Marković in Milan Ramšak Marković · Dvorana Frana Žižka https://www.sng-mb.si/event/uberkrajina/
-URL:https://www.sng-mb.si/event/uberkrajina/
-END:VEVENT
-BEGIN:VEVENT
 UID:15fcf3a0d64cc550@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261121T200000
 DTEND;TZID=Europe/Ljubljana:20261121T220000
@@ -696,6 +201,15 @@ SUMMARY:Vojna nima ženskega obraza
 LOCATION:SNG Maribor
 DESCRIPTION:Svetlana Aleksijevič · Mali oder https://www.sng-mb.si/event/vojna-nima-zenskega-obraza/
 URL:https://www.sng-mb.si/event/vojna-nima-zenskega-obraza/
+END:VEVENT
+BEGIN:VEVENT
+UID:d3233bc113b31443@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261121T200000
+DTEND;TZID=Europe/Ljubljana:20261121T220000
+SUMMARY:Überkrajina
+LOCATION:SNG Maribor
+DESCRIPTION:Nina Ramšak Marković in Milan Ramšak Marković · Dvorana Frana Žižka https://www.sng-mb.si/event/uberkrajina/
+URL:https://www.sng-mb.si/event/uberkrajina/
 END:VEVENT
 BEGIN:VEVENT
 UID:87f65bbb1fd24310@kulturko
@@ -723,6 +237,24 @@ SUMMARY:Kako sta Bibi in Gusti sipala srečo
 LOCATION:SNG Maribor
 DESCRIPTION:Ida Mlakar\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
 URL:https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
+END:VEVENT
+BEGIN:VEVENT
+UID:f946477052a973cb@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261123T163000
+DTEND;TZID=Europe/Ljubljana:20261123T183000
+SUMMARY:Likovna šola s Polono\, 6+
+LOCATION:Vetrinjski Dvor
+DESCRIPTION:Kjer radovednost sreča umetnost \n\nKaj vidimo in občutimo\, če pogledamo svet malo drugače – bolj pozorno in zavzeto? V kakšne fantazijske svetove in čudovite podobe nas lahko popeljejo domišljija\, ostro oko in spretni prsti? Kako iz črte\, madeža\, barv in oblik nastane nekaj čisto našega in osupljiv https://nd-mb.si/dogodek/likovna-sola-s-polono-6/
+URL:https://nd-mb.si/dogodek/likovna-sola-s-polono-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:aac9b4c3b00a2f9c@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261123T163000
+DTEND;TZID=Europe/Ljubljana:20261123T183000
+SUMMARY:Šola animiranega filma\, 8+
+LOCATION:Partizanska cesta 12
+DESCRIPTION:Ko se risba premakne. Ko predmet oživi. Ko ideja postane film.\n\nKako doseči\, da risba oživi? Kako premakniti predmet\, ne da bi ga zares premaknili? In kako iz množice fotografij ustvariti čisto pravi animirani film?\n\nV laboratoriju za animacijo oz. šoli animiranega filma bodo otroci skozi igro\,  https://nd-mb.si/dogodek/sola-animiranega-filma-8/
+URL:https://nd-mb.si/dogodek/sola-animiranega-filma-8/
 END:VEVENT
 BEGIN:VEVENT
 UID:abd641fcee32d426@kulturko
@@ -770,6 +302,24 @@ DESCRIPTION: https://mkc.si/koledar/2026/11/24/delavnica-izdelovanje-praznicnih-
 URL:https://mkc.si/koledar/2026/11/24/delavnica-izdelovanje-praznicnih-okraskov
 END:VEVENT
 BEGIN:VEVENT
+UID:02cc34b46eb124b7@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261124T163000
+DTEND;TZID=Europe/Ljubljana:20261124T183000
+SUMMARY:Mali modni studio\, 6+
+LOCATION:Vetrinjski Dvor
+DESCRIPTION:Iz blaga\, niti in domišljije ustvarjamo čisto svoje izdelke.\n\nKaj vse lahko nastane iz blaga\, preje\, šivanke in malo domišljije? Na celoletnem tečaju Mali modni studio oz. moda za najmlajše bodo otroci raziskovali svet tekstila\, spoznavali različne materiale in tehnike ter se učili\, kako svoje ide https://nd-mb.si/dogodek/mali-modni-studio-6/
+URL:https://nd-mb.si/dogodek/mali-modni-studio-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:2b465d9dd078994a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261124T173000
+DTEND;TZID=Europe/Ljubljana:20261124T193000
+SUMMARY:Mladinski modni studio\, 10+
+LOCATION:Vetrinjski Dvor
+DESCRIPTION:Kaj bi si zašil_a\, če bi lahko ustvaril_a čisto svoj modni kos?\n\nMladinski modni studio je prostor za vse\, ki jih zanima moda\, tekstil\, oblikovanje in ustvarjanje z rokami. Skozi leto bomo raziskovali\, kako iz ideje nastane izdelek – od prve skice in izbire materiala do krojenja\, šivanja in končne https://nd-mb.si/dogodek/mladinski-modni-studio-10/
+URL:https://nd-mb.si/dogodek/mladinski-modni-studio-10/
+END:VEVENT
+BEGIN:VEVENT
 UID:fdbeb699ba03c953@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261124T193000
 DTEND;TZID=Europe/Ljubljana:20261124T213000
@@ -806,6 +356,24 @@ DESCRIPTION:Cvetka Sokolov\, Maja Borin · Komorni oder https://www.sng-mb.si/ev
 URL:https://www.sng-mb.si/event/kot-noc-in-dan/
 END:VEVENT
 BEGIN:VEVENT
+UID:857efaa1528c9ae0@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261125T100000
+DTEND;TZID=Europe/Ljubljana:20261125T120000
+SUMMARY:Festival Enimation
+LOCATION:Vetrinjski Dvor
+DESCRIPTION:FESTIVAL ENIMATION \, 16. Mednarodni festival otroškega in mladinskega filma \n Festival ENIMATION že šestnajsto leto odpira prostor domišljiji\, ustvarjalnosti in glasu mladih filmskih ustvarjalcev z vsega sveta. Skupaj bomo raziskovali moč zgodb\, domišljijo in svet skozi oči mladih ustvarjalcev na t https://nd-mb.si/dogodek/festival-enimation-6/
+URL:https://nd-mb.si/dogodek/festival-enimation-6/
+END:VEVENT
+BEGIN:VEVENT
+UID:97dbbb2676d5e339@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261125T163000
+DTEND;TZID=Europe/Ljubljana:20261125T183000
+SUMMARY:Mala šola mozaika
+LOCATION:Vetrinjski Dvor
+DESCRIPTION:Kamenček\, košček stekla\, malo domišljije – in nastane mozaik.\n\nMozaik je ena najstarejših likovnih tehnik na svetu. A čeprav so z njim okraševali tla in stene že pred tisočletji\, je lahko danes prav tako igriv\, barvit in čisto naš.\n\nNa Mali šoli mozaika bomo raziskovali\, kaj vse lahko ustvarimo  https://nd-mb.si/dogodek/mala-sola-mozaika/
+URL:https://nd-mb.si/dogodek/mala-sola-mozaika/
+END:VEVENT
+BEGIN:VEVENT
 UID:67d3c39a3146b713@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261125T170000
 DTEND;TZID=Europe/Ljubljana:20261125T190000
@@ -813,6 +381,15 @@ SUMMARY:Testiranja na spolno prenosljive okužbe za moške\, ki imajo spolne odn
 LOCATION:MKC Maribor
 DESCRIPTION: https://mkc.si/koledar/2026/11/25/testiranja-na-spolno-prenosljive-okuzbe-za-moske
 URL:https://mkc.si/koledar/2026/11/25/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+END:VEVENT
+BEGIN:VEVENT
+UID:36a0b4232e255f03@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261125T180000
+DTEND;TZID=Europe/Ljubljana:20261125T200000
+SUMMARY:Šola mozaika\, 15+
+LOCATION:Vetrinjski Dvor
+DESCRIPTION:Od majhnih koščkov do velike ideje.\n\nMozaik je umetnost sestavljanja. Iz kamna\, keramike\, stekla in drugih materialov nastajajo podobe\, vzorci\, teksture in predmeti\, pri katerih ima svoje mesto vsak posamezen košček.\n\nNa celoletni Šoli mozaika bomo raziskovali tako klasične kot sodobne pristope  https://nd-mb.si/dogodek/sola-mozaika-15/
+URL:https://nd-mb.si/dogodek/sola-mozaika-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:056b4628d714d837@kulturko
@@ -824,6 +401,24 @@ DESCRIPTION: https://www.minoriti.si/dogodki/mizarjevazgodba-36739
 URL:https://www.minoriti.si/dogodki/mizarjevazgodba-36739
 END:VEVENT
 BEGIN:VEVENT
+UID:ea0d3bf19fd2b7d0@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261125T180000
+DTEND;TZID=Europe/Ljubljana:20261125T200000
+SUMMARY:Knjižni klub: Bookworm Society
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2026/11/25/knjizni-klub-bookworm-society
+URL:https://mkc.si/koledar/2026/11/25/knjizni-klub-bookworm-society
+END:VEVENT
+BEGIN:VEVENT
+UID:1a5cbc07e50da454@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261125T180000
+DTEND;TZID=Europe/Ljubljana:20270107T180000
+SUMMARY:[Galerija Media Nox] Kaj bi bil človek\, če ti je težko biti človek?
+LOCATION:Galerija Media Nox
+DESCRIPTION: https://mkc.si/koledar/2026/11/25/galerija-media-nox-razstava-studentov-pef
+URL:https://mkc.si/koledar/2026/11/25/galerija-media-nox-razstava-studentov-pef
+END:VEVENT
+BEGIN:VEVENT
 UID:9f6b3ea581885c4b@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261125T190000
 DTEND;TZID=Europe/Ljubljana:20261125T220000
@@ -831,6 +426,15 @@ SUMMARY:Banda ferdamana: Impro noir
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2026/11/25/banda-ferdamana-impro-noir
 URL:https://mkc.si/koledar/2026/11/25/banda-ferdamana-impro-noir
+END:VEVENT
+BEGIN:VEVENT
+UID:d193dae8b1cbc88a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261125T200000
+DTEND;TZID=Europe/Ljubljana:20261125T220000
+SUMMARY:Studio za animirani film – odrasli
+LOCATION:Partizanska cesta 12
+DESCRIPTION:Animacija za vse\, ki bi radi nekaj naredili z rokami\, slikami\, predmeti in domišljijo.\n\nAnimacijski atelje je namenjen vsem\, ki jih zanima animirani film\, pa naj se z njim srečujete prvič ali pa bi radi preizkusili tehnike\, ki jih še ne poznate.\n\nVsak tematski sklop bo prinesel nov ustvarjalni i https://nd-mb.si/dogodek/studio-za-animirani-film-odrasli/
+URL:https://nd-mb.si/dogodek/studio-za-animirani-film-odrasli/
 END:VEVENT
 BEGIN:VEVENT
 UID:12dea035f0dee45f@kulturko
@@ -849,6 +453,24 @@ SUMMARY:Kot noč in dan
 LOCATION:SNG Maribor
 DESCRIPTION:Cvetka Sokolov\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kot-noc-in-dan/
 URL:https://www.sng-mb.si/event/kot-noc-in-dan/
+END:VEVENT
+BEGIN:VEVENT
+UID:3f9042d93cbbd76d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261126T163000
+DTEND;TZID=Europe/Ljubljana:20261126T183000
+SUMMARY:Likovna šola s Polono\, 9+
+LOCATION:Vetrinjski Dvor
+DESCRIPTION:Kjer radovednost sreča umetnost \n\nKaj vidimo in občutimo\, če pogledamo svet malo drugače – bolj pozorno in zavzeto? V kakšne fantazijske svetove in čudovite podobe nas lahko popeljejo domišljija\, ostro oko in spretni prsti? Kako iz črte\, madeža\, barv in oblik nastane nekaj čisto našega in osupljiv https://nd-mb.si/dogodek/likovna-sola-s-polono-9/
+URL:https://nd-mb.si/dogodek/likovna-sola-s-polono-9/
+END:VEVENT
+BEGIN:VEVENT
+UID:641338942e115beb@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261126T163000
+DTEND;TZID=Europe/Ljubljana:20261126T183000
+SUMMARY:Studio za animirani film – mladi
+LOCATION:Partizanska cesta 12
+DESCRIPTION:Animacija ni samo tehnika. Je način\, kako lahko idejo spraviš v gibanje.\n\nKaj lahko poveš z animacijo\, česar ne moreš povedati z eno samo sliko? Kako nastane gibanje? Kaj se zgodi\, ko fotografiji dodaš še eno – in še eno?\n\nAnimacijski laboratorij za mlade je prostor za raziskovanje animiranega f https://nd-mb.si/dogodek/studio-za-animirani-film-mladi/
+URL:https://nd-mb.si/dogodek/studio-za-animirani-film-mladi/
 END:VEVENT
 BEGIN:VEVENT
 UID:8d8e2b58e1a74e11@kulturko
@@ -905,15 +527,6 @@ DESCRIPTION:Osrednji del projekta Skriti dragulji Slovenije – Slovenski kamen 
 URL:https://nd-mb.si/dogodek/skriti-dragulji-slovenije-slovenski-kamen-v-sodobnem-nakitu/
 END:VEVENT
 BEGIN:VEVENT
-UID:315e2fa588a1435d@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261126T193000
-DTEND;TZID=Europe/Ljubljana:20261126T213000
-SUMMARY:3. koncert cikla Carpe artem »Refleksije strun«
-LOCATION:SNG Maribor
-DESCRIPTION:Kazinska dvorana https://www.sng-mb.si/event/3-koncert-cikla-carpe-artem-refleksije-strun-izvenabonmajski-koncert/
-URL:https://www.sng-mb.si/event/3-koncert-cikla-carpe-artem-refleksije-strun-izvenabonmajski-koncert/
-END:VEVENT
-BEGIN:VEVENT
 UID:060f9ccaaae31457@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261126T193000
 DTEND;TZID=Europe/Ljubljana:20261126T213000
@@ -921,6 +534,15 @@ SUMMARY:Kakšno ime pa je to?!
 LOCATION:SNG Maribor
 DESCRIPTION:Matthieu Delaporte\, Alexandre de La Patellière · ZKTŠ Murska Sobota https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
 URL:https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
+END:VEVENT
+BEGIN:VEVENT
+UID:315e2fa588a1435d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261126T193000
+DTEND;TZID=Europe/Ljubljana:20261126T213000
+SUMMARY:3. koncert cikla Carpe artem »Refleksije strun«
+LOCATION:SNG Maribor
+DESCRIPTION:Kazinska dvorana https://www.sng-mb.si/event/3-koncert-cikla-carpe-artem-refleksije-strun-izvenabonmajski-koncert/
+URL:https://www.sng-mb.si/event/3-koncert-cikla-carpe-artem-refleksije-strun-izvenabonmajski-koncert/
 END:VEVENT
 BEGIN:VEVENT
 UID:f81db5852209f20c@kulturko
@@ -957,15 +579,6 @@ SUMMARY:Vivaldi glasba ob svečah
 LOCATION:Dvorana Union
 DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Slovaki Organizator - AZ Event Production SK S.R.O. \n\n \n\n Ne zamudite tega edinstvenega koncerta\,   na katerem bodo zazvenela nesmrtna klasična dela italijanskega skladatelja Antonia Vivaldija – Št https://nd-mb.si/dogodek/vivaldi-glasba-ob-svecah/
 URL:https://nd-mb.si/dogodek/vivaldi-glasba-ob-svecah/
-END:VEVENT
-BEGIN:VEVENT
-UID:45f586d88513ae13@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261126T200000
-DTEND;TZID=Europe/Ljubljana:20261126T220000
-SUMMARY:Trio Vivere
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Večer  \n\n \n\nMatjaž Robavs\, Aljaž Farasin in Rok Ferenčak – so izjemni vokalisti s profesionalno izobrazbo in dolgoletnimi izkušnjami v svetu operne\, koncertne in zabavne glasbe. Izvajajo lastne avt https://nd-mb.si/dogodek/trio-vivere-2/
-URL:https://nd-mb.si/dogodek/trio-vivere-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:7b19cc0ac26aac91@kulturko
@@ -1072,7 +685,7 @@ DTSTART;TZID=Europe/Ljubljana:20261128T190000
 DTEND;TZID=Europe/Ljubljana:20261128T210000
 SUMMARY:SHTROM || ELY OAKS / TALLBOY / REDHEDII / LEANNE b2b ALIA
 LOCATION:ŠTUK
-DESCRIPTION:SHTROM prihaja na ŠTUK! Dolgoletni dogodek se tokrat seli v Maribor\, na ŠTUK-a. V soboto 28.11.\, se bo odvijal največji elektronski dogodek v Mariboru. Pride svetovno znan DJ\, ki ga pa razkrijemo kmalu. Lokacija: Štuk\, Maribor Datum: Petek\, 28. 11. Line-up: DJ razkrijemo kmalux Kontakt organizatorja https://vstopnice.stuk.org/izdelek/shtrom/
+DESCRIPTION:SHTROM prihaja na ŠTUK! Dolgoletni dogodek se tokrat seli v Maribor\, na ŠTUK-a. V soboto 28.11. Line-up: ELY OAKS DJ TALLBOY REDHEDII LEANNE B2B ALIA Lokacija: Štuk\, Maribor Datum: Petek\, 28. 11. Line-up: DJ razkrijemo kmalux Kontakt organizatorja: shtromslovenia@gmail.com https://vstopnice.stuk.org/izdelek/shtrom/
 URL:https://vstopnice.stuk.org/izdelek/shtrom/
 END:VEVENT
 BEGIN:VEVENT
@@ -1103,13 +716,13 @@ DESCRIPTION: https://www.minoriti.si/dogodki/mizarjevazgodba-36739
 URL:https://www.minoriti.si/dogodki/mizarjevazgodba-36739
 END:VEVENT
 BEGIN:VEVENT
-UID:56b06130aef8f09f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261130T200000
-DTEND;TZID=Europe/Ljubljana:20261130T220000
-SUMMARY:Boji in preobrazbe neke ženske
-LOCATION:SNG Maribor
-DESCRIPTION:Édouard Louis · Mali oder https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
-URL:https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
+UID:0ece886a6fbfc32a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261130T180000
+DTEND;TZID=Europe/Ljubljana:20261130T200000
+SUMMARY:Predstavitev zbirke Tanje Špes: Ko se razrasteš vkraj
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2026/11/30/ko-se-razrastes-vkraj
+URL:https://mkc.si/koledar/2026/11/30/ko-se-razrastes-vkraj
 END:VEVENT
 BEGIN:VEVENT
 UID:e7328a03517db444@kulturko
@@ -1119,6 +732,15 @@ SUMMARY:Kakšno ime pa je to?!
 LOCATION:SNG Maribor
 DESCRIPTION:Matthieu Delaporte\, Alexandre de La Patellière · Dvorana Frana Žižka https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
 URL:https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
+END:VEVENT
+BEGIN:VEVENT
+UID:56b06130aef8f09f@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261130T200000
+DTEND;TZID=Europe/Ljubljana:20261130T220000
+SUMMARY:Boji in preobrazbe neke ženske
+LOCATION:SNG Maribor
+DESCRIPTION:Édouard Louis · Mali oder https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
+URL:https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
 END:VEVENT
 BEGIN:VEVENT
 UID:55ee5cc51403dc53@kulturko
@@ -1146,6 +768,15 @@ SUMMARY:Zobl žur v Mariboru || MODRIJANI & Recesija band
 LOCATION:ŠTUK
 DESCRIPTION:📅 torek\, 1. december 2026 🕘 21.00 📍 ŠTUK\, Maribor https://vstopnice.stuk.org/izdelek/zobl-zur-2026/
 URL:https://vstopnice.stuk.org/izdelek/zobl-zur-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:9a942682f7896ed7@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261201T190000
+DTEND;TZID=Europe/Ljubljana:20261201T210000
+SUMMARY:Razgalimo ideale\, ne (samo) teles!
+LOCATION:Klub Narodnega doma
+DESCRIPTION:&nbsp\;\n\nOb izdaji ZIZ koledarja 2027 vas Društvo ZIZ vabi na svečano razgrnitev koledarja (in njegovih prsi). Vodena razstava po prihajajočem letu 2027\, kot ga bo beležil in obračal ZIZ\, je tudi priložnost za prisluh in pogovor z avtorico koncepta in oblikovalko\, modelkami\, fotografom\, producentko https://nd-mb.si/dogodek/svecana-razgrnitev-ziz-koledarja-2027/
+URL:https://nd-mb.si/dogodek/svecana-razgrnitev-ziz-koledarja-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:06b4ad49be3e8522@kulturko
@@ -1274,10 +905,10 @@ DESCRIPTION: https://www.minoriti.si/dogodki/mizarjevazgodba-36739
 URL:https://www.minoriti.si/dogodki/mizarjevazgodba-36739
 END:VEVENT
 BEGIN:VEVENT
-UID:4619007ff24b1639@kulturko
+UID:c6c98fda022239ea@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261203T180000
 DTEND;TZID=Europe/Ljubljana:20261203T200000
-SUMMARY:Mladi za mlade: predskupina Urban Šivec in skupina Reset
+SUMMARY:Mladi za mlade: Urban Šivec solo\, skupina Undecent
 LOCATION:Vetrinjski Dvor
 DESCRIPTION:Mladi v Mariboru in okolici izkazujejo izjemne talente. Le prisluhniti jim moramo in omogočiti priložnosti\, da pokažejo svojo ustvarjalnost. V Vilinskem mestu bomo tako imeli priložnost prisluhniti mladim\, ki svojo strast posvečajo glasbi. Na oder prihajajo mladi glasbeniki\, ki s svojo strastjo\, ust https://nd-mb.si/dogodek/mladi-za-mlade-predskupina-urban-sivec-in-skupina-reset/
 URL:https://nd-mb.si/dogodek/mladi-za-mlade-predskupina-urban-sivec-in-skupina-reset/
@@ -1290,6 +921,15 @@ SUMMARY:Dynatzty + Enforcer
 LOCATION:MC Pekarna
 DESCRIPTION: https://www.pekarna.net/napovednik/dynatzty-enforcer/
 URL:https://www.pekarna.net/napovednik/dynatzty-enforcer/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c74553a88e0231f@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261203T180000
+DTEND;TZID=Europe/Ljubljana:20261203T220000
+SUMMARY:Druženje ob barvanju 3D figuric in namiznih igrah
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2025/12/3/druzenje-ob-barvanju-3d-figuric
+URL:https://mkc.si/koledar/2025/12/3/druzenje-ob-barvanju-3d-figuric
 END:VEVENT
 BEGIN:VEVENT
 UID:355514afcda1cbd1@kulturko
@@ -1319,15 +959,6 @@ DESCRIPTION:Gneti\, valjaj\, oblikuj in odtiskuj! Slano testo je čudovit materi
 URL:https://nd-mb.si/dogodek/odtisi-narave-v-slanem-testu/
 END:VEVENT
 BEGIN:VEVENT
-UID:158a18bff8cad0eb@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261204T160000
-DTEND;TZID=Europe/Ljubljana:20261204T180000
-SUMMARY:Nahranimo ptice v mestu
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Katere ptice pozimi srečujemo v mestu in kaj najdejo za hrano? Spoznali bomo pogoste obiskovalke vrtov in parkov ter ugotovili\, kako jih lahko opazujemo in odgovorno hranimo. Vsak udeleženec izdela svojo ptičjo pogačo in jo odnese domov.\n\n \n\n VILINSKO MESTO 2026 – ZELENA NIT \n\nMesto ni samo na https://nd-mb.si/dogodek/nahranimo-ptice-v-mestu/
-URL:https://nd-mb.si/dogodek/nahranimo-ptice-v-mestu/
-END:VEVENT
-BEGIN:VEVENT
 UID:d394574d09aa7828@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261204T160000
 DTEND;TZID=Europe/Ljubljana:20261204T180000
@@ -1335,6 +966,15 @@ SUMMARY:Vilinska časomerka
 LOCATION:Vetrinjski Dvor
 DESCRIPTION:Kako deluje ura? In ali drži\, da čas teče hitreje\, ko nam je lepo in prijetno in da se lahko čas vleče v neskončnost - predvsem kadar se dolgočasimo? Bomo izvedeli od našega mojstra urarja in si izdelali čisto svojo vilinsko uro\, da nam bo pokazala čas po naši meri. https://nd-mb.si/dogodek/vilinska-casomerka/
 URL:https://nd-mb.si/dogodek/vilinska-casomerka/
+END:VEVENT
+BEGIN:VEVENT
+UID:158a18bff8cad0eb@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261204T170000
+DTEND;TZID=Europe/Ljubljana:20261204T190000
+SUMMARY:Nahranimo ptice v mestu
+LOCATION:Vetrinjski Dvor
+DESCRIPTION:Katere ptice pozimi srečujemo v mestu in kaj najdejo za hrano? Spoznali bomo pogoste obiskovalke vrtov in parkov ter ugotovili\, kako jih lahko opazujemo in odgovorno hranimo. Vsak udeleženec izdela svojo ptičjo pogačo in jo odnese domov.\n\n \n\n VILINSKO MESTO 2026 – ZELENA NIT \n\nMesto ni samo na https://nd-mb.si/dogodek/nahranimo-ptice-v-mestu/
+URL:https://nd-mb.si/dogodek/nahranimo-ptice-v-mestu/
 END:VEVENT
 BEGIN:VEVENT
 UID:a127b3b4e58d866e@kulturko
@@ -1427,13 +1067,13 @@ DESCRIPTION: https://www.minoriti.si/dogodki/zlatolaskaintrijemedvedi
 URL:https://www.minoriti.si/dogodki/zlatolaskaintrijemedvedi
 END:VEVENT
 BEGIN:VEVENT
-UID:738ff77cdf0d0ca2@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T160000
-DTEND;TZID=Europe/Ljubljana:20261205T180000
-SUMMARY:Podvodni zimski svet
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Ali misliš\, da tudi pod vodo živijo vilinci in vilinke? Jih pozimi v vodi zebe? So drugačni od tistih\, ki prebivajo v gozdu? Kako so videti\, koliko jih je in katere skrivnosti skrivajo v svojih podvodnih domovih? Prepustimo se domišljiji in skupaj raziščimo čarobni svet pod gladino!\n\nUstvarili bom https://nd-mb.si/dogodek/podvodni-zimski-svet-2/
-URL:https://nd-mb.si/dogodek/podvodni-zimski-svet-2/
+UID:43d4f12ce13358c6@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T110000
+DTEND;TZID=Europe/Ljubljana:20261205T130000
+SUMMARY:Božični brunch
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2026/12/05/bozicni-brunch
+URL:https://mkc.si/koledar/2026/12/05/bozicni-brunch
 END:VEVENT
 BEGIN:VEVENT
 UID:2530363b54a07b0b@kulturko
@@ -1443,6 +1083,15 @@ SUMMARY:Voščilnice\, prešite z željami
 LOCATION:Vetrinjski Dvor
 DESCRIPTION:Kaj\, če bi letošnje novoletne želje namesto s črnilom zapisali z nitjo? Na papir bomo izvezli smrečice\, zvezdice\, snežinke ali srčke in ustvarili prav posebne voščilnice. Brez skrbi – predhodno znanje šivanja ni potrebno\, le nekaj radovednosti in ustvarjalnega poguma. Naj se pisane niti prepletejo z https://nd-mb.si/dogodek/voscilnice-presite-z-zeljami/
 URL:https://nd-mb.si/dogodek/voscilnice-presite-z-zeljami/
+END:VEVENT
+BEGIN:VEVENT
+UID:738ff77cdf0d0ca2@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T160000
+DTEND;TZID=Europe/Ljubljana:20261205T180000
+SUMMARY:Podvodni zimski svet
+LOCATION:Vetrinjski Dvor
+DESCRIPTION:Ali misliš\, da tudi pod vodo živijo vilinci in vilinke? Jih pozimi v vodi zebe? So drugačni od tistih\, ki prebivajo v gozdu? Kako so videti\, koliko jih je in katere skrivnosti skrivajo v svojih podvodnih domovih? Prepustimo se domišljiji in skupaj raziščimo čarobni svet pod gladino!\n\nUstvarili bom https://nd-mb.si/dogodek/podvodni-zimski-svet-2/
+URL:https://nd-mb.si/dogodek/podvodni-zimski-svet-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:70de005a3989e61a@kulturko
@@ -1461,6 +1110,42 @@ SUMMARY:Prav posebno Miklavževanje: Praznične potice Orehkove Mice
 LOCATION:Vetrinjski Dvor
 DESCRIPTION:Veverica Orehkova Mica je povabljena na miklavževo zabavo\, zato se odloči\, da bo spekla lešnikove potičke. A brž ugotovi\, da lešnikov ni. Pa bi morali biti\, saj se dobro spomni\, da jih je pospravila v košaro. Le kam so izginili in le kdo je kriv\, da na zabavi letos ne bo Micinih lešnikovih potičk?\n https://nd-mb.si/dogodek/prav-posebno-miklavzevanje-praznicne-potice-orehkove-mice/
 URL:https://nd-mb.si/dogodek/prav-posebno-miklavzevanje-praznicne-potice-orehkove-mice/
+END:VEVENT
+BEGIN:VEVENT
+UID:17762f870fde4836@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T180000
+DTEND;TZID=Europe/Ljubljana:20261205T200000
+SUMMARY:FRAGMENTI ČASA • otvoritev razstave
+LOCATION:Sodni stolp
+DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa-otvoritev-razstave
+URL:https://www.minoriti.si/dogodki/fragmenti-casa-otvoritev-razstave
+END:VEVENT
+BEGIN:VEVENT
+UID:aa52341f6260a994@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T190000
+DTEND;TZID=Europe/Ljubljana:20261205T210000
+SUMMARY:Banda Ferdamana: Classic!
+LOCATION:Klub KGB
+DESCRIPTION: https://klub-kgb.si/dogodki/2026/dec/banda-ferdamana-classic
+URL:https://klub-kgb.si/dogodki/2026/dec/banda-ferdamana-classic
+END:VEVENT
+BEGIN:VEVENT
+UID:c0ac3402e34697f7@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T190000
+DTEND;TZID=Europe/Ljubljana:20261205T210000
+SUMMARY:Pop-up majice z držo v kiosku K67
+LOCATION:UGM
+DESCRIPTION: https://www.ugm.si/dogodki/pop-up-majice-z-drzo-v-kiosku-k67
+URL:https://www.ugm.si/dogodki/pop-up-majice-z-drzo-v-kiosku-k67
+END:VEVENT
+BEGIN:VEVENT
+UID:b30960949134d7b5@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T190000
+DTEND;TZID=Europe/Ljubljana:20261205T210000
+SUMMARY:Praznične ustvarjalnice za otroke v UGM
+LOCATION:UGM
+DESCRIPTION: https://www.ugm.si/dogodki/praznicne-ustvarjalnice-za-otroke-v-ugm
+URL:https://www.ugm.si/dogodki/praznicne-ustvarjalnice-za-otroke-v-ugm
 END:VEVENT
 BEGIN:VEVENT
 UID:5d058ddc6a854f8f@kulturko
@@ -1526,6 +1211,15 @@ DESCRIPTION:5 kratkih filmov iz različnih koncev sveta\, 2024/25\, 24 minut\, b
 URL:https://nd-mb.si/dogodek/druzinski-film-miska-gre-na-goro/
 END:VEVENT
 BEGIN:VEVENT
+UID:dd265f804536b6f2@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261206T170000
+DTEND;TZID=Europe/Ljubljana:20261206T190000
+SUMMARY:FRAGMENTI ČASA
+LOCATION:Sodni stolp
+DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa
+URL:https://www.minoriti.si/dogodki/fragmenti-casa
+END:VEVENT
+BEGIN:VEVENT
 UID:f267fa26d2a1da16@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261207T090000
 DTEND;TZID=Europe/Ljubljana:20261207T110000
@@ -1560,6 +1254,15 @@ SUMMARY:Netopir
 LOCATION:SNG Maribor
 DESCRIPTION:Johann Strauss ml. · Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/netopir-3/
 URL:https://www.sng-mb.si/event/netopir-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:5b26870f1dbabc2c@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261207T190000
+DTEND;TZID=Europe/Ljubljana:20261207T210000
+SUMMARY:Trivia night || RISANKE
+LOCATION:ŠTUK
+DESCRIPTION:📺 TRIVIA NIGHT – RISANKE 📺 Decembrska trivia nas bo popeljala nazaj v otroštvo. Obujali bomo spomine na risane junake\, nostalgične melodije in brezskrben smeh. Če si kot otrok rad gledal risanke\, imaš zdaj priložnost\, da pokažeš svoje znanje. Čim prej prijavi svojo ekipo\, saj se mesta hitro zapolnij https://vstopnice.stuk.org/izdelek/trivia-night-risanke/
+URL:https://vstopnice.stuk.org/izdelek/trivia-night-risanke/
 END:VEVENT
 BEGIN:VEVENT
 UID:c6a138b444b75b00@kulturko
@@ -1605,6 +1308,24 @@ SUMMARY:Dedku Mrazu pišemo z legendarnim penkalom!
 LOCATION:Ulica heroja Staneta 3
 DESCRIPTION:V okviru letošnjega Vilinskega mesta bo Trafika ob parku zaživela v prav posebni vlogi – spremenila se bo v praznično pisarno\, namenjeno mladim ustvarjalcem. \n\n Ob tem bomo gostili razstavo Muzeja grada Zagreba\, posvečeno Slavoljubu Penkali in njegovim znamenitim pisalom. Penkala ni le del zgodovi https://nd-mb.si/dogodek/dedku-mrazu-pisemo-z-legendarnim-penkalom/
 URL:https://nd-mb.si/dogodek/dedku-mrazu-pisemo-z-legendarnim-penkalom/
+END:VEVENT
+BEGIN:VEVENT
+UID:d6f856e54890e984@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261208T170000
+DTEND;TZID=Europe/Ljubljana:20261208T200000
+SUMMARY:Ustvari svoje filc ljubljenčke
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2026/12/8/ustvari-svoje-filc-ljubljencke
+URL:https://mkc.si/koledar/2026/12/8/ustvari-svoje-filc-ljubljencke
+END:VEVENT
+BEGIN:VEVENT
+UID:fc7dba66e67b2d59@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261208T190000
+DTEND;TZID=Europe/Ljubljana:20261208T210000
+SUMMARY:Torek v peklu || D’Kwaschen Retashy
+LOCATION:ŠTUK
+DESCRIPTION:👹 SKUPINE PARKLJEV\, EN MIKLAVŽ IN CEL HUDIČ NA ŠTUK-u! 8. decembra bo pred ŠTUK-om rožljalo\, ropotalo in smrdelo po peklu! 🔥 Za red bo skrbel Miklavž\, za nered šest skupin parkljev\, za čago pa D’Kwaschen Retashy! 🎺 Da ne bo vse samo peklensko\, bomo poskrbeli še za palačinke in kuhano vino. 📅 TOREK\,  https://vstopnice.stuk.org/izdelek/torek-v-peklu-dkwaschen-retashy/
+URL:https://vstopnice.stuk.org/izdelek/torek-v-peklu-dkwaschen-retashy/
 END:VEVENT
 BEGIN:VEVENT
 UID:4160cb00a0c7d919@kulturko
@@ -1841,6 +1562,24 @@ DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informa
 URL:https://nd-mb.si/dogodek/candlelight-predstavljamo-stiri-letne-case-vivaldija-in-se-vec/
 END:VEVENT
 BEGIN:VEVENT
+UID:b83a11a5076edf0e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261211T190000
+DTEND;TZID=Europe/Ljubljana:20261211T210000
+SUMMARY:Paradiž – PREMIERA
+LOCATION:GT22
+DESCRIPTION: https://gt22.si/paradiz-premiera/
+URL:https://gt22.si/paradiz-premiera/
+END:VEVENT
+BEGIN:VEVENT
+UID:daaf541da77219f4@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261211T200000
+DTEND;TZID=Europe/Ljubljana:20261211T220000
+SUMMARY:Alo!Stari パーティー
+LOCATION:MC Pekarna
+DESCRIPTION: https://www.pekarna.net/napovednik/alo-stari-2026-japan/
+URL:https://www.pekarna.net/napovednik/alo-stari-2026-japan/
+END:VEVENT
+BEGIN:VEVENT
 UID:d326e3dc6c39ab4f@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261211T203000
 DTEND;TZID=Europe/Ljubljana:20261211T223000
@@ -1850,13 +1589,22 @@ DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informa
 URL:https://nd-mb.si/dogodek/candlelight-queen-vs-abba/
 END:VEVENT
 BEGIN:VEVENT
-UID:fd1b4e1b8ce13717@kulturko
+UID:4049c8255ebf28d0@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261211T220000
 DTEND;TZID=Europe/Ljubljana:20261212T000000
-SUMMARY:ČUNGA LUNGA || odŠTUKani vikendi
+SUMMARY:Zimska ČUNGA LUNGA || odŠTUKani vikendi
 LOCATION:ŠTUK
-DESCRIPTION:📅 11.12. ⏰ Začnemo ob 22.00 📍 ŠTUK ❄️ ODŠTUKANI VIKENDI: ZIMSKA ČUNGA LUNGA! 🪩 Čunga Lunga se vrača na ŠTUK\, tokrat v zimski preobleki! Pripravi se na novo rundo nostalgije\, največjih hitov 2000-ih in nekaj prazničnega vzdušja. 🎶 Od Rihanne\, Pitbulla\, Lady Gaga in Black Eyed Peas do Mariah Carey in  https://vstopnice.stuk.org/izdelek/cunga-lunga-odstukani-vikendi/
+DESCRIPTION:❄️ ODŠTUKANI VIKENDI: ZIMSKA ČUNGA LUNGA! 🪩 Čunga Lunga se vrača na ŠTUK\, tokrat v zimski preobleki! Pripravi se na novo rundo nostalgije\, največjih hitov 2000-ih in nekaj prazničnega vzdušja. 🎶 Od Rihanne\, Pitbulla\, Lady Gaga in Black Eyed Peas do Mariah Carey in drugih prazničnih klasik\, ki jih de https://vstopnice.stuk.org/izdelek/cunga-lunga-odstukani-vikendi/
 URL:https://vstopnice.stuk.org/izdelek/cunga-lunga-odstukani-vikendi/
+END:VEVENT
+BEGIN:VEVENT
+UID:3ce9e0c9ace15d8e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261212T100000
+DTEND;TZID=Europe/Ljubljana:20261212T120000
+SUMMARY:Art HUB z Almo Lovrenčič
+LOCATION:Vetrinjski Dvor
+DESCRIPTION:V osrčju Maribora\, v Žičkem prehodu\, domuje ART HUB – prostor\, kjer se srečujejo umetnost\, domišljija in ustvarjalne ideje. Je stičišče umetnikov\, ustvarjalcev in radovednih raziskovalcev\, ki skozi likovno izražanje\, delavnice in razstave odkrivajo nove možnosti ustvarjanja. Prostor\, kjer ideje dobi https://nd-mb.si/dogodek/art-hub-z-almo-lovrencic-3/
+URL:https://nd-mb.si/dogodek/art-hub-z-almo-lovrencic-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:73be57d8ac587b4d@kulturko
@@ -1895,6 +1643,15 @@ DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informa
 URL:https://nd-mb.si/dogodek/bozicna-sreca/
 END:VEVENT
 BEGIN:VEVENT
+UID:64a9a232ae6ade4d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261212T130000
+DTEND;TZID=Europe/Ljubljana:20261212T170000
+SUMMARY:Swiftie hangout
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2026/12/12/swiftie-hangout
+URL:https://mkc.si/koledar/2026/12/12/swiftie-hangout
+END:VEVENT
+BEGIN:VEVENT
 UID:a9ac42f9ba896562@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261212T150000
 DTEND;TZID=Europe/Ljubljana:20261212T170000
@@ -1931,15 +1688,6 @@ DESCRIPTION:Ali veš\, kako so včasih stari mojstri ustvarjali\, in poznaš skr
 URL:https://nd-mb.si/dogodek/slikarstvo-starih-mojstrov-3/
 END:VEVENT
 BEGIN:VEVENT
-UID:3ce9e0c9ace15d8e@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261212T160000
-DTEND;TZID=Europe/Ljubljana:20261212T180000
-SUMMARY:Art HUB z Almo Lovrenčič
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:V osrčju Maribora\, v Žičkem prehodu\, domuje ART HUB – prostor\, kjer se srečujejo umetnost\, domišljija in ustvarjalne ideje. Je stičišče umetnikov\, ustvarjalcev in radovednih raziskovalcev\, ki skozi likovno izražanje\, delavnice in razstave odkrivajo nove možnosti ustvarjanja. Prostor\, kjer ideje dobi https://nd-mb.si/dogodek/art-hub-z-almo-lovrencic/
-URL:https://nd-mb.si/dogodek/art-hub-z-almo-lovrencic/
-END:VEVENT
-BEGIN:VEVENT
 UID:7bc4873f4b3b6685@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261212T160000
 DTEND;TZID=Europe/Ljubljana:20261212T180000
@@ -1956,6 +1704,15 @@ SUMMARY:Z glasbo do konca
 LOCATION:Vetrinjski Dvor
 DESCRIPTION:Glasbeni večer za vse okuse\, ki poboža ušesa in nariše ponosen nasmeh. V soj odrskih žarometov bodo namreč stopili najmlajši solisti in zasedbe\, ki pod vodstvom mentorjev vse leto predano pilijo svoje glasbeno znanje. Že več kot 20 let jim KUD Coda omogoča\, da razprejo krila in poletijo daleč – med  https://nd-mb.si/dogodek/z-glasbo-do-konca-2/
 URL:https://nd-mb.si/dogodek/z-glasbo-do-konca-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:27f44f772f1fdf2a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261212T190000
+DTEND;TZID=Europe/Ljubljana:20261212T210000
+SUMMARY:Đoko
+LOCATION:Klub KGB
+DESCRIPTION: https://klub-kgb.si/dogodki/2026/dec/doko
+URL:https://klub-kgb.si/dogodki/2026/dec/doko
 END:VEVENT
 BEGIN:VEVENT
 UID:a9cc5a92b563d371@kulturko
@@ -2273,6 +2030,15 @@ DESCRIPTION:»Brez glasbe bi bilo življenje ena sama napaka.«  – Friedrich N
 URL:https://nd-mb.si/dogodek/mladi-za-mlade-praznicni-koncert-mladih-jazz-glasbenikov/
 END:VEVENT
 BEGIN:VEVENT
+UID:2fc9a452b2c9fd87@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261217T180000
+DTEND;TZID=Europe/Ljubljana:20261217T220000
+SUMMARY:Druženje ob barvanju 3D figuric in namiznih igrah
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2025/12/17/druzenje-ob-barvanju-3d-figuric
+URL:https://mkc.si/koledar/2025/12/17/druzenje-ob-barvanju-3d-figuric
+END:VEVENT
+BEGIN:VEVENT
 UID:cacc978f63537fdb@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261217T200000
 DTEND;TZID=Europe/Ljubljana:20261217T220000
@@ -2370,6 +2136,15 @@ SUMMARY:Jakov Jozinović
 LOCATION:Dvorana Tabor
 DESCRIPTION: https://www.facebook.com/events/1512537020909103/
 URL:https://www.facebook.com/events/1512537020909103/
+END:VEVENT
+BEGIN:VEVENT
+UID:1f5bbd0328e714bc@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T210000
+DTEND;TZID=Europe/Ljubljana:20261218T230000
+SUMMARY:YU GO KOLEKTIV || odŠTUKani vikendi
+LOCATION:ŠTUK
+DESCRIPTION:🚗 ODŠTUKANI VIKENDI: YU-GO KOLEKTIV! 📼 Kasetofon na glas\, šipe dol in gas do ŠTUKA! Tokrat potujemo nazaj v čase\, ko so se največje ljubezni rojevale na plesiščih\, najljubši komadi pa presnemavali s kasete na kaseto. 🪩 Yugo Kolektiv prinaša največje pop in dance uspešnice bivše Jugoslavije! Od nalez https://vstopnice.stuk.org/izdelek/yu-go-kolektiv/
+URL:https://vstopnice.stuk.org/izdelek/yu-go-kolektiv/
 END:VEVENT
 BEGIN:VEVENT
 UID:2e1729dd2f2abb77@kulturko
@@ -2597,15 +2372,6 @@ DESCRIPTION:Zamujaš z izdelavo voščilnic? Pohiti in pripravi vsaj eno digital
 URL:https://nd-mb.si/dogodek/animirane-voscilnice/
 END:VEVENT
 BEGIN:VEVENT
-UID:eb319ab7a340d961@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261223T100000
-DTEND;TZID=Europe/Ljubljana:20261223T120000
-SUMMARY:Kot noč in dan
-LOCATION:SNG Maribor
-DESCRIPTION:Cvetka Sokolov\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kot-noc-in-dan/
-URL:https://www.sng-mb.si/event/kot-noc-in-dan/
-END:VEVENT
-BEGIN:VEVENT
 UID:2e4e36fd6c078f7b@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261223T100000
 DTEND;TZID=Europe/Ljubljana:20261223T120000
@@ -2613,6 +2379,15 @@ SUMMARY:Janko in Metka
 LOCATION:SNG Maribor
 DESCRIPTION:Andrej Rozman Roza · Dvorana Frana Žižka https://www.sng-mb.si/event/janko-in-metka/
 URL:https://www.sng-mb.si/event/janko-in-metka/
+END:VEVENT
+BEGIN:VEVENT
+UID:eb319ab7a340d961@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261223T100000
+DTEND;TZID=Europe/Ljubljana:20261223T120000
+SUMMARY:Kot noč in dan
+LOCATION:SNG Maribor
+DESCRIPTION:Cvetka Sokolov\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kot-noc-in-dan/
+URL:https://www.sng-mb.si/event/kot-noc-in-dan/
 END:VEVENT
 BEGIN:VEVENT
 UID:a000381c0f10f394@kulturko
@@ -2676,6 +2451,15 @@ SUMMARY:Kot noč in dan
 LOCATION:SNG Maribor
 DESCRIPTION:Cvetka Sokolov\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kot-noc-in-dan/
 URL:https://www.sng-mb.si/event/kot-noc-in-dan/
+END:VEVENT
+BEGIN:VEVENT
+UID:dc7f73e447412a20@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261225T190000
+DTEND;TZID=Europe/Ljubljana:20261225T210000
+SUMMARY:DEMM || Punk Christmas
+LOCATION:ŠTUK
+DESCRIPTION:📅 PETEK\, 25. DECEMBER | ŠTUK Dovolj je generičnega prazničnega kiča – DEMM 25. 12. na Štuku s svojim pussy punk božičem! DEMM bodo letošnji božič praznovali na Štuku. Siti neizvirnih in dolgočasnih (pred)prazničnih programov ter praznovanj so\, tako kot že kdaj prej\, vzeli stvari v svoje roke in se o https://vstopnice.stuk.org/izdelek/demm-punk-christmas/
+URL:https://vstopnice.stuk.org/izdelek/demm-punk-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:1efc62e9318dd477@kulturko
@@ -2948,6 +2732,15 @@ DESCRIPTION:Sergej Prokofjev · Dvorana Ondine Otta Klasinc https://www.sng-mb.s
 URL:https://www.sng-mb.si/event/peter-in-volk/
 END:VEVENT
 BEGIN:VEVENT
+UID:e343f092609b501e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270108T190000
+DTEND;TZID=Europe/Ljubljana:20270108T210000
+SUMMARY:TV Poper v živo
+LOCATION:Dvorana generala Maistra
+DESCRIPTION:Predstava  TV Poper v živo \, ki bo na sporedu  8. januarja 2027 \, je hkrati nadomestni termin za predstavo\, prvotno napovedano 19. novembra 2026\, ki je zaradi nepredvidljivih okoliščin odpadla. Vstopnice\, kupljene za prvotni termin\, veljajo tudi za novi termin. Če vam ta ne ustreza\, ste upravičeni d https://nd-mb.si/dogodek/tv-poper-v-zivo/
+URL:https://nd-mb.si/dogodek/tv-poper-v-zivo/
+END:VEVENT
+BEGIN:VEVENT
 UID:9a176e0998157ead@kulturko
 DTSTART;TZID=Europe/Ljubljana:20270109T110000
 DTEND;TZID=Europe/Ljubljana:20270109T130000
@@ -2955,6 +2748,15 @@ SUMMARY:Peter in volk
 LOCATION:SNG Maribor
 DESCRIPTION:Sergej Prokofjev · Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/peter-in-volk/
 URL:https://www.sng-mb.si/event/peter-in-volk/
+END:VEVENT
+BEGIN:VEVENT
+UID:280f77f04e24cb96@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270109T180000
+DTEND;TZID=Europe/Ljubljana:20270109T200000
+SUMMARY:Raseljene
+LOCATION:SNG Maribor
+DESCRIPTION:Tena Štivičić · HNK 2\, Zagreb\, Hrvaška https://www.sng-mb.si/event/raseljene/
+URL:https://www.sng-mb.si/event/raseljene/
 END:VEVENT
 BEGIN:VEVENT
 UID:2f041b9c0ad37882@kulturko
@@ -3083,6 +2885,15 @@ DESCRIPTION:Ira Ratej · Mali oder https://www.sng-mb.si/event/gledalisce-od-z-d
 URL:https://www.sng-mb.si/event/gledalisce-od-z-do-a/
 END:VEVENT
 BEGIN:VEVENT
+UID:473347af0374831d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270122T180000
+DTEND;TZID=Europe/Ljubljana:20270122T200000
+SUMMARY:Alpski Ranko
+LOCATION:Dvorana generala Maistra
+DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja Kontrabant d.o.o. \n\n \n\nTretji\, zadnji del komične trilogije superzabavnega Ranka Babića!\n\n 10 polnih let\, skupaj več kot 630 ponovitev pred polnimi dvoranami širom po Sloveniji in skoraj 200.000 o https://nd-mb.si/dogodek/alpski-ranko-6/
+URL:https://nd-mb.si/dogodek/alpski-ranko-6/
+END:VEVENT
+BEGIN:VEVENT
 UID:14b71ad9cd47413e@kulturko
 DTSTART;TZID=Europe/Ljubljana:20270123T180000
 DTEND;TZID=Europe/Ljubljana:20270123T200000
@@ -3099,6 +2910,15 @@ SUMMARY:Testiranja na spolno prenosljive okužbe za moške\, ki imajo spolne odn
 LOCATION:MKC Maribor
 DESCRIPTION: https://mkc.si/koledar/2027/1/27/testiranja-na-spolno-prenosljive-okuzbe-za-moske
 URL:https://mkc.si/koledar/2027/1/27/testiranja-na-spolno-prenosljive-okuzbe-za-moske
+END:VEVENT
+BEGIN:VEVENT
+UID:fc6ef8a3fb8ea891@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270128T180000
+DTEND;TZID=Europe/Ljubljana:20270128T200000
+SUMMARY:Večer v živo: Tone Partljič
+LOCATION:Dvorana generala Maistra
+DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja: Večer   \n \n\n \n\n \n  \n Smeh je resna stvar \n \n Čaka nas večer z enim največjih mojstrov slovenske besede\, humorja in pripovedovanja\, človekom\, ki je znal iz majhnega človeka narediti velikega ju https://nd-mb.si/dogodek/vecer-v-zivo-tone-partljic/
+URL:https://nd-mb.si/dogodek/vecer-v-zivo-tone-partljic/
 END:VEVENT
 BEGIN:VEVENT
 UID:f8c7b3d2644daa51@kulturko
@@ -3335,6 +3155,15 @@ DESCRIPTION:Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/four-reasons
 URL:https://www.sng-mb.si/event/four-reasons-minus-sixteen/
 END:VEVENT
 BEGIN:VEVENT
+UID:acd9001fe24fbb30@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270312T210000
+DTEND;TZID=Europe/Ljubljana:20270312T230000
+SUMMARY:SLON IN SADEŽ || odŠTUKani vikendi
+LOCATION:ŠTUK
+DESCRIPTION:📅 sobota\, 12. 3. 2027 ⏰ Začnemo ob 21.00 🎸 ODŠTUKANI VIKENDI: VEČER SMEHA IN R’N’R S SLONOM IN SADEŽEM! 🐘 12. marca na ŠTUK prihajata Slon in Sadež! Legendarni dvojec\, ki že več kot 20 let dokazuje\, da gredo dobra glasba\, oster humor in kanček provokacije odlično skupaj. 🎤 Jure Karas in Igor Bračič  https://vstopnice.stuk.org/izdelek/slon-in-sadez-odstukani-vikendi/
+URL:https://vstopnice.stuk.org/izdelek/slon-in-sadez-odstukani-vikendi/
+END:VEVENT
+BEGIN:VEVENT
 UID:0f7ed8bfc6357bc1@kulturko
 DTSTART;TZID=Europe/Ljubljana:20270313T180000
 DTEND;TZID=Europe/Ljubljana:20270313T200000
@@ -3396,15 +3225,6 @@ SUMMARY:Naključna smrt nekega anarhista
 LOCATION:Dvorana generala Maistra
 DESCRIPTION:5. predstava Abonmaja Komedja 2026/2027 \n\n \n\nDario Fo velja za enega najpomembnejših komediografov 20. stoletja. Na gledališko pot se je podal skupaj s svojo soprogo Franco\, potomko stoletje stare potujoče gledališke družine Rame. Komedija  Naključna smrt nekega anarhista  temelji na resničnih d https://nd-mb.si/dogodek/nakljucna-smrt-nekega-anarhista/
 URL:https://nd-mb.si/dogodek/nakljucna-smrt-nekega-anarhista/
-END:VEVENT
-BEGIN:VEVENT
-UID:11381a92e8d339cb@kulturko
-DTSTART;TZID=Europe/Ljubljana:20270320T210000
-DTEND;TZID=Europe/Ljubljana:20270320T230000
-SUMMARY:SLON IN SADEŽ || odŠTUKani vikendi
-LOCATION:ŠTUK
-DESCRIPTION:📅 sobota\, 20. 3. 2027 ⏰ Začnemo ob 21.00 🎸 ODŠTUKANI VIKENDI: VEČER SMEHA IN R’N’R S SLONOM IN SADEŽEM! 🐘 6. marca na ŠTUK prihajata Slon in Sadež! Legendarni dvojec\, ki že več kot 20 let dokazuje\, da gredo dobra glasba\, oster humor in kanček provokacije odlično skupaj. 🎤 Jure Karas in Igor Bračič b https://vstopnice.stuk.org/izdelek/slon-in-sadez-odstukani-vikendi/
-URL:https://vstopnice.stuk.org/izdelek/slon-in-sadez-odstukani-vikendi/
 END:VEVENT
 BEGIN:VEVENT
 UID:889869ae4642d9b9@kulturko
@@ -3758,6 +3578,15 @@ DESCRIPTION: https://mkc.si/koledar/2026/10/29/testiranja-na-spolno-prenosljive-
 URL:https://mkc.si/koledar/2026/10/29/testiranja-na-spolno-prenosljive-okuzbe-za-moske
 END:VEVENT
 BEGIN:VEVENT
+UID:1689951a742d4cdf@kulturko
+DTSTART;TZID=Europe/Ljubljana:20271009T190000
+DTEND;TZID=Europe/Ljubljana:20271009T210000
+SUMMARY:TABU || odŠTUKani vikendi
+LOCATION:ŠTUK
+DESCRIPTION:🎸 ODŠTUKANI VIKENDI: TABU NA ŠTUKU! ❤️ 9. oktobra se na ŠTUK vračajo stari znanci njegovega odra – skupina TABU! 🎶 Ena najbolj prepoznavnih slovenskih rock zasedb se vrača v sklopu OdŠTUKanih vikendov. Poljubljena\, Dobra vila\, Angel\, Hvala za ribe … Njihove uspešnice poznajo različne generacije\, na  https://vstopnice.stuk.org/izdelek/tabu-odstukani-vikendi/
+URL:https://vstopnice.stuk.org/izdelek/tabu-odstukani-vikendi/
+END:VEVENT
+BEGIN:VEVENT
 UID:74301e1d5999dc77@kulturko
 DTSTART;TZID=Europe/Ljubljana:20271016T210000
 DTEND;TZID=Europe/Ljubljana:20271016T230000
@@ -3855,5 +3684,23 @@ SUMMARY:Študentsko martinovanje || Dejan Vunjak & Brendijeve barabeì
 LOCATION:ŠTUK
 DESCRIPTION:KAJ: Študentsko martinovanje KDAJ: torek\, 11. november\, 21.00 ​Pripravljeni na nepozabno študentsko martinovanje na Štuku?🍷 Največji štajerski praznik se vrača na Štuk! Za pravo martinovo vzdušje bo poskrbela skupina Dejan Vunjak & Brendijeve barabe. Zabava\, ples in dobra družba – vse kar potrebujet https://vstopnice.stuk.org/izdelek/dasfgsgabvsgavgfaagagv/
 URL:https://vstopnice.stuk.org/izdelek/dasfgsgabvsgavgfaagagv/
+END:VEVENT
+BEGIN:VEVENT
+UID:26dbdd332c57a677@kulturko
+DTSTART;TZID=Europe/Ljubljana:20271117T170000
+DTEND;TZID=Europe/Ljubljana:20271117T200000
+SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/11/17/amulet-d20-druzenja-kjer-fantazija-ozivi
+URL:https://mkc.si/koledar/2027/11/17/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:b4c4f7b28d13bd67@kulturko
+DTSTART;TZID=Europe/Ljubljana:20271118T190000
+DTEND;TZID=Europe/Ljubljana:20271118T210000
+SUMMARY:Večer družabnih iger
+LOCATION:ŠTUK
+DESCRIPTION:📅 18. november ⏰ od 17.00 dalje Si za malo druženja in tekmovanja? Pridi na ŠTUK\, kjer te čaka večer družabnih iger in različnih izzivov. 🏆 Osrednji del večera: turnir v Activityju ⚽️ Namizni nogomet 🎯 Pikado 🏀 Met na koš 🎲 In še kup družabnih iger za sproščeno igranje. Najdi partnerja za Activity\,  https://vstopnice.stuk.org/izdelek/vecer-druzabnih-iger-2/
+URL:https://vstopnice.stuk.org/izdelek/vecer-druzabnih-iger-2/
 END:VEVENT
 END:VCALENDAR

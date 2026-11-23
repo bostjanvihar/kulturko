@@ -5,15 +5,6 @@ X-WR-CALNAME:MC Pekarna — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:e4161e49756df376@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261120T200000
-DTEND;TZID=Europe/Ljubljana:20261120T220000
-SUMMARY:ELVIS JACKSON\, The Last Supper\, Blame Betty\, NUFO
-LOCATION:MC Pekarna
-DESCRIPTION: https://www.pekarna.net/napovednik/elvis-jackson-the-last-supper-blame-betty/
-URL:https://www.pekarna.net/napovednik/elvis-jackson-the-last-supper-blame-betty/
-END:VEVENT
-BEGIN:VEVENT
 UID:0d37c97fea34753a@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261203T180000
 DTEND;TZID=Europe/Ljubljana:20261203T200000
@@ -30,6 +21,15 @@ SUMMARY:ARKONA + The Great old Ones + Seth
 LOCATION:MC Pekarna
 DESCRIPTION: https://www.pekarna.net/napovednik/arkona-the-great-old-ones-seth/
 URL:https://www.pekarna.net/napovednik/arkona-the-great-old-ones-seth/
+END:VEVENT
+BEGIN:VEVENT
+UID:daaf541da77219f4@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261211T200000
+DTEND;TZID=Europe/Ljubljana:20261211T220000
+SUMMARY:Alo!Stari パーティー
+LOCATION:MC Pekarna
+DESCRIPTION: https://www.pekarna.net/napovednik/alo-stari-2026-japan/
+URL:https://www.pekarna.net/napovednik/alo-stari-2026-japan/
 END:VEVENT
 BEGIN:VEVENT
 UID:85a6cfc68815568e@kulturko

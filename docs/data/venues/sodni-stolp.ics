@@ -5,21 +5,21 @@ X-WR-CALNAME:Sodni stolp — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:fab0ae4f47df02a5@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261103T190000
-DTEND;TZID=Europe/Ljubljana:20261103T210000
-SUMMARY:NA TI! - Svetlana Makarovič
+UID:17762f870fde4836@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T180000
+DTEND;TZID=Europe/Ljubljana:20261205T200000
+SUMMARY:FRAGMENTI ČASA • otvoritev razstave
 LOCATION:Sodni stolp
-DESCRIPTION: https://www.minoriti.si/dogodki/na-ti-svetlana-makarovic
-URL:https://www.minoriti.si/dogodki/na-ti-svetlana-makarovic
+DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa-otvoritev-razstave
+URL:https://www.minoriti.si/dogodki/fragmenti-casa-otvoritev-razstave
 END:VEVENT
 BEGIN:VEVENT
-UID:2819966b60b023a3@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261106T193000
-DTEND;TZID=Europe/Ljubljana:20261106T213000
-SUMMARY:New Swing Quartet
+UID:dd265f804536b6f2@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261206T170000
+DTEND;TZID=Europe/Ljubljana:20261206T190000
+SUMMARY:FRAGMENTI ČASA
 LOCATION:Sodni stolp
-DESCRIPTION: https://www.minoriti.si/dogodki/new-swing-quartet
-URL:https://www.minoriti.si/dogodki/new-swing-quartet
+DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa
+URL:https://www.minoriti.si/dogodki/fragmenti-casa
 END:VEVENT
 END:VCALENDAR

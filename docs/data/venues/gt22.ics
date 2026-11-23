@@ -14,6 +14,15 @@ DESCRIPTION: https://gt22.si/premiera-pissed/
 URL:https://gt22.si/premiera-pissed/
 END:VEVENT
 BEGIN:VEVENT
+UID:b83a11a5076edf0e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261211T190000
+DTEND;TZID=Europe/Ljubljana:20261211T210000
+SUMMARY:Paradiž – PREMIERA
+LOCATION:GT22
+DESCRIPTION: https://gt22.si/paradiz-premiera/
+URL:https://gt22.si/paradiz-premiera/
+END:VEVENT
+BEGIN:VEVENT
 UID:1c5bc49cd94ba31b@kulturko
 DTSTART;TZID=Europe/Ljubljana:20270709T190000
 DTEND;TZID=Europe/Ljubljana:20270709T210000
