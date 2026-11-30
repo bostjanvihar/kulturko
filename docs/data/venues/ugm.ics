@@ -5,6 +5,24 @@ X-WR-CALNAME:UGM — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:fff37672a0628d77@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261203T190000
+DTEND;TZID=Europe/Ljubljana:20261203T210000
+SUMMARY:Barve plešejo / Malčki v galeriji
+LOCATION:UGM
+DESCRIPTION: https://www.ugm.si/dogodki/barve-plesejo-malcki-v-galeriji
+URL:https://www.ugm.si/dogodki/barve-plesejo-malcki-v-galeriji
+END:VEVENT
+BEGIN:VEVENT
+UID:c2c2b5e87aef9cd7@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261203T190000
+DTEND;TZID=Europe/Ljubljana:20261203T210000
+SUMMARY:Ta veseli dan kulture v UGM
+LOCATION:UGM
+DESCRIPTION: https://www.ugm.si/dogodki/ta-veseli-dan-kulture-2026
+URL:https://www.ugm.si/dogodki/ta-veseli-dan-kulture-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:c0ac3402e34697f7@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261205T190000
 DTEND;TZID=Europe/Ljubljana:20261205T210000
@@ -21,5 +39,14 @@ SUMMARY:Praznične ustvarjalnice za otroke v UGM
 LOCATION:UGM
 DESCRIPTION: https://www.ugm.si/dogodki/praznicne-ustvarjalnice-za-otroke-v-ugm
 URL:https://www.ugm.si/dogodki/praznicne-ustvarjalnice-za-otroke-v-ugm
+END:VEVENT
+BEGIN:VEVENT
+UID:59587c59a4a5457a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261209T190000
+DTEND;TZID=Europe/Ljubljana:20261209T210000
+SUMMARY:Druženje prijateljev UGM
+LOCATION:UGM
+DESCRIPTION: https://www.ugm.si/dogodki/druzenje-prijateljev-ugm
+URL:https://www.ugm.si/dogodki/druzenje-prijateljev-ugm
 END:VEVENT
 END:VCALENDAR

@@ -22,4 +22,67 @@ LOCATION:Sodni stolp
 DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa
 URL:https://www.minoriti.si/dogodki/fragmenti-casa
 END:VEVENT
+BEGIN:VEVENT
+UID:29abf16fa8d4e280@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261210T170000
+DTEND;TZID=Europe/Ljubljana:20261210T190000
+SUMMARY:FRAGMENTI ČASA
+LOCATION:Sodni stolp
+DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa
+URL:https://www.minoriti.si/dogodki/fragmenti-casa
+END:VEVENT
+BEGIN:VEVENT
+UID:492d7671bbdcc79b@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261211T170000
+DTEND;TZID=Europe/Ljubljana:20261211T190000
+SUMMARY:FRAGMENTI ČASA
+LOCATION:Sodni stolp
+DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa
+URL:https://www.minoriti.si/dogodki/fragmenti-casa
+END:VEVENT
+BEGIN:VEVENT
+UID:c0995c35914b2966@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261212T170000
+DTEND;TZID=Europe/Ljubljana:20261212T190000
+SUMMARY:FRAGMENTI ČASA
+LOCATION:Sodni stolp
+DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa
+URL:https://www.minoriti.si/dogodki/fragmenti-casa
+END:VEVENT
+BEGIN:VEVENT
+UID:ac77d833f41ab12d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261213T170000
+DTEND;TZID=Europe/Ljubljana:20261213T190000
+SUMMARY:FRAGMENTI ČASA
+LOCATION:Sodni stolp
+DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa
+URL:https://www.minoriti.si/dogodki/fragmenti-casa
+END:VEVENT
+BEGIN:VEVENT
+UID:d24b98c7d7ed1f7c@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261214T173000
+DTEND;TZID=Europe/Ljubljana:20261214T193000
+SUMMARY:FRAGMENTI ČASA
+LOCATION:Sodni stolp
+DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa
+URL:https://www.minoriti.si/dogodki/fragmenti-casa
+END:VEVENT
+BEGIN:VEVENT
+UID:1633e0d6219f4023@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261217T170000
+DTEND;TZID=Europe/Ljubljana:20261217T190000
+SUMMARY:FRAGMENTI ČASA
+LOCATION:Sodni stolp
+DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa
+URL:https://www.minoriti.si/dogodki/fragmenti-casa
+END:VEVENT
+BEGIN:VEVENT
+UID:5da57bada74a9926@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T170000
+DTEND;TZID=Europe/Ljubljana:20261218T190000
+SUMMARY:FRAGMENTI ČASA
+LOCATION:Sodni stolp
+DESCRIPTION: https://www.minoriti.si/dogodki/fragmenti-casa
+URL:https://www.minoriti.si/dogodki/fragmenti-casa
+END:VEVENT
 END:VCALENDAR

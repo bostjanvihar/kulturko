@@ -5,33 +5,6 @@ X-WR-CALNAME:Dvorana Union — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dcbc1f7535f48a30@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261118T193000
-DTEND;TZID=Europe/Ljubljana:20261118T213000
-SUMMARY:Mozart!
-LOCATION:Dvorana Union
-DESCRIPTION:2. koncert Komornega cikla 2026/2027 \n\n \n\n  Dejan Lazić  \, klavir  \n  Tom Owen  \, oboa\;   Tevž Kupljenik  \, oboa\;   Ognjen Popović  \, klarinet\;   Urška   Zu   pan \, klarinet\;   Maximiliano Martín  \, basetni rog\;   Andraž Golob  \, basetni rog\;   Hanno Dönneweg  \, fagot\;   Eva Fritz  \, fagot\;   B https://nd-mb.si/dogodek/mozart/
-URL:https://nd-mb.si/dogodek/mozart/
-END:VEVENT
-BEGIN:VEVENT
-UID:821e977bda3b5548@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261119T150000
-DTEND;TZID=Europe/Ljubljana:20261119T170000
-SUMMARY:Klasično: Marimba
-LOCATION:Dvorana Union
-DESCRIPTION:2. koncert Mladinskega cikla 2026/2027\n\n \n\n   Nežka Prosenjak \, marimba  \n\n \n\n  Komentirani koncert  \n\n  Nežka Prosenjak  je uveljavljena slovenska tolkalka\, ki se osredotoča predvsem na marimbo. Živi in ustvarja v Švici\, kjer nastopa kot solistka\, orkestrska glasbenica in članica različni https://nd-mb.si/dogodek/klasicno-marimba/
-URL:https://nd-mb.si/dogodek/klasicno-marimba/
-END:VEVENT
-BEGIN:VEVENT
-UID:d45276417b28d485@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261121T170000
-DTEND;TZID=Europe/Ljubljana:20261121T190000
-SUMMARY:Dobra žurka
-LOCATION:Dvorana Union
-DESCRIPTION:Nakup vstopnic ni mogoč na blagajni Narodnega doma. Za več informacij se obrnite na organizatorja   KUD Pošta Maribor \n\n \n Šesti tradicionalni koncert Godbe veteranov Štajerske Ervina Hartmana pri KUD Pošta Maribor \n Glasbenice in glasbeniki veteranske godbe zagotavljajo\, da bo letošnji koncert  https://nd-mb.si/dogodek/dobra-zurka/
-URL:https://nd-mb.si/dogodek/dobra-zurka/
-END:VEVENT
-BEGIN:VEVENT
 UID:fdbeb699ba03c953@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261124T193000
 DTEND;TZID=Europe/Ljubljana:20261124T213000

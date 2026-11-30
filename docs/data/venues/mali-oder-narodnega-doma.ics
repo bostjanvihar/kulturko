@@ -5,15 +5,6 @@ X-WR-CALNAME:Mali oder Narodnega doma — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d20976a705984ab7@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261121T203000
-DTEND;TZID=Europe/Ljubljana:20261121T223000
-SUMMARY:ZIZ predstavlja: Na tleh
-LOCATION:Mali oder Narodnega doma
-DESCRIPTION:Na tleh   je odrsko delo ustvarjalk\, sodelavk in dolgoletnih prijateljic Alenke Marinič in Maje Dekleva Lapajne. Je zemeljska koncertna predstava\, ki na oseben in humoren način predeluje teme prekarstva\, feminizma\, dela\, materinstva in bivanja v času poznega kapitalizma. Je iskriv glasbeno-gledališk https://nd-mb.si/dogodek/na-tleh-2/
-URL:https://nd-mb.si/dogodek/na-tleh-2/
-END:VEVENT
-BEGIN:VEVENT
 UID:caa993791d6f4596@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261204T203000
 DTEND;TZID=Europe/Ljubljana:20261204T223000

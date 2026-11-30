@@ -5,42 +5,6 @@ X-WR-CALNAME:Velika dvorana LGM — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:56afde2ac03bf9d7@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261119T200000
-DTEND;TZID=Europe/Ljubljana:20261119T220000
-SUMMARY:Danijela Zajc: Gozd
-LOCATION:Velika dvorana LGM
-DESCRIPTION: https://www.minoriti.si/dogodki/danijela-zajc-gozd
-URL:https://www.minoriti.si/dogodki/danijela-zajc-gozd
-END:VEVENT
-BEGIN:VEVENT
-UID:190a854fdef2d924@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261124T090000
-DTEND;TZID=Europe/Ljubljana:20261124T110000
-SUMMARY:Cesarjeva nova oblačila
-LOCATION:Velika dvorana LGM
-DESCRIPTION: https://www.minoriti.si/dogodki/cesarjevanovaoblaila
-URL:https://www.minoriti.si/dogodki/cesarjevanovaoblaila
-END:VEVENT
-BEGIN:VEVENT
-UID:b7417e68b4f1f75c@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261125T090000
-DTEND;TZID=Europe/Ljubljana:20261125T110000
-SUMMARY:Cesarjeva nova oblačila
-LOCATION:Velika dvorana LGM
-DESCRIPTION: https://www.minoriti.si/dogodki/cesarjevanovaoblaila
-URL:https://www.minoriti.si/dogodki/cesarjevanovaoblaila
-END:VEVENT
-BEGIN:VEVENT
-UID:12dea035f0dee45f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261126T090000
-DTEND;TZID=Europe/Ljubljana:20261126T110000
-SUMMARY:Cesarjeva nova oblačila
-LOCATION:Velika dvorana LGM
-DESCRIPTION: https://www.minoriti.si/dogodki/cesarjevanovaoblaila
-URL:https://www.minoriti.si/dogodki/cesarjevanovaoblaila
-END:VEVENT
-BEGIN:VEVENT
 UID:94eb493cc8bb7705@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261128T100000
 DTEND;TZID=Europe/Ljubljana:20261128T120000

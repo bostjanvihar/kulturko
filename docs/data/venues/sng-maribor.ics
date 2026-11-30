@@ -5,60 +5,6 @@ X-WR-CALNAME:SNG Maribor — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:762f795218a2aa90@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261117T100000
-DTEND;TZID=Europe/Ljubljana:20261117T120000
-SUMMARY:Kako sta Bibi in Gusti sipala srečo
-LOCATION:SNG Maribor
-DESCRIPTION:Ida Mlakar\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
-URL:https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
-END:VEVENT
-BEGIN:VEVENT
-UID:2a1969853fc7b251@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261118T100000
-DTEND;TZID=Europe/Ljubljana:20261118T120000
-SUMMARY:Kako sta Bibi in Gusti sipala srečo
-LOCATION:SNG Maribor
-DESCRIPTION:Ida Mlakar\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
-URL:https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
-END:VEVENT
-BEGIN:VEVENT
-UID:c03106583e4cf5d0@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261120T100000
-DTEND;TZID=Europe/Ljubljana:20261120T120000
-SUMMARY:Kako sta Bibi in Gusti sipala srečo
-LOCATION:SNG Maribor
-DESCRIPTION:Ida Mlakar\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
-URL:https://www.sng-mb.si/event/kako-sta-bibi-in-gusti-sipala-sreco/
-END:VEVENT
-BEGIN:VEVENT
-UID:6c8be0083168369f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261120T200000
-DTEND;TZID=Europe/Ljubljana:20261120T220000
-SUMMARY:Überkrajina
-LOCATION:SNG Maribor
-DESCRIPTION:Nina Ramšak Marković in Milan Ramšak Marković · Dvorana Frana Žižka https://www.sng-mb.si/event/uberkrajina/
-URL:https://www.sng-mb.si/event/uberkrajina/
-END:VEVENT
-BEGIN:VEVENT
-UID:15fcf3a0d64cc550@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261121T200000
-DTEND;TZID=Europe/Ljubljana:20261121T220000
-SUMMARY:Vojna nima ženskega obraza
-LOCATION:SNG Maribor
-DESCRIPTION:Svetlana Aleksijevič · Mali oder https://www.sng-mb.si/event/vojna-nima-zenskega-obraza/
-URL:https://www.sng-mb.si/event/vojna-nima-zenskega-obraza/
-END:VEVENT
-BEGIN:VEVENT
-UID:d3233bc113b31443@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261121T200000
-DTEND;TZID=Europe/Ljubljana:20261121T220000
-SUMMARY:Überkrajina
-LOCATION:SNG Maribor
-DESCRIPTION:Nina Ramšak Marković in Milan Ramšak Marković · Dvorana Frana Žižka https://www.sng-mb.si/event/uberkrajina/
-URL:https://www.sng-mb.si/event/uberkrajina/
-END:VEVENT
-BEGIN:VEVENT
 UID:8f583518563ad3e3@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261123T100000
 DTEND;TZID=Europe/Ljubljana:20261123T120000
@@ -176,15 +122,6 @@ DESCRIPTION:Johann Strauss ml. · Dvorana Ondine Otta Klasinc https://www.sng-mb
 URL:https://www.sng-mb.si/event/netopir-3/
 END:VEVENT
 BEGIN:VEVENT
-UID:e7328a03517db444@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261130T200000
-DTEND;TZID=Europe/Ljubljana:20261130T220000
-SUMMARY:Kakšno ime pa je to?!
-LOCATION:SNG Maribor
-DESCRIPTION:Matthieu Delaporte\, Alexandre de La Patellière · Dvorana Frana Žižka https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
-URL:https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
-END:VEVENT
-BEGIN:VEVENT
 UID:56b06130aef8f09f@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261130T200000
 DTEND;TZID=Europe/Ljubljana:20261130T220000
@@ -192,6 +129,15 @@ SUMMARY:Boji in preobrazbe neke ženske
 LOCATION:SNG Maribor
 DESCRIPTION:Édouard Louis · Mali oder https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
 URL:https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
+END:VEVENT
+BEGIN:VEVENT
+UID:e7328a03517db444@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261130T200000
+DTEND;TZID=Europe/Ljubljana:20261130T220000
+SUMMARY:Kakšno ime pa je to?!
+LOCATION:SNG Maribor
+DESCRIPTION:Matthieu Delaporte\, Alexandre de La Patellière · Dvorana Frana Žižka https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
+URL:https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
 END:VEVENT
 BEGIN:VEVENT
 UID:18db271ea4c85f55@kulturko
@@ -203,15 +149,6 @@ DESCRIPTION:Johann Strauss ml. · Dvorana Ondine Otta Klasinc https://www.sng-mb
 URL:https://www.sng-mb.si/event/netopir-3/
 END:VEVENT
 BEGIN:VEVENT
-UID:9fd41e0c07f60314@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261201T200000
-DTEND;TZID=Europe/Ljubljana:20261201T220000
-SUMMARY:Kakšno ime pa je to?!
-LOCATION:SNG Maribor
-DESCRIPTION:Matthieu Delaporte\, Alexandre de La Patellière · Dvorana Frana Žižka https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
-URL:https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
-END:VEVENT
-BEGIN:VEVENT
 UID:8fc8b73cdd660cbb@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261201T200000
 DTEND;TZID=Europe/Ljubljana:20261201T220000
@@ -221,6 +158,15 @@ DESCRIPTION:Édouard Louis · Mali oder https://www.sng-mb.si/event/boji-in-preo
 URL:https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
 END:VEVENT
 BEGIN:VEVENT
+UID:9fd41e0c07f60314@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261201T200000
+DTEND;TZID=Europe/Ljubljana:20261201T220000
+SUMMARY:Kakšno ime pa je to?!
+LOCATION:SNG Maribor
+DESCRIPTION:Matthieu Delaporte\, Alexandre de La Patellière · Dvorana Frana Žižka https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
+URL:https://www.sng-mb.si/event/kaksno-ime-pa-je-to/
+END:VEVENT
+BEGIN:VEVENT
 UID:4b95037e4964c0da@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261202T193000
 DTEND;TZID=Europe/Ljubljana:20261202T213000
@@ -228,6 +174,15 @@ SUMMARY:Netopir
 LOCATION:SNG Maribor
 DESCRIPTION:Johann Strauss ml. · Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/netopir-3/
 URL:https://www.sng-mb.si/event/netopir-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:7c9b2ed9a28360c5@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261203T100000
+DTEND;TZID=Europe/Ljubljana:20261203T120000
+SUMMARY:Ta veseli dan kulture &#8211\; ogled gledališča
+LOCATION:SNG Maribor
+DESCRIPTION:SNG Maribor https://www.sng-mb.si/event/ogled-gledalisca-ta-veseli-dan-kulture/
+URL:https://www.sng-mb.si/event/ogled-gledalisca-ta-veseli-dan-kulture/
 END:VEVENT
 BEGIN:VEVENT
 UID:e35337f794bd3168@kulturko
@@ -240,21 +195,12 @@ URL:https://www.sng-mb.si/event/vecno-mladi/
 END:VEVENT
 BEGIN:VEVENT
 UID:e987771b8c995e8c@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261204T200000
-DTEND;TZID=Europe/Ljubljana:20261204T220000
+DTSTART;TZID=Europe/Ljubljana:20261204T190000
+DTEND;TZID=Europe/Ljubljana:20261204T210000
 SUMMARY:Boji in preobrazbe neke ženske
 LOCATION:SNG Maribor
 DESCRIPTION:Édouard Louis · AGRFT Ljubljana https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
 URL:https://www.sng-mb.si/event/boji-in-preobrazbe-neke-zenske/
-END:VEVENT
-BEGIN:VEVENT
-UID:5d058ddc6a854f8f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T200000
-DTEND;TZID=Europe/Ljubljana:20261205T220000
-SUMMARY:Večno mladi
-LOCATION:SNG Maribor
-DESCRIPTION:Erik Gedeon · Dvorana Frana Žižka https://www.sng-mb.si/event/vecno-mladi/
-URL:https://www.sng-mb.si/event/vecno-mladi/
 END:VEVENT
 BEGIN:VEVENT
 UID:f46a01d2cde7b8e2@kulturko
@@ -264,6 +210,15 @@ SUMMARY:Medeja
 LOCATION:SNG Maribor
 DESCRIPTION:Simon Stone\, Heiner Müller · Mednarodni festival gledališke režije Jagoš Marković\, Podgorica\, Črna Gora https://www.sng-mb.si/event/stone_muller_medeja/
 URL:https://www.sng-mb.si/event/stone_muller_medeja/
+END:VEVENT
+BEGIN:VEVENT
+UID:5d058ddc6a854f8f@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T200000
+DTEND;TZID=Europe/Ljubljana:20261205T220000
+SUMMARY:Večno mladi
+LOCATION:SNG Maribor
+DESCRIPTION:Erik Gedeon · Dvorana Frana Žižka https://www.sng-mb.si/event/vecno-mladi/
+URL:https://www.sng-mb.si/event/vecno-mladi/
 END:VEVENT
 BEGIN:VEVENT
 UID:a5a3b79efe013961@kulturko
@@ -545,15 +500,6 @@ DESCRIPTION:Peter Iljič Čajkovski · Dvorana Ondine Otta Klasinc https://www.s
 URL:https://www.sng-mb.si/event/hrestac/
 END:VEVENT
 BEGIN:VEVENT
-UID:2e4e36fd6c078f7b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261223T100000
-DTEND;TZID=Europe/Ljubljana:20261223T120000
-SUMMARY:Janko in Metka
-LOCATION:SNG Maribor
-DESCRIPTION:Andrej Rozman Roza · Dvorana Frana Žižka https://www.sng-mb.si/event/janko-in-metka/
-URL:https://www.sng-mb.si/event/janko-in-metka/
-END:VEVENT
-BEGIN:VEVENT
 UID:eb319ab7a340d961@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261223T100000
 DTEND;TZID=Europe/Ljubljana:20261223T120000
@@ -561,6 +507,15 @@ SUMMARY:Kot noč in dan
 LOCATION:SNG Maribor
 DESCRIPTION:Cvetka Sokolov\, Maja Borin · Komorni oder https://www.sng-mb.si/event/kot-noc-in-dan/
 URL:https://www.sng-mb.si/event/kot-noc-in-dan/
+END:VEVENT
+BEGIN:VEVENT
+UID:2e4e36fd6c078f7b@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261223T100000
+DTEND;TZID=Europe/Ljubljana:20261223T120000
+SUMMARY:Janko in Metka
+LOCATION:SNG Maribor
+DESCRIPTION:Andrej Rozman Roza · Dvorana Frana Žižka https://www.sng-mb.si/event/janko-in-metka/
+URL:https://www.sng-mb.si/event/janko-in-metka/
 END:VEVENT
 BEGIN:VEVENT
 UID:3692e66221af63c8@kulturko
@@ -930,6 +885,15 @@ SUMMARY:3. koncert simfoničnega cikla: »Nova zvočnost\, cesarska moč klavirj
 LOCATION:SNG Maribor
 DESCRIPTION:Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/3-koncert-simfonicnega-cikla-nova-zvocnost-cesarska-moc-klavirja-in-simfonija-vedrine/
 URL:https://www.sng-mb.si/event/3-koncert-simfonicnega-cikla-nova-zvocnost-cesarska-moc-klavirja-in-simfonija-vedrine/
+END:VEVENT
+BEGIN:VEVENT
+UID:6b20a138a76a2015@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270404T193000
+DTEND;TZID=Europe/Ljubljana:20270404T213000
+SUMMARY:Kačji pastir – odprtje 41. Slovenskih glasbenih dnevov
+LOCATION:SNG Maribor
+DESCRIPTION:Dvorana Ondine Otta Klasinc https://www.sng-mb.si/event/kacji-pastir-odprtje-41-slovenskih-glasbenih-dnevov/
+URL:https://www.sng-mb.si/event/kacji-pastir-odprtje-41-slovenskih-glasbenih-dnevov/
 END:VEVENT
 BEGIN:VEVENT
 UID:37abbe0ee8c72e87@kulturko

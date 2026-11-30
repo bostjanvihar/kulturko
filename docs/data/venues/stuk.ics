@@ -5,22 +5,31 @@ X-WR-CALNAME:ŠTUK — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:5978b35bf4e5b784@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261120T180000
-DTEND;TZID=Europe/Ljubljana:20261120T200000
-SUMMARY:sk8 aFTeR || RotorMotor\, Zidane\, Minjas x Ajsi
-LOCATION:ŠTUK
-DESCRIPTION:sk8 aFTeR || RotorMotor\, Zidane\, Minjas x Ajsi 📅 petek\, 20. 11. 2026 🕘 sk8 contest ob 18.00\, aFTeR ob 22.00 do 4.00 📍 ŠTUK\, Maribor Prvo na skejt\, pol pa aFTeR! 🛹 Dogajanje na ŠTUK-u začnemo ob 18.00 s sk8 contestom\, na katerem se bodo skejterji pomerili za 1.500 € denarnega nagradnega sklada. Vstop https://vstopnice.stuk.org/izdelek/sk8-after-rotormotor-zidane-minjas-x-ajsi/
-URL:https://vstopnice.stuk.org/izdelek/sk8-after-rotormotor-zidane-minjas-x-ajsi/
-END:VEVENT
-BEGIN:VEVENT
 UID:ccf16253c36c5e5f@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261128T190000
 DTEND;TZID=Europe/Ljubljana:20261128T210000
 SUMMARY:SHTROM || ELY OAKS / TALLBOY / REDHEDII / LEANNE b2b ALIA
 LOCATION:ŠTUK
-DESCRIPTION:SHTROM prihaja na ŠTUK! Dolgoletni dogodek se tokrat seli v Maribor\, na ŠTUK-a. V soboto 28.11. Line-up: ELY OAKS DJ TALLBOY REDHEDII LEANNE B2B ALIA Lokacija: Štuk\, Maribor Datum: Petek\, 28. 11. Line-up: DJ razkrijemo kmalux Kontakt organizatorja: shtromslovenia@gmail.com https://vstopnice.stuk.org/izdelek/shtrom/
+DESCRIPTION:SHTROM prihaja na ŠTUK! Dolgoletni dogodek se tokrat seli v Maribor\, na ŠTUK-a. V soboto\, 28. 11. 2026. Line-up: ELY OAKS DJ TALLBOY REDHEDII LEANNE B2B ALIA Lokacija: Štuk\, Maribor Datum: sobota\, 28. 11. REGULAR VSTOPNICE SO RAZPRODANE! Kontakt organizatorja: shtromslovenia@gmail.com https://vstopnice.stuk.org/izdelek/shtrom/
 URL:https://vstopnice.stuk.org/izdelek/shtrom/
+END:VEVENT
+BEGIN:VEVENT
+UID:b64dda7c931d8460@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261130T190000
+DTEND;TZID=Europe/Ljubljana:20261130T210000
+SUMMARY:ŠTUK Winterland || Prižig lučk in božično drevo
+LOCATION:ŠTUK
+DESCRIPTION:🗓️ Ponedeljek\, 30. 11. 2026 🕕 19.30 ✨ PRIŽIG PRAZNIČNIH LUČK NA ŠTUK-U 🎄 Naj se praznična pravljica začne! Kavarna in atrij ŠTUK-a bosta zasijala v prazničnih lučkah\, v atriju pa bo svoje mesto dobilo tudi božično drevo. Prinesi svoj okrasek\, obesi ga na drevo in skupaj z nami ustvari najbolj študen https://vstopnice.stuk.org/izdelek/stuk-winterland-prizig-luck-in-bozicno-drevo/
+URL:https://vstopnice.stuk.org/izdelek/stuk-winterland-prizig-luck-in-bozicno-drevo/
+END:VEVENT
+BEGIN:VEVENT
+UID:d678d4fc174ef1de@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261130T190000
+DTEND;TZID=Europe/Ljubljana:20261130T210000
+SUMMARY:Od ideje do (milijardnega) uspeha || IZA SIA LOGIN
+LOCATION:ŠTUK
+DESCRIPTION:🗓️ Ponedeljek\, 30. 11. 2026 🕕 18.00 📍 Dvorana ŠTUK (vstop prost) Pridružite se nam na večeru podjetniškega navdiha\, drznih idej in zgodb o uspehu! ŠOUM ponosno predstavlja eno najuspešnejših slovenskih podjetnic – Izo Sio Login. Iza Sia Login je skupaj s Samom Loginom soustanovila tehnološko podjetj https://vstopnice.stuk.org/izdelek/od-ideje-do-milijardnega-uspeha-iza-sia-login/
+URL:https://vstopnice.stuk.org/izdelek/od-ideje-do-milijardnega-uspeha-iza-sia-login/
 END:VEVENT
 BEGIN:VEVENT
 UID:d1c9070d7be51189@kulturko
@@ -39,6 +48,15 @@ SUMMARY:New York Night + BORZA PARTY || Mesto\, ki nikoli ne spi
 LOCATION:ŠTUK
 DESCRIPTION:📅 2. december ⏰ od 19.00 naprej Borza Party ​Kaj imata skupnega ŠTUK in New York? Ja\, v obeh se nikoli ne spi! Zato bomo kulturo in dogajanje tega živahnega mesta pripeljali kar v našo dnevno sobo. V sredo\, 2. 12. 2026\, od 19.00 dalje vas vabimo na New York Night: Mesto\, ki nikoli ne spi! 🗽 Za en ve https://vstopnice.stuk.org/izdelek/new-york-night-borza-party-mesto-ki-nikoli-ne-spi/
 URL:https://vstopnice.stuk.org/izdelek/new-york-night-borza-party-mesto-ki-nikoli-ne-spi/
+END:VEVENT
+BEGIN:VEVENT
+UID:98ae51cafde89893@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261203T190000
+DTEND;TZID=Europe/Ljubljana:20261203T210000
+SUMMARY:GPE x ADUM || Od dirkalne steze do neba
+LOCATION:ŠTUK
+DESCRIPTION:📅 Četrtek\, 3. december 2026 ⏰ 15.00–21.00 Si želiš od blizu ogledati Formula Student dirkalnike\, brezpilotna letala\, pokazati svoje dirkaške sposobnosti na simulatorju vožnje ali pa se preizkusiti v vlogi pilota? ✈️ Študentski ekipi Formula Student UNI Maribor Grand Prix Engineering (GPE) in Aeronav https://vstopnice.stuk.org/izdelek/gpe-x-adum-od-dirkalne-steze-do-neba/
+URL:https://vstopnice.stuk.org/izdelek/gpe-x-adum-od-dirkalne-steze-do-neba/
 END:VEVENT
 BEGIN:VEVENT
 UID:81a409eb1355648e@kulturko
@@ -84,6 +102,33 @@ SUMMARY:BONBONIERA w / Marko Nastic
 LOCATION:ŠTUK
 DESCRIPTION:📅 12. december 22:00–05:00​ BONBONIERA — Kjer se sladkost sreča s temo. Vstopite v podzemlje. Začutite vzdušje. 12. decembra BONBONIERA prevzema mariborski ŠTUK. Združuje mednarodne zvoke in lokalne talente\, plesišče pa bodo poganjali ritmi zvrsti house\, tech house in minimal. Pričakujte globoke bas https://vstopnice.stuk.org/izdelek/bonboniera-w-marko-nastic/
 URL:https://vstopnice.stuk.org/izdelek/bonboniera-w-marko-nastic/
+END:VEVENT
+BEGIN:VEVENT
+UID:e102086ef6ac7f91@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261214T190000
+DTEND;TZID=Europe/Ljubljana:20261214T210000
+SUMMARY:Trenutku iz Masterchefa || KULINARIČNI POPOLDAN S SARO RUTAR
+LOCATION:ŠTUK
+DESCRIPTION:🗓️ Ponedeljek\, 14. 12. 2026 🕕 18.00 📍 Dvorana ŠTUK (vstop prost) Na ŠTUK prihaja Sara Rutar\, zmagovalka 3. sezone MasterChef Slovenija👩‍🍳 in prva ženska\, s tovrstnim uspehom. Danes svoje znanje in ideje deli kot ustvarjalka receptov za Okusno.je ter kot vplivnica z več kot 42.000 sledilci. Poseben d https://vstopnice.stuk.org/izdelek/trenutku-iz-masterchefa-kulinaricni-popoldan-s-saro-rutar/
+URL:https://vstopnice.stuk.org/izdelek/trenutku-iz-masterchefa-kulinaricni-popoldan-s-saro-rutar/
+END:VEVENT
+BEGIN:VEVENT
+UID:9fe83127c42f511a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261215T190000
+DTEND;TZID=Europe/Ljubljana:20261215T210000
+SUMMARY:Ugly Christmas Sweater || DEJAN VUNJAK & Brendijeve barabe
+LOCATION:ŠTUK
+DESCRIPTION:📅 TOREK\, 15. DECEMBER | ŠTUK Najgrši božični puloverji. Najboljša družba. Zadnji veliki študentski torek v letu 2026! Iz omare potegni tisti božični pulover\, ki ga sicer ne bi oblekel niti pod razno. Bolj kot je kičast\, pisan in neokusen\, bolje je! Za praznično razpoloženje in polno plesišče bodo po https://vstopnice.stuk.org/izdelek/ugly-christmas-sweater-dejan-vunjak-brendijeve-barabe/
+URL:https://vstopnice.stuk.org/izdelek/ugly-christmas-sweater-dejan-vunjak-brendijeve-barabe/
+END:VEVENT
+BEGIN:VEVENT
+UID:17cc2dfefaef249a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261216T180000
+DTEND;TZID=Europe/Ljubljana:20261216T200000
+SUMMARY:Literarni večer || Tomaž Mihelič
+LOCATION:ŠTUK
+DESCRIPTION:📅 16. 12. 2026 ⏰ 18:00 📍 dvorana Štuk Skoraj vsak pozna znamenito skupino Sestre\, ki nas je na Evroviziji navdušila s svojo pesmijo Samo ljubezen. In prav ta besedna zveza popolno opiše delo člana te popularne zasedbe – Tomaža Miheliča. Tokrat se nam ne bo predstavil pod umetniškim imenom Marlenna\,  https://vstopnice.stuk.org/izdelek/literarni-vecer-tomaz-mihelic/
+URL:https://vstopnice.stuk.org/izdelek/literarni-vecer-tomaz-mihelic/
 END:VEVENT
 BEGIN:VEVENT
 UID:1f5bbd0328e714bc@kulturko
@@ -255,14 +300,5 @@ SUMMARY:Študentsko martinovanje || Dejan Vunjak & Brendijeve barabeì
 LOCATION:ŠTUK
 DESCRIPTION:KAJ: Študentsko martinovanje KDAJ: torek\, 11. november\, 21.00 ​Pripravljeni na nepozabno študentsko martinovanje na Štuku?🍷 Največji štajerski praznik se vrača na Štuk! Za pravo martinovo vzdušje bo poskrbela skupina Dejan Vunjak & Brendijeve barabe. Zabava\, ples in dobra družba – vse kar potrebujet https://vstopnice.stuk.org/izdelek/dasfgsgabvsgavgfaagagv/
 URL:https://vstopnice.stuk.org/izdelek/dasfgsgabvsgavgfaagagv/
-END:VEVENT
-BEGIN:VEVENT
-UID:b4c4f7b28d13bd67@kulturko
-DTSTART;TZID=Europe/Ljubljana:20271118T190000
-DTEND;TZID=Europe/Ljubljana:20271118T210000
-SUMMARY:Večer družabnih iger
-LOCATION:ŠTUK
-DESCRIPTION:📅 18. november ⏰ od 17.00 dalje Si za malo druženja in tekmovanja? Pridi na ŠTUK\, kjer te čaka večer družabnih iger in različnih izzivov. 🏆 Osrednji del večera: turnir v Activityju ⚽️ Namizni nogomet 🎯 Pikado 🏀 Met na koš 🎲 In še kup družabnih iger za sproščeno igranje. Najdi partnerja za Activity\,  https://vstopnice.stuk.org/izdelek/vecer-druzabnih-iger-2/
-URL:https://vstopnice.stuk.org/izdelek/vecer-druzabnih-iger-2/
 END:VEVENT
 END:VCALENDAR

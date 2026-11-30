@@ -1,844 +1,16 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//kulturko//event-aggregator//SL
-X-WR-CALNAME:Vetrinjski Dvor — dogodki
+X-WR-CALNAME:Vetrinjski dvor — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:9c850d55c1a3cc7a@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261117T180000
-DTEND;TZID=Europe/Ljubljana:20261117T200000
-SUMMARY:Skok čez plot
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Društvo Trafika je v zadnjih letih v sodelovanju s fotografom in snemalcem Viljemom Klemenčičem pripravilo več projekcij njegovih na novo digitaliziranih dokumentarnih filmov\, ki jih je v osemdesetih letih prejšnjega stoletja posnel v Mariboru in okolici. Tokrat predstavljamo njegov na novo digitali https://nd-mb.si/dogodek/skok-cez-plot/
-URL:https://nd-mb.si/dogodek/skok-cez-plot/
-END:VEVENT
-BEGIN:VEVENT
-UID:f4526daac1576c0c@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261120T100000
-DTEND;TZID=Europe/Ljubljana:20261120T120000
-SUMMARY:Likovna semena 2026
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:V mesecu novembru bo v razstavišču Vetrinjski dvor gostila razstava Likovna semena 2026\, ki jo pripravljajo Društvo likovnih pedagogov Pedagoški liki\, Društvo Mars in Narodni dom Maribor. Razstava bo na ogled med 6. in 20. novembrom 2026 ter bo predstavila izbor otroških in mladinskih likovnih del u https://nd-mb.si/dogodek/likovna-semena-2026/
-URL:https://nd-mb.si/dogodek/likovna-semena-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:8b8a3d89d9fd841e@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261120T200000
-DTEND;TZID=Europe/Ljubljana:20261120T220000
-SUMMARY:RANER on the Plateau v Vetrinjcu
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:RANR  so eno izmed vidnejših imen novega vala slovenske glasbene scene. Njihov zvok prepleta indie pop\, soul\, R&amp\;B\, hip hop in alt rock\, vse skupaj pa povezujejo močan vokal\, izrazita odrska energija in prepoznavna avtorska glasba.\n\nV treh letih so izdali slovenski in angleški EP ter več singlo https://nd-mb.si/dogodek/raner-on-the-plateau-v-vetrinjcu/
-URL:https://nd-mb.si/dogodek/raner-on-the-plateau-v-vetrinjcu/
-END:VEVENT
-BEGIN:VEVENT
-UID:29af338064d649db@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261121T100000
-DTEND;TZID=Europe/Ljubljana:20261121T120000
-SUMMARY:Venčki taki in drugačni z Nino Holc in Natalijo Zabav
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Na tej čudoviti delavnici bomo skupaj ustvarjali unikatne adventne venčke\, ki bodo popestrili naš praznični čas. V sodelovanju z Natalijo Zabav bomo pri ustvarjanju venčkov uporabili različne naravne materiale\, kot so sveže nabrane zelene vejice\, dišeče cimetove palčke in druge okraske\, ki bodo prin https://nd-mb.si/dogodek/vencki-taki-in-drugacni-z-nino-holc-in-natalijo-zabav/
-URL:https://nd-mb.si/dogodek/vencki-taki-in-drugacni-z-nino-holc-in-natalijo-zabav/
-END:VEVENT
-BEGIN:VEVENT
-UID:87f65bbb1fd24310@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261121T200000
-DTEND;TZID=Europe/Ljubljana:20261121T220000
-SUMMARY:Klasika!  Trio Firšt
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Nastopi tria Firšt navdušujejo občinstva v Sloveniji\, Srbiji in na Hrvaškem z glasbeno-gledališkim sprehodom čez eklektičen koncertni spored\, ki postavlja nove mejnike tehnične virtuoznosti in džezovske invencije\, norčavo predeluje znane napeve iz repertoarja evropske klasične glasbe in jih povezuje https://nd-mb.si/dogodek/klasika-trio-first/
-URL:https://nd-mb.si/dogodek/klasika-trio-first/
-END:VEVENT
-BEGIN:VEVENT
-UID:f946477052a973cb@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261123T163000
-DTEND;TZID=Europe/Ljubljana:20261123T183000
-SUMMARY:Likovna šola s Polono\, 6+
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kjer radovednost sreča umetnost \n\nKaj vidimo in občutimo\, če pogledamo svet malo drugače – bolj pozorno in zavzeto? V kakšne fantazijske svetove in čudovite podobe nas lahko popeljejo domišljija\, ostro oko in spretni prsti? Kako iz črte\, madeža\, barv in oblik nastane nekaj čisto našega in osupljiv https://nd-mb.si/dogodek/likovna-sola-s-polono-6/
-URL:https://nd-mb.si/dogodek/likovna-sola-s-polono-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:02cc34b46eb124b7@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261124T163000
-DTEND;TZID=Europe/Ljubljana:20261124T183000
-SUMMARY:Mali modni studio\, 6+
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Iz blaga\, niti in domišljije ustvarjamo čisto svoje izdelke.\n\nKaj vse lahko nastane iz blaga\, preje\, šivanke in malo domišljije? Na celoletnem tečaju Mali modni studio oz. moda za najmlajše bodo otroci raziskovali svet tekstila\, spoznavali različne materiale in tehnike ter se učili\, kako svoje ide https://nd-mb.si/dogodek/mali-modni-studio-6/
-URL:https://nd-mb.si/dogodek/mali-modni-studio-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:2b465d9dd078994a@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261124T173000
-DTEND;TZID=Europe/Ljubljana:20261124T193000
-SUMMARY:Mladinski modni studio\, 10+
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kaj bi si zašil_a\, če bi lahko ustvaril_a čisto svoj modni kos?\n\nMladinski modni studio je prostor za vse\, ki jih zanima moda\, tekstil\, oblikovanje in ustvarjanje z rokami. Skozi leto bomo raziskovali\, kako iz ideje nastane izdelek – od prve skice in izbire materiala do krojenja\, šivanja in končne https://nd-mb.si/dogodek/mladinski-modni-studio-10/
-URL:https://nd-mb.si/dogodek/mladinski-modni-studio-10/
-END:VEVENT
-BEGIN:VEVENT
-UID:857efaa1528c9ae0@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261125T100000
-DTEND;TZID=Europe/Ljubljana:20261125T120000
-SUMMARY:Festival Enimation
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:FESTIVAL ENIMATION \, 16. Mednarodni festival otroškega in mladinskega filma \n Festival ENIMATION že šestnajsto leto odpira prostor domišljiji\, ustvarjalnosti in glasu mladih filmskih ustvarjalcev z vsega sveta. Skupaj bomo raziskovali moč zgodb\, domišljijo in svet skozi oči mladih ustvarjalcev na t https://nd-mb.si/dogodek/festival-enimation-6/
-URL:https://nd-mb.si/dogodek/festival-enimation-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:97dbbb2676d5e339@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261125T163000
-DTEND;TZID=Europe/Ljubljana:20261125T183000
-SUMMARY:Mala šola mozaika
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kamenček\, košček stekla\, malo domišljije – in nastane mozaik.\n\nMozaik je ena najstarejših likovnih tehnik na svetu. A čeprav so z njim okraševali tla in stene že pred tisočletji\, je lahko danes prav tako igriv\, barvit in čisto naš.\n\nNa Mali šoli mozaika bomo raziskovali\, kaj vse lahko ustvarimo  https://nd-mb.si/dogodek/mala-sola-mozaika/
-URL:https://nd-mb.si/dogodek/mala-sola-mozaika/
-END:VEVENT
-BEGIN:VEVENT
-UID:36a0b4232e255f03@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261125T180000
-DTEND;TZID=Europe/Ljubljana:20261125T200000
-SUMMARY:Šola mozaika\, 15+
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Od majhnih koščkov do velike ideje.\n\nMozaik je umetnost sestavljanja. Iz kamna\, keramike\, stekla in drugih materialov nastajajo podobe\, vzorci\, teksture in predmeti\, pri katerih ima svoje mesto vsak posamezen košček.\n\nNa celoletni Šoli mozaika bomo raziskovali tako klasične kot sodobne pristope  https://nd-mb.si/dogodek/sola-mozaika-15/
-URL:https://nd-mb.si/dogodek/sola-mozaika-15/
-END:VEVENT
-BEGIN:VEVENT
-UID:3f9042d93cbbd76d@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261126T163000
-DTEND;TZID=Europe/Ljubljana:20261126T183000
-SUMMARY:Likovna šola s Polono\, 9+
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kjer radovednost sreča umetnost \n\nKaj vidimo in občutimo\, če pogledamo svet malo drugače – bolj pozorno in zavzeto? V kakšne fantazijske svetove in čudovite podobe nas lahko popeljejo domišljija\, ostro oko in spretni prsti? Kako iz črte\, madeža\, barv in oblik nastane nekaj čisto našega in osupljiv https://nd-mb.si/dogodek/likovna-sola-s-polono-9/
-URL:https://nd-mb.si/dogodek/likovna-sola-s-polono-9/
-END:VEVENT
-BEGIN:VEVENT
-UID:8d8e2b58e1a74e11@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261126T170000
-DTEND;TZID=Europe/Ljubljana:20261126T190000
-SUMMARY:4. Festival rokodelcev: Znanje\, ki gre iz rok v roke
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Med 25. in 29. novembrom 2026 bo Vetrinjski dvor v Mariboru ponovno zaživel v znamenju rokodelstva\, domače obrti in ustvarjalnosti.  Na četrtem Festivalu rokodelcev Maribor bomo povezali rokodelce\, njihove zgodbe\, znanja in spretnosti ter jih približali širši javnosti. Rokodelstvo je pomemben del na https://nd-mb.si/dogodek/4-festival-rokodelcev-znanje-ki-gre-iz-rok-v-roke/
-URL:https://nd-mb.si/dogodek/4-festival-rokodelcev-znanje-ki-gre-iz-rok-v-roke/
-END:VEVENT
-BEGIN:VEVENT
-UID:7b277b1a47598cd9@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261126T170000
-DTEND;TZID=Europe/Ljubljana:20261126T190000
-SUMMARY:Otvoritev Vilinskega vrta
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Nasveti za vrtičkarje: Vilinski vrt – kje in kako? \n\nNajprej pojasnilo\, preden pograbite grablje\, ker se bo to vprašanje iz ust vašega vilinca ali vilinke zagotovo pojavilo že pri vratih: Vilinski vrt ni ne botanični ne živalski niti zelenjavni. Je vilinski\, kajti v njem raste marsikaj. Predvsem t https://nd-mb.si/dogodek/otvoritev-vilinskega-vrta/
-URL:https://nd-mb.si/dogodek/otvoritev-vilinskega-vrta/
-END:VEVENT
-BEGIN:VEVENT
-UID:18b83c4876a753be@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261126T180000
-DTEND;TZID=Europe/Ljubljana:20261126T200000
-SUMMARY:Lunin med v Vilinskem vrtu!
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Vilinske luči bomo prižgali s koncertom skupine Lunin med\, ki otroke in njihove družine povabi na glasbeno popotovanje\, v katerem bodo lahko tudi sodelovali. Slovenske ljudske pesmi\, znane in manj znane\, bomo poustvarjali v svežih\, sočnih in duhovitih aranžmajih. Mateja Fi in Andrej Fon nas bosta od https://nd-mb.si/dogodek/lunin-med-v-vilinskem-vrtu/
-URL:https://nd-mb.si/dogodek/lunin-med-v-vilinskem-vrtu/
-END:VEVENT
-BEGIN:VEVENT
-UID:9117231aacfc2cb7@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261126T190000
-DTEND;TZID=Europe/Ljubljana:20261126T210000
-SUMMARY:Skriti dragulji Slovenije – Slovenski kamen v sodobnem nakitu
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Osrednji del projekta Skriti dragulji Slovenije – Slovenski kamen v sodobnem nakitu predstavlja razstava sodobnega slovenskega nakita\, ki v ospredje postavlja slovenske kamnine in minerale kot pomemben del naše naravne ter ustvarjalne dediščine.   \n  Bogat spremljevalni program bo obiskovalcem\, ki  https://nd-mb.si/dogodek/skriti-dragulji-slovenije-slovenski-kamen-v-sodobnem-nakitu/
-URL:https://nd-mb.si/dogodek/skriti-dragulji-slovenije-slovenski-kamen-v-sodobnem-nakitu/
-END:VEVENT
-BEGIN:VEVENT
-UID:7b19cc0ac26aac91@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261127T140000
-DTEND;TZID=Europe/Ljubljana:20261127T160000
-SUMMARY:4. Festival rokodelcev: Znanje\, ki gre iz rok v roke
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Med 25. in 29. novembrom 2026 bo Vetrinjski dvor v Mariboru ponovno zaživel v znamenju rokodelstva\, domače obrti in ustvarjalnosti.  Na četrtem Festivalu rokodelcev Maribor bomo povezali rokodelce\, njihove zgodbe\, znanja in spretnosti ter jih približali širši javnosti. Rokodelstvo je pomemben del na https://nd-mb.si/dogodek/4-festival-rokodelcev-znanje-ki-gre-iz-rok-v-roke-2/
-URL:https://nd-mb.si/dogodek/4-festival-rokodelcev-znanje-ki-gre-iz-rok-v-roke-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:ff801a72a3a145f7@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261127T210000
-DTEND;TZID=Europe/Ljubljana:20261127T230000
-SUMMARY:Nekoč\, nocoj – Pripovedi slovanske popevke
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Projekt “  Nekoč\, nocoj - Pripovedi slovanske popevke  ” združuje kultne melodije zlate dobe popevke in modernejše jazzovske aranžmaje. V duhu bogatega razvoja popularne glasbe so v prejšnjem stoletju nastali številni glasbeni festivali\, ki so vsako leto postregli s kvalitetnimi popevkami. Spevne me https://nd-mb.si/dogodek/nekoc-nocoj-pripovedi-slovanske-popevke/
-URL:https://nd-mb.si/dogodek/nekoc-nocoj-pripovedi-slovanske-popevke/
-END:VEVENT
-BEGIN:VEVENT
-UID:f432684f495dfc5f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261128T100000
-DTEND;TZID=Europe/Ljubljana:20261128T120000
-SUMMARY:4. Festival rokodelcev: Znanje\, ki gre iz rok v roke
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Med 25. in 29. novembrom 2026 bo Vetrinjski dvor v Mariboru ponovno zaživel v znamenju rokodelstva\, domače obrti in ustvarjalnosti.  Na četrtem Festivalu rokodelcev Maribor bomo povezali rokodelce\, njihove zgodbe\, znanja in spretnosti ter jih približali širši javnosti. Rokodelstvo je pomemben del na https://nd-mb.si/dogodek/4-festival-rokodelcev-znanje-ki-gre-iz-rok-v-roke-3/
-URL:https://nd-mb.si/dogodek/4-festival-rokodelcev-znanje-ki-gre-iz-rok-v-roke-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:7bfd497c44f03eeb@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261129T090000
-DTEND;TZID=Europe/Ljubljana:20261129T110000
-SUMMARY:4. Festival rokodelcev: Znanje\, ki gre iz rok v roke
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:4. FESTIVAL ROKODELCEV: Znanje\, ki gre iz rok v roke \n\n Med 25. in 29. novembrom 2026 bo Vetrinjski dvor v Mariboru ponovno zaživel v znamenju rokodelstva\, domače obrti in ustvarjalnosti.  Na četrtem Festivalu rokodelcev Maribor bomo povezali rokodelce\, njihove zgodbe\, znanja in spretnosti ter jih https://nd-mb.si/dogodek/4-festival-rokodelcev-znanje-ki-gre-iz-rok-v-roke-4/
-URL:https://nd-mb.si/dogodek/4-festival-rokodelcev-znanje-ki-gre-iz-rok-v-roke-4/
-END:VEVENT
-BEGIN:VEVENT
-UID:7db3a31c6961d734@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261202T160000
-DTEND;TZID=Europe/Ljubljana:20261202T180000
-SUMMARY:Vilinski vrt\, otvoritev vilinske igralnice
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Vilinska igralnici omogoča najmlajšim\, da s pomočjo lesenih kock in domin urijo spretne prstke\, razvijajo potrpežljivost in ustvarjalnost ter gradijo čudovite svetove. Z nami bodo tudi MARS-ove mentorice\, ki bodo najmlajše spodbudile\, da njihove roke postanejo mini gledališče. Na dlani in prstih bom https://nd-mb.si/dogodek/vilinski-vrt-otvoritev-vilinske-igralnice/
-URL:https://nd-mb.si/dogodek/vilinski-vrt-otvoritev-vilinske-igralnice/
-END:VEVENT
-BEGIN:VEVENT
-UID:668252f6b882e4f3@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261202T170000
-DTEND;TZID=Europe/Ljubljana:20261202T190000
-SUMMARY:Kako so neke zime jedli banane …
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Resnično smešna avtorska pravljica s čudnim naslovom in zapletom zaradi banan\, ki jih mnogi otroci in odrasli obožujejo. Seveda tudi opice in sloni!\n\n*Po pravljici bomo ustvarjali smešne papirnate banane. https://nd-mb.si/dogodek/kako-so-neke-zime-jedli-banane/
-URL:https://nd-mb.si/dogodek/kako-so-neke-zime-jedli-banane/
-END:VEVENT
-BEGIN:VEVENT
-UID:de9fd952ad0de981@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261203T160000
-DTEND;TZID=Europe/Ljubljana:20261203T180000
-SUMMARY:Lesoland\, domine in metulji
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Dobrodošli v svetu lesenih čudes! Iz lesenih kock pravokotnih oblik bomo gradili mesta\, skrivnostne mostove\, stolpe in čisto posebne pokrajine. Z dominami bomo ustvarjali dolge\, vijugaste poti in z navdušenjem opazovali\, kako se ena za drugo podirajo. S spretnimi prstki bomo iz papirja ustvarjali še https://nd-mb.si/dogodek/lesoland-domine-in-metulji/
-URL:https://nd-mb.si/dogodek/lesoland-domine-in-metulji/
-END:VEVENT
-BEGIN:VEVENT
-UID:e691a344b1d1bf5c@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261203T160000
-DTEND;TZID=Europe/Ljubljana:20261203T180000
-SUMMARY:Mehki marmorirani medenjaki
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Diši\, diši\, kako diši! Med\, cimet in druge začimbe\, toplina\, domačnost!\n\nPraznični čas je kot nalašč\, da se povežemo\, skupaj ustvarjamo in se celo malo posladkamo. Vabimo na delavnico peke mehkih marmoriranih medenjakov\, ki se kar stopijo v ustih. Zamesimo testo\, razvaljajmo\, oblikujmo najljubše o https://nd-mb.si/dogodek/mehki-marmorirani-medenjaki/
-URL:https://nd-mb.si/dogodek/mehki-marmorirani-medenjaki/
-END:VEVENT
-BEGIN:VEVENT
-UID:c6c98fda022239ea@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261203T180000
-DTEND;TZID=Europe/Ljubljana:20261203T200000
-SUMMARY:Mladi za mlade: Urban Šivec solo\, skupina Undecent
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Mladi v Mariboru in okolici izkazujejo izjemne talente. Le prisluhniti jim moramo in omogočiti priložnosti\, da pokažejo svojo ustvarjalnost. V Vilinskem mestu bomo tako imeli priložnost prisluhniti mladim\, ki svojo strast posvečajo glasbi. Na oder prihajajo mladi glasbeniki\, ki s svojo strastjo\, ust https://nd-mb.si/dogodek/mladi-za-mlade-predskupina-urban-sivec-in-skupina-reset/
-URL:https://nd-mb.si/dogodek/mladi-za-mlade-predskupina-urban-sivec-in-skupina-reset/
-END:VEVENT
-BEGIN:VEVENT
-UID:9281fcdbd59ec539@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261204T160000
-DTEND;TZID=Europe/Ljubljana:20261204T180000
-SUMMARY:Odtisi narave v slanem testu
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Gneti\, valjaj\, oblikuj in odtiskuj! Slano testo je čudovit material za ustvarjanje\, še posebej\, ko vanj vtisnemo drobne zaklade iz narave. Z vejicami\, listi in čipkami bomo okrasili unikatne izdelke ter jim podarili zanimive vzorce in teksture. Nastali bodo okraski\, ki bodo v sebi ohranili droben sp https://nd-mb.si/dogodek/odtisi-narave-v-slanem-testu/
-URL:https://nd-mb.si/dogodek/odtisi-narave-v-slanem-testu/
-END:VEVENT
-BEGIN:VEVENT
-UID:d394574d09aa7828@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261204T160000
-DTEND;TZID=Europe/Ljubljana:20261204T180000
-SUMMARY:Vilinska časomerka
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kako deluje ura? In ali drži\, da čas teče hitreje\, ko nam je lepo in prijetno in da se lahko čas vleče v neskončnost - predvsem kadar se dolgočasimo? Bomo izvedeli od našega mojstra urarja in si izdelali čisto svojo vilinsko uro\, da nam bo pokazala čas po naši meri. https://nd-mb.si/dogodek/vilinska-casomerka/
-URL:https://nd-mb.si/dogodek/vilinska-casomerka/
-END:VEVENT
-BEGIN:VEVENT
-UID:158a18bff8cad0eb@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261204T170000
-DTEND;TZID=Europe/Ljubljana:20261204T190000
-SUMMARY:Nahranimo ptice v mestu
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Katere ptice pozimi srečujemo v mestu in kaj najdejo za hrano? Spoznali bomo pogoste obiskovalke vrtov in parkov ter ugotovili\, kako jih lahko opazujemo in odgovorno hranimo. Vsak udeleženec izdela svojo ptičjo pogačo in jo odnese domov.\n\n \n\n VILINSKO MESTO 2026 – ZELENA NIT \n\nMesto ni samo na https://nd-mb.si/dogodek/nahranimo-ptice-v-mestu/
-URL:https://nd-mb.si/dogodek/nahranimo-ptice-v-mestu/
-END:VEVENT
-BEGIN:VEVENT
-UID:eff2988d9313f953@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T100000
-DTEND;TZID=Europe/Ljubljana:20261205T120000
-SUMMARY:DADADISKO – prvi družinski clubbing!
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Prvi slovenski družinski clubbing prihaja v Maribor! Že prvo decembrsko soboto se bo  Vetrinjski dvor po prvi jutranji kavi\, med 10. in 13.\, uro spremenil v družinsko plesišče.\n\nDadaDisko je zabava za starše\, na kateri otrokom ni dolgčas. In party za otroke\, na katerem  se zabavajo tudi starši.\n https://nd-mb.si/dogodek/dadadisko-prvi-druzinski-clubbing/
-URL:https://nd-mb.si/dogodek/dadadisko-prvi-druzinski-clubbing/
-END:VEVENT
-BEGIN:VEVENT
-UID:1879cc0c459481ba@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T100000
-DTEND;TZID=Europe/Ljubljana:20261205T120000
-SUMMARY:Lov na vilinsko zgodbo: Vrtičkarji
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Ob besedi vrt najbrž najprej pomislimo na pisane cvetlice\, urejene zelenjavne gredice in sadna drevesa\, ki se šibijo pod težo plodov. A vrtovi niso vedno takšni\, kot jih poznamo. Nekateri se skrivajo tam\, kjer jih ne bi nikoli iskali: med fasadami\, na dvoriščih\, v imenih ulic in v starih mestnih zgo https://nd-mb.si/dogodek/lov-na-vilinsko-zgodbo-vrtickarji/
-URL:https://nd-mb.si/dogodek/lov-na-vilinsko-zgodbo-vrtickarji/
-END:VEVENT
-BEGIN:VEVENT
-UID:2530363b54a07b0b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T160000
-DTEND;TZID=Europe/Ljubljana:20261205T180000
-SUMMARY:Voščilnice\, prešite z željami
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kaj\, če bi letošnje novoletne želje namesto s črnilom zapisali z nitjo? Na papir bomo izvezli smrečice\, zvezdice\, snežinke ali srčke in ustvarili prav posebne voščilnice. Brez skrbi – predhodno znanje šivanja ni potrebno\, le nekaj radovednosti in ustvarjalnega poguma. Naj se pisane niti prepletejo z https://nd-mb.si/dogodek/voscilnice-presite-z-zeljami/
-URL:https://nd-mb.si/dogodek/voscilnice-presite-z-zeljami/
-END:VEVENT
-BEGIN:VEVENT
-UID:738ff77cdf0d0ca2@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T160000
-DTEND;TZID=Europe/Ljubljana:20261205T180000
-SUMMARY:Podvodni zimski svet
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Ali misliš\, da tudi pod vodo živijo vilinci in vilinke? Jih pozimi v vodi zebe? So drugačni od tistih\, ki prebivajo v gozdu? Kako so videti\, koliko jih je in katere skrivnosti skrivajo v svojih podvodnih domovih? Prepustimo se domišljiji in skupaj raziščimo čarobni svet pod gladino!\n\nUstvarili bom https://nd-mb.si/dogodek/podvodni-zimski-svet-2/
-URL:https://nd-mb.si/dogodek/podvodni-zimski-svet-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:70de005a3989e61a@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T160000
-DTEND;TZID=Europe/Ljubljana:20261205T180000
-SUMMARY:Polstene vilinske rože
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Na folijo položimo par kosmov surove volne\, nato jih preložimo še v drugo smer\, pa ponovno naložimo\, dodamo toplo milnico in s toploto svojih dlani nežno gnetemo ter božamo volno. Tako dolgo\, da se sprime in pod vodstvom mojstrice izdelamo čisto pravo filcano rožico. Lahko jo prišijemo na torbo ali  https://nd-mb.si/dogodek/polstene-vilinske-roze-2/
-URL:https://nd-mb.si/dogodek/polstene-vilinske-roze-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:bd51b2547ca8064c@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T170000
-DTEND;TZID=Europe/Ljubljana:20261205T190000
-SUMMARY:Prav posebno Miklavževanje: Praznične potice Orehkove Mice
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Veverica Orehkova Mica je povabljena na miklavževo zabavo\, zato se odloči\, da bo spekla lešnikove potičke. A brž ugotovi\, da lešnikov ni. Pa bi morali biti\, saj se dobro spomni\, da jih je pospravila v košaro. Le kam so izginili in le kdo je kriv\, da na zabavi letos ne bo Micinih lešnikovih potičk?\n https://nd-mb.si/dogodek/prav-posebno-miklavzevanje-praznicne-potice-orehkove-mice/
-URL:https://nd-mb.si/dogodek/prav-posebno-miklavzevanje-praznicne-potice-orehkove-mice/
-END:VEVENT
-BEGIN:VEVENT
-UID:8e21d23d5500b6d5@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261206T170000
-DTEND;TZID=Europe/Ljubljana:20261206T190000
-SUMMARY:Družinski film: Miška gre na goro
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:5 kratkih filmov iz različnih koncev sveta\, 2024/25\, 24 minut\, brez dialogov\n  2 kratka predfilma\, ki so jih naredili otroci iz Maribora\, 16 minut\, v slovenskem jeziku  \n\nVelike dogodivščine se pogosto začnejo z majhnim korakom. Drobna ribica raziskuje neznane kotičke morja\, ptičji mladiči zbiraj https://nd-mb.si/dogodek/druzinski-film-miska-gre-na-goro/
-URL:https://nd-mb.si/dogodek/druzinski-film-miska-gre-na-goro/
-END:VEVENT
-BEGIN:VEVENT
-UID:4e16ce7939408e8b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261207T160000
-DTEND;TZID=Europe/Ljubljana:20261207T180000
-SUMMARY:Vilinske paličice
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:S čarobno paličico lahko odženeš slabo voljo\, prikličeš najljubše kosilo ali morda celo začaraš starše\, da pospravijo tvojo sobo. No\, za zadnje čarovnije ne jamčimo! Lahko pa si izdelaš čisto svojo vilinsko paličico - s prepogibanjem in lepljenjem papirja bomo ustvarili snežinke\, ki bodo okrasile na https://nd-mb.si/dogodek/vilinske-palicice/
-URL:https://nd-mb.si/dogodek/vilinske-palicice/
-END:VEVENT
-BEGIN:VEVENT
-UID:f8fc0f37851f568b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261208T160000
-DTEND;TZID=Europe/Ljubljana:20261208T180000
-SUMMARY:Snežna dežela
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kaj se skriva v naši čisto posebni snežni krogli? Iz plastičnega kozarca\, pokrova in drobnih papirnatih snežink\, izrezanih z luknjačem\, bomo ustvarili male zimske čudeže. Z malo domišljije bomo pričarali zasnežene pokrajine\, pravljične gozdove in čarobne snežne svetove\, v katerih se zima nikoli ne k https://nd-mb.si/dogodek/snezna-dezela/
-URL:https://nd-mb.si/dogodek/snezna-dezela/
-END:VEVENT
-BEGIN:VEVENT
-UID:47246afc029c95ca@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261209T160000
-DTEND;TZID=Europe/Ljubljana:20261209T180000
-SUMMARY:Voščeni plastelin
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Iz mehkega čebeljega voska in voščenega plastelina bomo s spretnimi prstki oblikovali pravljične figurice\, živalice in drobna skrivnostna bitja. Dodali jim bomo lesene perlice\, ki bodo postale oči\, okraski ali čisto posebni čarobni detajli. Gnetli bomo\, oblikovali\, sestavljali in raziskovali toplino https://nd-mb.si/dogodek/vosceni-plastelin/
-URL:https://nd-mb.si/dogodek/vosceni-plastelin/
-END:VEVENT
-BEGIN:VEVENT
-UID:92e5a92f2d6e837d@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261209T170000
-DTEND;TZID=Europe/Ljubljana:20261209T190000
-SUMMARY:Ježek ne spi
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Zakaj pa ježek\, ki bi moral decembra spati za zaprtimi listnimi vrati\, ne spi? Si ta\, ki ga išče\, morda ti?\n\n*Pravljici sledi ustvarjalnica\; izdelovali bomo stenske ježke. https://nd-mb.si/dogodek/jezek-ne-spi/
-URL:https://nd-mb.si/dogodek/jezek-ne-spi/
-END:VEVENT
-BEGIN:VEVENT
-UID:8d9b8d27e4848956@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261210T160000
-DTEND;TZID=Europe/Ljubljana:20261210T180000
-SUMMARY:Papirnate živalice – prstki zgibajo\, škarje režejo
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:S škarjicami\, papirjem in lepilom bomo ustvarjali čisto posebne papirnate živalice! Rezali bomo preproste oblike\, jih prepogibali\, lepili in sestavljali v prikupne živalske like. Ob ustvarjanju bomo urili spretnost prstkov\, natančnost in potrpežljivost ter spoznavali prve korake v svet origamija. Na https://nd-mb.si/dogodek/papirnate-zivalice-prstki-zgibajo-skarje-rezejo/
-URL:https://nd-mb.si/dogodek/papirnate-zivalice-prstki-zgibajo-skarje-rezejo/
-END:VEVENT
-BEGIN:VEVENT
-UID:b6a3d6dd92fbc125@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261210T160000
-DTEND;TZID=Europe/Ljubljana:20261210T180000
-SUMMARY:Potičke
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Podajmo se v svet praznične kulinarike\, omamnih vonjav in sladkih dobrot! Skupaj z Urško Šobak\, avtorico knjige  Ej\, Babi\, Glej!  in  Ej babi\, tega mi pa nisi pokazala \, bomo na Vilinskem mestu izdelovali mini potičke. Zavihajmo rokave\, zamesimo testo in specimo tradicionalne male potičke\, polne pra https://nd-mb.si/dogodek/poticke/
-URL:https://nd-mb.si/dogodek/poticke/
-END:VEVENT
-BEGIN:VEVENT
-UID:4f6728cc858d5a00@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261210T180000
-DTEND;TZID=Europe/Ljubljana:20261210T200000
-SUMMARY:Mladi za mlade: Praznični koncert s študenti glasbene pedagogike
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Praznično obarvan glasbeni program\, ki ga pripravljajo študentje drugega letnika glasbene\n\npedagogike Pedagoške fakultete UM\, nas popelje v izbrane raznolikosti klasične glasbe in skladb božičnega značaja. Skupina mladih ustvarjalcev\, ki jih je v začetku študija povezala ljubezen do glasbe\, je za  https://nd-mb.si/dogodek/mladi-za-mlade-praznicni-koncert-s-studenti-glasbene-pedagogike/
-URL:https://nd-mb.si/dogodek/mladi-za-mlade-praznicni-koncert-s-studenti-glasbene-pedagogike/
-END:VEVENT
-BEGIN:VEVENT
-UID:5df45a66f7517061@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261211T160000
-DTEND;TZID=Europe/Ljubljana:20261211T180000
-SUMMARY:HAM-HAM!  Za sladkosnede!
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kdo bo pojedel več piškotov ali bonbonov? Tokrat ne odloča lakota\, temveč sreča pri metu kocke! Izdelaj si zabavno družabno igro za dva\, v kateri bodo najmlajši mimogrede urili štetje\, starejši pa si lahko privoščijo čisto neomejeno sladkanje – vsaj na igralni plošči. Pripravi kocko\, izberi soigralc https://nd-mb.si/dogodek/ham-ham-za-sladkosnede/
-URL:https://nd-mb.si/dogodek/ham-ham-za-sladkosnede/
-END:VEVENT
-BEGIN:VEVENT
-UID:8f017ec7f9a57057@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261211T160000
-DTEND;TZID=Europe/Ljubljana:20261211T180000
-SUMMARY:Slikarstvo starih mojstrov
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Ali veš\, kako so včasih stari mojstri ustvarjali\, in poznaš skrivnosti njihovega slikanja? Spoznali bomo čarobnost jajčne tempere\, tradicionalne slikarske tehnike\, pri kateri se pigmenti prepletajo z jajčnim vezivom. Z barvami\, čopiči in potrpežljivimi prstki bomo ustvarjali svoje male umetnine ter  https://nd-mb.si/dogodek/slikarstvo-starih-mojstrov/
-URL:https://nd-mb.si/dogodek/slikarstvo-starih-mojstrov/
-END:VEVENT
-BEGIN:VEVENT
-UID:04d1927f03bc413f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261211T160000
-DTEND;TZID=Europe/Ljubljana:20261211T180000
-SUMMARY:Voščene svečke
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Gnetemo\, stiskamo\, zvijamo. Delamo kačice za okrasitev. Poduhamo. Diši neskončno. Po medu\, po vosku\, po spominih zakopanih v preteklost. Dodamo cimet\, da zadiši še po božiču. Ko je dovolj sprijet vosek\, pa lahko svečko še okrasimo z barvnim voskom. Svečka s čudovitim žarom svetlobe in vonjem po otro https://nd-mb.si/dogodek/voscene-svecke/
-URL:https://nd-mb.si/dogodek/voscene-svecke/
-END:VEVENT
-BEGIN:VEVENT
-UID:750f3c5549f4e808@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261211T160000
-DTEND;TZID=Europe/Ljubljana:20261211T180000
-SUMMARY:Art HUB z Almo Lovrenčič
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:V osrčju Maribora\, v Žičkem prehodu\, domuje ART HUB – prostor\, kjer se srečujejo umetnost\, domišljija in ustvarjalne ideje. Je stičišče umetnikov\, ustvarjalcev in radovednih raziskovalcev\, ki skozi likovno izražanje\, delavnice in razstave odkrivajo nove možnosti ustvarjanja. Prostor\, kjer ideje dobi https://nd-mb.si/dogodek/art-hub-z-almo-lovrencic-2/
-URL:https://nd-mb.si/dogodek/art-hub-z-almo-lovrencic-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:364ff59dea53a48e@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261211T170000
-DTEND;TZID=Europe/Ljubljana:20261211T190000
-SUMMARY:Z glasbo do konca
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Glasbeni večer za vse okuse\, ki poboža ušesa in nariše ponosen nasmeh. V soj odrskih žarometov bodo namreč stopili najmlajši solisti in zasedbe\, ki pod vodstvom mentorjev vse leto predano pilijo svoje glasbeno znanje. Že več kot 20 let jim KUD Coda omogoča\, da razprejo krila in poletijo daleč – med  https://nd-mb.si/dogodek/z-glasbo-do-konca/
-URL:https://nd-mb.si/dogodek/z-glasbo-do-konca/
-END:VEVENT
-BEGIN:VEVENT
-UID:3ce9e0c9ace15d8e@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261212T100000
-DTEND;TZID=Europe/Ljubljana:20261212T120000
-SUMMARY:Art HUB z Almo Lovrenčič
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:V osrčju Maribora\, v Žičkem prehodu\, domuje ART HUB – prostor\, kjer se srečujejo umetnost\, domišljija in ustvarjalne ideje. Je stičišče umetnikov\, ustvarjalcev in radovednih raziskovalcev\, ki skozi likovno izražanje\, delavnice in razstave odkrivajo nove možnosti ustvarjanja. Prostor\, kjer ideje dobi https://nd-mb.si/dogodek/art-hub-z-almo-lovrencic-3/
-URL:https://nd-mb.si/dogodek/art-hub-z-almo-lovrencic-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:73be57d8ac587b4d@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261212T100000
-DTEND;TZID=Europe/Ljubljana:20261212T120000
-SUMMARY:Po sledeh živali  – kdo se sprehaja po mestu?
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Bober\, vidra\, lisica\, jazbec\, srna\, kuna … Marsikaterega divjega soseda skoraj nikoli ne vidimo\, kljub temu pa za seboj pušča sledi. Ob fotografijah\, posnetkih in modelih sledi bomo raziskovali\, katere živali živijo v mestu in njegovi okolici ter kako lahko sami prepoznamo njihovo prisotnost. Vsak u https://nd-mb.si/dogodek/po-sledeh-zivali-kdo-se-sprehaja-po-mestu/
-URL:https://nd-mb.si/dogodek/po-sledeh-zivali-kdo-se-sprehaja-po-mestu/
-END:VEVENT
-BEGIN:VEVENT
-UID:3eca833fd67a2cca@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261212T100000
-DTEND;TZID=Europe/Ljubljana:20261212T120000
-SUMMARY:Lov na vilinsko zgodbo: Vrtičkarji
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Ob besedi vrt najbrž najprej pomislimo na pisane cvetlice\, urejene zelenjavne gredice in sadna drevesa\, ki se šibijo pod težo plodov. A vrtovi niso vedno takšni\, kot jih poznamo. Nekateri se skrivajo tam\, kjer jih ne bi nikoli iskali: med fasadami\, na dvoriščih\, v imenih ulic in v starih mestnih zgo https://nd-mb.si/dogodek/lov-na-vilinsko-zgodbo-vrtickarji-2/
-URL:https://nd-mb.si/dogodek/lov-na-vilinsko-zgodbo-vrtickarji-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:ea60f7fcb7674d62@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261212T160000
-DTEND;TZID=Europe/Ljubljana:20261212T180000
-SUMMARY:Vilinski portreti: Vile in škrati
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Si že kdaj srečal vilo ali škrata? Dokazov o njunem obstoju je presenetljivo malo\, fotografije so še redkejše\, opisi pa si pogosto nasprotujejo. Morda zato\, ker si vsak predstavlja čarobna bitja po svoje! Zdaj imaš priložnost\, da ustvariš čisto svojega. S pomočjo naravnih materialov bomo na papir uj https://nd-mb.si/dogodek/vilinski-portreti-vile-in-skrati-2/
-URL:https://nd-mb.si/dogodek/vilinski-portreti-vile-in-skrati-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:0c110028c46d71cb@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261212T160000
-DTEND;TZID=Europe/Ljubljana:20261212T180000
-SUMMARY:Slikarstvo starih mojstrov
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Ali veš\, kako so včasih stari mojstri ustvarjali\, in poznaš skrivnosti njihovega slikanja? Spoznali bomo čarobnost jajčne tempere\, tradicionalne slikarske tehnike\, pri kateri se pigmenti prepletajo z jajčnim vezivom. Z barvami\, čopiči in potrpežljivimi prstki bomo ustvarjali svoje male umetnine ter  https://nd-mb.si/dogodek/slikarstvo-starih-mojstrov-3/
-URL:https://nd-mb.si/dogodek/slikarstvo-starih-mojstrov-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:7bc4873f4b3b6685@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261212T160000
-DTEND;TZID=Europe/Ljubljana:20261212T180000
-SUMMARY:Šivanje kap in šalov
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Izberemo blago\, narišemo kroj\, izrežemo\, šivamo. Sliši se preprosto. Pa je? Bomo izvedeli in tudi poskusili. Mojstrica nas bo povedla skozi vse korake in z njeno pomočjo bo zagotovo nastalo nekaj čarobnega in samo našega. https://nd-mb.si/dogodek/sivanje-kap-in-salov/
-URL:https://nd-mb.si/dogodek/sivanje-kap-in-salov/
-END:VEVENT
-BEGIN:VEVENT
-UID:207a7dcafb5adbda@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261212T170000
-DTEND;TZID=Europe/Ljubljana:20261212T190000
-SUMMARY:Z glasbo do konca
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Glasbeni večer za vse okuse\, ki poboža ušesa in nariše ponosen nasmeh. V soj odrskih žarometov bodo namreč stopili najmlajši solisti in zasedbe\, ki pod vodstvom mentorjev vse leto predano pilijo svoje glasbeno znanje. Že več kot 20 let jim KUD Coda omogoča\, da razprejo krila in poletijo daleč – med  https://nd-mb.si/dogodek/z-glasbo-do-konca-2/
-URL:https://nd-mb.si/dogodek/z-glasbo-do-konca-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:3ac083a4ad2081cd@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261213T170000
-DTEND;TZID=Europe/Ljubljana:20261213T190000
-SUMMARY:Družinski film: Zimske prigode iz živalskega sveta
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:5 kratkih filmov\, Francija\, Nemčija\, 2024\, sinhronizirano \n\nPet poetičnih živalskih pravljic\, prepletenih z razigranimi snežinkami\, vabi na očarljiva potovanja od Francije do Japonske in daleč na sever\, kjer sije severni sij in božična čarovnija ne pozna meja. Vsaka zgodba je čarobna in ganljiva d https://nd-mb.si/dogodek/druzinski-film-zimske-prigode-iz-zivalskega-sveta/
-URL:https://nd-mb.si/dogodek/druzinski-film-zimske-prigode-iz-zivalskega-sveta/
-END:VEVENT
-BEGIN:VEVENT
-UID:ad66eb4ca83685d5@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261214T160000
-DTEND;TZID=Europe/Ljubljana:20261214T180000
-SUMMARY:Cvetoče rože
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Le kaj se zgodi\, ko se barve srečajo z vodo? Iz papirnatih brisačk bomo oblikovali rože\, jim narisali pisane črte\, dodali stebla iz kosmate žičke in naše rožice postavili v lonček z vodo. Nato bomo radovedno opazovali\, kako se barve začnejo razlivati\, prepletati in ustvarjati čudovite vzorce. Skozi  https://nd-mb.si/dogodek/cvetoce-roze/
-URL:https://nd-mb.si/dogodek/cvetoce-roze/
-END:VEVENT
-BEGIN:VEVENT
-UID:57bf03126eea1b6b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261215T160000
-DTEND;TZID=Europe/Ljubljana:20261215T180000
-SUMMARY:Slikanje s kostanji
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kaj se zgodi\, ko kostanj zapelje čopič? Čopiče bomo pomočili v barve in jih s spretnimi gibi usmerjali po papirju tako\, da sledimo kostanju. Opazovali bomo\, kako se kostanji kotalijo\, in čopič za njimi pušča barvne sledi. Skupaj rišejo čisto nepričakovane vzorce. Pri tem bomo urili koordinacijo\, pot https://nd-mb.si/dogodek/slikanje-s-kostanji/
-URL:https://nd-mb.si/dogodek/slikanje-s-kostanji/
-END:VEVENT
-BEGIN:VEVENT
-UID:9d868510e50ae326@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261215T200000
-DTEND;TZID=Europe/Ljubljana:20261215T220000
-SUMMARY:Koledniške karaoke
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:15. decembra bodo mariborske ulice zavzeli koledniki in kolednice\, združeni v same izjemne zborovske in vokalne zasedbe. Po prazničnem tingl tanglu\, kot bi rekla banda iz društva Hiša\, ki je capo di banda koledovanja\, se spodobi in je pravično\, da pevke in pevce steramo v Vetrinjca in jih povabimo š https://nd-mb.si/dogodek/koledniske-karaoke/
-URL:https://nd-mb.si/dogodek/koledniske-karaoke/
-END:VEVENT
-BEGIN:VEVENT
-UID:591caec8372cdaf2@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261216T160000
-DTEND;TZID=Europe/Ljubljana:20261216T180000
-SUMMARY:Škatla na škatlo palača
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Škatla na škatlo\, stolp do zvezd – in pred nami zraste čisto prava čarobna palača! V njej se skrivajo skrivni hodniki\, čarobna vrata\, visoki stolpi in sobane\, v katerih ponoči plešejo drobne vile. S spretnimi prstki bomo škatle zlagali\, povezovali in spreminjali v pravljične kotičke\, jih okrasili te https://nd-mb.si/dogodek/skatla-na-skatlo-palaca/
-URL:https://nd-mb.si/dogodek/skatla-na-skatlo-palaca/
-END:VEVENT
-BEGIN:VEVENT
-UID:895bf84a7f2d2a72@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261216T170000
-DTEND;TZID=Europe/Ljubljana:20261216T190000
-SUMMARY:Kostanjev plašč
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Neke noči se je lisica ujela v lovčevo past. Jokala in klicala je na pomoč. Skoraj je že obupala\, ko je zaslišala korake.\n\n*Po pravljici vabljeni na poustvarjanje\; izdelovali bomo lutke lisice. https://nd-mb.si/dogodek/kostanjev-plasc/
-URL:https://nd-mb.si/dogodek/kostanjev-plasc/
-END:VEVENT
-BEGIN:VEVENT
-UID:0aaea9cb11bd233f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261216T200000
-DTEND;TZID=Europe/Ljubljana:20261216T220000
-SUMMARY:Pijani čoln
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Predstavljaj si\, december\,  doma je televizor že utrujen od božičnih in novoletnih filmov\, zunaj mrzlo ko šus\, v intimnem prostoru kluba pa bend občuteno igra in poje: \n\n    "Nocoj ga bom zadnjič videl priti    \n   k moji mizi in z nje piti\,   \n   dremotnega pogledat v dno\,   \n   kjer se vidi n https://nd-mb.si/dogodek/pijani-coln/
-URL:https://nd-mb.si/dogodek/pijani-coln/
-END:VEVENT
-BEGIN:VEVENT
-UID:344225f3b5459553@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261217T160000
-DTEND;TZID=Europe/Ljubljana:20261217T180000
-SUMMARY:Kdo poje več kroglic
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Veš tisto\, ko si sam izdelaš igro\, a ne samo zase – za dva ali pa kar za celo skupino\, ker je tako fino. Potem pa povabiš prijatelja ali prijateljico\, da se igra s tabo. In že se skupaj zabavamo z novo »igračo«. Iz kartonskih pokrovov si bomo izdelali podlage\, iz starih časopisov žogice\, narisali sv https://nd-mb.si/dogodek/kdo-poje-vec-kroglic/
-URL:https://nd-mb.si/dogodek/kdo-poje-vec-kroglic/
-END:VEVENT
-BEGIN:VEVENT
-UID:084d9b2a30f4a028@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261217T160000
-DTEND;TZID=Europe/Ljubljana:20261217T180000
-SUMMARY:Božični kruh
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Božični kruh ali poprtnik je praznično pecivo\, ki ga poznajo po skoraj vseh pokrajinah države. Pripravljamo ga za različne praznike iz sladkanega kvašenega testa in zanj so značilne različne oblike\, od okrašenega hlebca do kit\, ptičkov\, verskih simbolov … Včasih so verjeli\, da ima magično moč. Podaj https://nd-mb.si/dogodek/bozicni-kruh/
-URL:https://nd-mb.si/dogodek/bozicni-kruh/
-END:VEVENT
-BEGIN:VEVENT
-UID:1423b433115e2d4c@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261217T180000
-DTEND;TZID=Europe/Ljubljana:20261217T200000
-SUMMARY:Mladi za mlade: Praznični koncert mladih jazz glasbenikov
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:»Brez glasbe bi bilo življenje ena sama napaka.«  – Friedrich Nietzsche\n\nZ jazz standardi\, originalnimi jazz kompozicijami velikanov te zvrsti in s praznično obarvanimi skladbami nas pogostijo jazz zasedbe\, ki delujejo v okviru izobraževanja na oddelkih za jazz Konservatorija za glasbo in balet Ma https://nd-mb.si/dogodek/mladi-za-mlade-praznicni-koncert-mladih-jazz-glasbenikov/
-URL:https://nd-mb.si/dogodek/mladi-za-mlade-praznicni-koncert-mladih-jazz-glasbenikov/
-END:VEVENT
-BEGIN:VEVENT
-UID:162fd79a77c13eab@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261218T160000
-DTEND;TZID=Europe/Ljubljana:20261218T180000
-SUMMARY:Voščeni škrati
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Vosek je čudovit material\, ki ga lahko gnetemo\, vohamo\, občudujemo. Včasih lahko tudi kaj zalepi. S pomočjo satnic in manjših lesenih kroglic bomo izdelali škratke. Take malo večje\, pa tudi čisto drobne. Morda nam pod prste skoči še kakšen voščeni plastelin\, pa lahko izdelamo tudi škratove prijatelj https://nd-mb.si/dogodek/vosceni-skrati/
-URL:https://nd-mb.si/dogodek/vosceni-skrati/
-END:VEVENT
-BEGIN:VEVENT
-UID:448129e0d31af425@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261218T160000
-DTEND;TZID=Europe/Ljubljana:20261218T180000
-SUMMARY:Kdo se skriva v mahu?
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Pokukajmo v čarobni svet vil in gozdnih bitij. Iz mahu\, vejic\, lubja\, polžjih hišk in drugih naravnih zakladov bomo ustvarili pravljično mesto\, ga oživili s figuricami iz čebeljega voska ter s spretnimi prstki in bujno domišljijo stkali čisto svoje vilinske zgodbe. S seboj prinesite steklen kozarec  https://nd-mb.si/dogodek/kdo-se-skriva-v-mahu/
-URL:https://nd-mb.si/dogodek/kdo-se-skriva-v-mahu/
-END:VEVENT
-BEGIN:VEVENT
-UID:4a35af77fc88af33@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261218T160000
-DTEND;TZID=Europe/Ljubljana:20261218T180000
-SUMMARY:Glineni pitniki
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Čutimo\, kako voljno nam glina drsi med prsti\, se razteza in dobiva obliko\, kakršo smo si zamislili. Glina nas namreč lahko odpelje čisto v svoj svet in pod vodstvom izkušene mentorice se z lahkoto prepustimo svoji ustvarjalni žilici. Tokrat bo nastal majhen pitnik za prostoživeče ptice in žuželke. N https://nd-mb.si/dogodek/glineni-pitniki/
-URL:https://nd-mb.si/dogodek/glineni-pitniki/
-END:VEVENT
-BEGIN:VEVENT
-UID:9b119a611a446d9f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261218T170000
-DTEND;TZID=Europe/Ljubljana:20261218T190000
-SUMMARY:Bajka o koščeni piščali
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Bajka o koščeni piščali je pripovedovalsko-senčna lutkovna predstava za otroke in odrasle\, ki gledalce popelje v davnino\, v čas nastanka najstarejšega glasbila na svetu – neandertalčeve piščali. Na odru se srečajo senca in svetloba\, zvok in tišina\, spomin in domišljija.\n\nOb 30-letnici odkritja te  https://nd-mb.si/dogodek/bajka-o-kosceni-piscali/
-URL:https://nd-mb.si/dogodek/bajka-o-kosceni-piscali/
-END:VEVENT
-BEGIN:VEVENT
-UID:0dd67ef6d4000e11@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261218T200000
-DTEND;TZID=Europe/Ljubljana:20261218T220000
-SUMMARY:Latin jazz božični jam
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Latin jazz božični jam prinaša praznično glasbeno doživetje\, kjer se prepletajo latinoameriški ritmi\, jazzovska improvizacija in brezčasne božične melodije. V družbi izjemne pevke Eve Moreno bomo zavrteli tako klasične latino jazz uspešnice kot tudi priljubljene božične jazz skladbe – v sveži\, tempe https://nd-mb.si/dogodek/latin-jazz-bozicni-jam/
-URL:https://nd-mb.si/dogodek/latin-jazz-bozicni-jam/
-END:VEVENT
-BEGIN:VEVENT
-UID:c36a1f8821323ae1@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261219T100000
-DTEND;TZID=Europe/Ljubljana:20261219T120000
-SUMMARY:Kdo prezimuje na Vilinskem vrtu?
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Ko pozimi naši vrtovi in parki utihnejo\, življenje z njih ne izgine. Pod listjem\, v zemlji\, votlih steblih\, drevesnih duplih in špranjah prezimujejo številni naši divji sosedje. Spoznamo njihove nenavadne strategije preživljanja zime in ugotovimo\, kako lahko naše vrtove uredimo tako\, da bodo prijazn https://nd-mb.si/dogodek/kdo-prezimuje-na-vilinskem-vrtu/
-URL:https://nd-mb.si/dogodek/kdo-prezimuje-na-vilinskem-vrtu/
-END:VEVENT
-BEGIN:VEVENT
-UID:28f75ec2bdeee133@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261219T100000
-DTEND;TZID=Europe/Ljubljana:20261219T120000
-SUMMARY:Lov na vilinsko zgodbo: Vrtičkarji
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Ob besedi vrt najbrž najprej pomislimo na pisane cvetlice\, urejene zelenjavne gredice in sadna drevesa\, ki se šibijo pod težo plodov. A vrtovi niso vedno takšni\, kot jih poznamo. Nekateri se skrivajo tam\, kjer jih ne bi nikoli iskali: med fasadami\, na dvoriščih\, v imenih ulic in v starih mestnih zgo https://nd-mb.si/dogodek/lov-na-vilinsko-zgodbo-vrtickarji-3/
-URL:https://nd-mb.si/dogodek/lov-na-vilinsko-zgodbo-vrtickarji-3/
-END:VEVENT
-BEGIN:VEVENT
-UID:ca8f828358811ec3@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261219T110000
-DTEND;TZID=Europe/Ljubljana:20261219T130000
-SUMMARY:Palček nos
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Wilhelm Hauff\, Boštjan Štorman\;   PALČEK NOS  \n\nZaradi predrznosti lepega Jakoba doleti kazen. Sedem let mora služiti Zeliščni coprnici in v tem času postane odličen kuhar. A kazen s tem ni odslužena. Coprnica ga spremeni v palčka z dolgim nosom in ga pošlje v svet. Jakob postane vojvodov glavni k https://nd-mb.si/dogodek/palcek-nos/
-URL:https://nd-mb.si/dogodek/palcek-nos/
-END:VEVENT
-BEGIN:VEVENT
-UID:932e8ff678ab308e@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261219T160000
-DTEND;TZID=Europe/Ljubljana:20261219T180000
-SUMMARY:Hišni duhec – ptiček za srečo
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Poznaš hišnega duhca? Ne\, to ni tisti\, ki se skriva pod posteljo ali ponoči ropota po omari! To je prikupen ptiček\, ki krasi dom\, pozdravlja goste in prinaša srečo ter dobre želje v novem letu. Izdelali ga bomo iz papirja in mu nadeli okrasje po navdihu slovenskih ljudskih motivov – srčke\, nageljne  https://nd-mb.si/dogodek/hisni-duhec-pticek-za-sreco-2/
-URL:https://nd-mb.si/dogodek/hisni-duhec-pticek-za-sreco-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:257694428770935e@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261219T160000
-DTEND;TZID=Europe/Ljubljana:20261219T180000
-SUMMARY:Živalice iz rolic
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Morje idej ponuja material\, kot je tulec WC rolice. Si že kaj ustvaril iz njega? Hiše\, snežinke\, pajke\, žabe\, netopirje\, ribe\, snežaki\, kronice … Pa poskusimo. Na delavnici bomo lahko goro WC rolic spremenili v najrazličnejša bitja. Se nam pridružiš in deliš z nami svojo idejo? https://nd-mb.si/dogodek/zivalice-iz-rolic/
-URL:https://nd-mb.si/dogodek/zivalice-iz-rolic/
-END:VEVENT
-BEGIN:VEVENT
-UID:66b9b2bc95650e42@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261219T160000
-DTEND;TZID=Europe/Ljubljana:20261219T180000
-SUMMARY:Vilinski okraski
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Volna je vilam in vilincem ljuba in prepletanje niti jih zelo pomirja. Zato bomo ovijali in prepletali kroge in nastajali bodo pravcati obeski za smrečico. Dodali bomo še perlico ali dve\, da bo okrasek poseben in da bo opazen že od daleč. https://nd-mb.si/dogodek/vilinski-okraski-2/
-URL:https://nd-mb.si/dogodek/vilinski-okraski-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:d255a2b83abfb57b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261219T170000
-DTEND;TZID=Europe/Ljubljana:20261219T190000
-SUMMARY:Krog v kvadratnem mestu
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Dva klovna\, Rose in Marjeta Cveta\, nas popeljeta v kvadratno vas\, kjer je vse v najlepšem kvadratnem redu. Nekega dne pa se tam rodi – krog.\n\nIgriva pripovedna predstava spretno prepleta komične prizore\, pantomimo in nežne zvoke kalimbe. Ne manjka niti prostora za toplo interakcijo z občinstvom\, k https://nd-mb.si/dogodek/krog-v-kvadratnem-mestu/
-URL:https://nd-mb.si/dogodek/krog-v-kvadratnem-mestu/
-END:VEVENT
-BEGIN:VEVENT
-UID:fab91d3f1e2531eb@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261219T200000
-DTEND;TZID=Europe/Ljubljana:20261219T220000
-SUMMARY:Duo Basili Kosovinc
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Njuna umetniška vizija je raziskovanje   novih poti znotraj tradicije klasične glasbe  \, pri čemer se naslanjata na dva stebra: na   lastne skladbe   Timoteja Kosovinca   in na   originalna dela za zasedbo kitara-violončelo   iz različnih glasbenih obdobij. Letno izvedeta približno 30 koncertov po v https://nd-mb.si/dogodek/duo-basili-kosovinc/
-URL:https://nd-mb.si/dogodek/duo-basili-kosovinc/
-END:VEVENT
-BEGIN:VEVENT
-UID:02156719e059f868@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261221T160000
-DTEND;TZID=Europe/Ljubljana:20261221T180000
-SUMMARY:Barve v objemu
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Prstne barve so čudo zabavne. Iz pike in pike lahko nastane cela slika\, mavrica in še marsikaj. Naši prsti naj postanejo čopič\, dodajmo kanček domišljije in že ustvarjamo raznovrstne podobe.\n\nUstvarjanje in igro zaključimo s pospravljanjem in skupnim branjem pravljic. Pa lahko noč!\n\n \n\nDecembe https://nd-mb.si/dogodek/barve-v-objemu/
-URL:https://nd-mb.si/dogodek/barve-v-objemu/
-END:VEVENT
-BEGIN:VEVENT
-UID:5cc4be63d1ae5877@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261222T160000
-DTEND;TZID=Europe/Ljubljana:20261222T180000
-SUMMARY:Animirane voščilnice
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Zamujaš z izdelavo voščilnic? Pohiti in pripravi vsaj eno digitalno. Na voljo imaš postaje z različnimi materiali.\n\nNa ustvarjalni delavnici lahko otroci skupaj s starši izdelajo kratko animirano voščilnico. Velikokrat je pomembno\, da raziskujemo skupaj – veliki in mali raziskovalci. Skupaj razišč https://nd-mb.si/dogodek/animirane-voscilnice/
-URL:https://nd-mb.si/dogodek/animirane-voscilnice/
-END:VEVENT
-BEGIN:VEVENT
-UID:a000381c0f10f394@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261223T160000
-DTEND;TZID=Europe/Ljubljana:20261223T180000
-SUMMARY:Plesoči kralj
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Si že videl kralja\, kako pleše? Iz papirja izrežemo\, oblikujemo in zalepimo figurico\, narišemo obraz\, dodamo kronico. Če ga izdelamo pravilno\, bo z našo pomočjo plesal. Morda pa to sploh ni kralj? Prepusti se domišljiji in ustvari svoj plesoči lik.\n\nUstvarjanje in igro zaključimo s pospravljanjem  https://nd-mb.si/dogodek/plesoci-kralj/
-URL:https://nd-mb.si/dogodek/plesoci-kralj/
-END:VEVENT
-BEGIN:VEVENT
-UID:2182029b1c095820@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261223T170000
-DTEND;TZID=Europe/Ljubljana:20261223T190000
-SUMMARY:Vilinski škrat
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Ah in oh\, je sploh mogoče\, da bi živel vilinski škrat? Ah\, seveda živi! V vilinskem mestu škratovili. No\, tako se vsaj zdi.\n\n*Pravljično poustvarjanje bomo namenili izdelovanju škratovskega nakita za pogum. https://nd-mb.si/dogodek/vilinski-skrat/
-URL:https://nd-mb.si/dogodek/vilinski-skrat/
-END:VEVENT
-BEGIN:VEVENT
-UID:2c1729dc3697308f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261226T100000
-DTEND;TZID=Europe/Ljubljana:20261226T120000
-SUMMARY:Senčne lutke na grafoskopu
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Svetloba\, senca in zgodba so del našega druženja. Spoznajmo različne poze rok\, s katerimi lahko ustvarimo znane senčne podobe. Ali pa si izdelajmo senčne lutke\, take na palici\, ki bodo pripovedovale zgodbo. Prisluhni jim\, morda te katera navduši.\n\nUstvarjanje in igro zaključimo s pospravljanjem in https://nd-mb.si/dogodek/sencne-lutke-na-grafoskopu/
-URL:https://nd-mb.si/dogodek/sencne-lutke-na-grafoskopu/
-END:VEVENT
-BEGIN:VEVENT
-UID:19c0179e1ddd65a7@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261226T110000
-DTEND;TZID=Europe/Ljubljana:20261226T130000
-SUMMARY:O belem mucku\, ki je bil čisto črn
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:V družini Belimuc so bili od nekdaj vsi beli. Mama in oče sta bela\, babici in dedka so beli\, prababice in pradedki\, bratranci in sestrične\, strici in tete … Vsi so bili beli.\nDanes v družini Belimuc pričakujejo naraščaj. Očka se nestrpno sprehaja sem in tja\, ko se končno iz košare zasliši nežno mij https://nd-mb.si/dogodek/o-belem-mucku-ki-je-bil-cisto-crn/
-URL:https://nd-mb.si/dogodek/o-belem-mucku-ki-je-bil-cisto-crn/
-END:VEVENT
-BEGIN:VEVENT
-UID:fb01f71a44366ff7@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261226T160000
-DTEND;TZID=Europe/Ljubljana:20261226T180000
-SUMMARY:Dišeče vilinske ogrlice
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Vilinke in vilinci obožujejo vonjave cvetlic\, zelišč in začimb. Zato si bomo izdelali čisto pravo dišečo ogrlico! Iz želodove kapice in majhnega\, ročno sešitega mošnjička bo nastal prav poseben obesek\, ki ga bomo napolnili z dišečimi zelišči in začimbami. Spoznali bomo tudi šivanko in nit – brez skr https://nd-mb.si/dogodek/disece-vilinske-ogrlic/
-URL:https://nd-mb.si/dogodek/disece-vilinske-ogrlic/
-END:VEVENT
-BEGIN:VEVENT
-UID:8f5426e33670e93c@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261226T160000
-DTEND;TZID=Europe/Ljubljana:20261226T180000
-SUMMARY:Praznični medenjaki
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Po danem receptu\, ki se prenaša iz roda v rod\, zamesimo testo\, ki mu dodamo magično sestavino - med. Oblikujemo medenjak\, ga spečemo na ravno pravšnji temperaturi in nato še okrasimo. https://nd-mb.si/dogodek/praznicni-medenjaki-2/
-URL:https://nd-mb.si/dogodek/praznicni-medenjaki-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:8e88ac3381f2f92c@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261226T170000
-DTEND;TZID=Europe/Ljubljana:20261226T190000
-SUMMARY:Prigode polžka Petra
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Koncert za otroke in družine Prigode polžka Petra je nastal po istoimenski knjigi založbe Didakta\, ki skozi koncertno pravljico otroke aktivno vključuje ter spodbuja k poslušanju\, sodelovanju in ustvarjalnosti – številni otroci skladbe na koncertih že pojejo na pamet\, poudarek pa je na živi koncertn https://nd-mb.si/dogodek/prigode-polzka-petra-2/
-URL:https://nd-mb.si/dogodek/prigode-polzka-petra-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:606f6f7af7285d2f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261227T110000
-DTEND;TZID=Europe/Ljubljana:20261227T130000
-SUMMARY:Kroki praznuje
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Kroki praznuje je topla zimska zgodba o krokodilčku Krokiju in njegovih prijateljih\, ki z navdušenjem pričakujejo prvi sneg. Ko pokrajino pobeli mehka snežna odeja\, se začnejo zimske radosti in skupno odkrivanje drobnih čarov hladnih dni. Sneg prinese veselje\, pa tudi čas\, ko se bližajo prazniki in  https://nd-mb.si/dogodek/kroki-praznuje/
-URL:https://nd-mb.si/dogodek/kroki-praznuje/
-END:VEVENT
-BEGIN:VEVENT
-UID:f1d7c10c3d215254@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261227T160000
-DTEND;TZID=Europe/Ljubljana:20261227T180000
-SUMMARY:Navihani in poskočni
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Živalice lahko izdelamo iz raznolikih materialov. Seveda je papir vedno najbolj priročen. Morda tak\, recikliran\, barven iz revij … Iz papirja izdelamo glavo izbrane živali ali lik po domišljiji - izberemo barve\, malo režemo\, malo lepimo\, lahko tudi rišemo. Z veliko natančnostjo poskušamo pregibati p https://nd-mb.si/dogodek/navihani-in-poskocni-2/
-URL:https://nd-mb.si/dogodek/navihani-in-poskocni-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:6d2352874bbd4110@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261227T160000
-DTEND;TZID=Europe/Ljubljana:20261227T180000
-SUMMARY:Vitražne snežinke
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Zimski dnevi so kratki\, a tudi najšibkejši sončni žarek zna pričarati veliko veselja. Pomagaj mu\, da bo v tvoji sobi zaplesal v mavričnih barvah! Iz pisanega svilenega papirja in trše papirnate osnove bomo izdelali snežinke\, ki bodo krasile okno\, lovile svetlobo in prostor spreminjale v čisto svoj m https://nd-mb.si/dogodek/vitrazne-snezinke-2/
-URL:https://nd-mb.si/dogodek/vitrazne-snezinke-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:5aad864e244057c1@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261227T160000
-DTEND;TZID=Europe/Ljubljana:20261227T180000
-SUMMARY:Vilinska mila
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Vile so vedno rade prijetno dišale. Zato so se izmojstrile v izdelovanju čisto svojih\, domačih mil. Potrebujemo samo osnovno bazo in dodajamo dodatke\, kar nam srce poželi. No\, … skoraj vse. Potem zmešano maso vlijemo v kalup in počakamo\, da se ohladi. https://nd-mb.si/dogodek/vilinska-mila-2/
-URL:https://nd-mb.si/dogodek/vilinska-mila-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:1ef24b0af53cc735@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261227T170000
-DTEND;TZID=Europe/Ljubljana:20261227T190000
-SUMMARY:Vilinski ples z Rozalijo
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Odštekana vila Rozalija se pripravlja na svoj prvi vilinski ples. A kaj naj obleče\, katere plesne korake naj pokaže?!\nIma rožnata krila\, nemirne pete in glavo\, polno zamisli\, le noge je ne ubogajo vedno. Korak levo\, korak desno\, obrat … in že se zaplete v lastna krila. Sprva ji učenje plesa ne gre  https://nd-mb.si/dogodek/vilinski-ples-z-rozalijo/
-URL:https://nd-mb.si/dogodek/vilinski-ples-z-rozalijo/
-END:VEVENT
-BEGIN:VEVENT
-UID:7ff8283cd2082c21@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261227T180000
-DTEND;TZID=Europe/Ljubljana:20261227T200000
-SUMMARY:Vilinska tržnica
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Vrtna scenografija letošnjega Vilinskega mesta je cvetela v vsej svoji lepoti\, zdaj pa jo bomo skupaj spremenili v čudovit spomin. Na Vilinski tržnici lahko za simbolični prispevek posvojiš svoj cvet iz letošnje pravljične kulise in ga odneseš domov. \n S tem ne odneseš le delčka vilinske čarobnosti https://nd-mb.si/dogodek/vilinska-trznica/
-URL:https://nd-mb.si/dogodek/vilinska-trznica/
-END:VEVENT
-BEGIN:VEVENT
-UID:f8c7b3d2644daa51@kulturko
-DTSTART;TZID=Europe/Ljubljana:20270129T130000
-DTEND;TZID=Europe/Ljubljana:20270129T150000
-SUMMARY:KATIS: Ustvarjanje z izvirnimi instrumenti v vrtcu in šoli
-LOCATION:Vetrinjski Dvor
-DESCRIPTION:Z velikim veseljem vas vabimo na seminar iz kataloga KATIS  Ustvarjanje z izvirnimi instrumenti v vrtcu in šoli \, ki ga pripravlja glasbenik in režiser   Peter Kus  .\n\nNa seminarju bomo raziskovali svet zvoka ter odkrivali\, kako lahko z otroki ustvarjamo izvirna glasbila in jih vključujemo v delo  https://nd-mb.si/dogodek/katis-ustvarjanje-z-izvirnimi-instrumenti-v-vrtcu-in-soli/
-URL:https://nd-mb.si/dogodek/katis-ustvarjanje-z-izvirnimi-instrumenti-v-vrtcu-in-soli/
+UID:645ebf86476e43c5@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261209T180000
+DTEND;TZID=Europe/Ljubljana:20261209T200000
+SUMMARY:Maribere: Ćrtice
+LOCATION:Vetrinjski dvor
+DESCRIPTION:Naše decembrsko srečanje bo 9. 12. ob 18. uri v Vetrinjskem dvoru (prostor Freske v 1. nadstropju).\n\nPreko kratkih insertov spremljamo življenje Mie in njene družine. Mio spoznamo v različnih življenjskih obdobjih - od zgodnjega otroštva\, ko je tekmovala s fanti\, do odraslosti\, ko starša dvomita v https://nd-mb.si/dogodek/maribere-crtice/
+URL:https://nd-mb.si/dogodek/maribere-crtice/
 END:VEVENT
 END:VCALENDAR

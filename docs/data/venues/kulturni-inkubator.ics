@@ -5,51 +5,6 @@ X-WR-CALNAME:Kulturni inkubator — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:7ebdb356dc9e7d28@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261124T140000
-DTEND;TZID=Europe/Ljubljana:20261125T160000
-SUMMARY:[DELAVNICA] Izdelovanje prazničnih okraskov
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/11/24/delavnica-izdelovanje-praznicnih-okraskov
-URL:https://mkc.si/koledar/2026/11/24/delavnica-izdelovanje-praznicnih-okraskov
-END:VEVENT
-BEGIN:VEVENT
-UID:ea0d3bf19fd2b7d0@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261125T180000
-DTEND;TZID=Europe/Ljubljana:20261125T200000
-SUMMARY:Knjižni klub: Bookworm Society
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/11/25/knjizni-klub-bookworm-society
-URL:https://mkc.si/koledar/2026/11/25/knjizni-klub-bookworm-society
-END:VEVENT
-BEGIN:VEVENT
-UID:9f6b3ea581885c4b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261125T190000
-DTEND;TZID=Europe/Ljubljana:20261125T220000
-SUMMARY:Banda ferdamana: Impro noir
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/11/25/banda-ferdamana-impro-noir
-URL:https://mkc.si/koledar/2026/11/25/banda-ferdamana-impro-noir
-END:VEVENT
-BEGIN:VEVENT
-UID:cf7db04f67ac5250@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261126T170000
-DTEND;TZID=Europe/Ljubljana:20261126T200000
-SUMMARY:Calm in Chaos: Kako pomagati\, ko se mladi znajdejo v stiski?
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/11/26/calm-in-chaos-kako-pomagati-ko-se-mladi-znajdejo-v-stiski
-URL:https://mkc.si/koledar/2026/11/26/calm-in-chaos-kako-pomagati-ko-se-mladi-znajdejo-v-stiski
-END:VEVENT
-BEGIN:VEVENT
-UID:50338099655d5496@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261127T200000
-DTEND;TZID=Europe/Ljubljana:20261127T220000
-SUMMARY:Jazz 'ma mlade 2026 #4: Standards Quartet Vol.2
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/11/27/jazz-ma-mlade-2026-standards-quartet
-URL:https://mkc.si/koledar/2026/11/27/jazz-ma-mlade-2026-standards-quartet
-END:VEVENT
-BEGIN:VEVENT
 UID:0ece886a6fbfc32a@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261130T180000
 DTEND;TZID=Europe/Ljubljana:20261130T200000
@@ -104,6 +59,15 @@ DESCRIPTION: https://mkc.si/koledar/2026/12/05/bozicni-brunch
 URL:https://mkc.si/koledar/2026/12/05/bozicni-brunch
 END:VEVENT
 BEGIN:VEVENT
+UID:67aefaac879c4c96@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261208T100000
+DTEND;TZID=Europe/Ljubljana:20261208T130000
+SUMMARY:[POSVET] Vključujoče prostovoljstvo
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2026/12/8/posvet-vkljuujoe-prostovoljstvo
+URL:https://mkc.si/koledar/2026/12/8/posvet-vkljuujoe-prostovoljstvo
+END:VEVENT
+BEGIN:VEVENT
 UID:d6f856e54890e984@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261208T170000
 DTEND;TZID=Europe/Ljubljana:20261208T200000
@@ -111,6 +75,15 @@ SUMMARY:Ustvari svoje filc ljubljenčke
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2026/12/8/ustvari-svoje-filc-ljubljencke
 URL:https://mkc.si/koledar/2026/12/8/ustvari-svoje-filc-ljubljencke
+END:VEVENT
+BEGIN:VEVENT
+UID:7b68b7186bf4c2d7@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261208T190000
+DTEND;TZID=Europe/Ljubljana:20261208T220000
+SUMMARY:Ožuljeni jezik: Matija Podbreznik
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2026/12/8/ouljeni-jezik-z-gostom-matijo-podbreznikom
+URL:https://mkc.si/koledar/2026/12/8/ouljeni-jezik-z-gostom-matijo-podbreznikom
 END:VEVENT
 BEGIN:VEVENT
 UID:ee5a1a4766014ed3@kulturko
@@ -140,6 +113,15 @@ DESCRIPTION: https://mkc.si/koledar/2026/12/12/swiftie-hangout
 URL:https://mkc.si/koledar/2026/12/12/swiftie-hangout
 END:VEVENT
 BEGIN:VEVENT
+UID:7dcab48a29a745ac@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261212T190000
+DTEND;TZID=Europe/Ljubljana:20261212T210000
+SUMMARY:[Delavnica 1] Not just another mug
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2026/12/12/delavnica-1-not-just-another-mug
+URL:https://mkc.si/koledar/2026/12/12/delavnica-1-not-just-another-mug
+END:VEVENT
+BEGIN:VEVENT
 UID:2fc9a452b2c9fd87@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261217T180000
 DTEND;TZID=Europe/Ljubljana:20261217T220000
@@ -147,6 +129,15 @@ SUMMARY:Druženje ob barvanju 3D figuric in namiznih igrah
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2025/12/17/druzenje-ob-barvanju-3d-figuric
 URL:https://mkc.si/koledar/2025/12/17/druzenje-ob-barvanju-3d-figuric
+END:VEVENT
+BEGIN:VEVENT
+UID:e457ebd5dc1c5058@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261221T190000
+DTEND;TZID=Europe/Ljubljana:20261221T210000
+SUMMARY:[Delavnica 2] Not just another mug
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2026/12/21/delavnica-2-not-just-another-mug
+URL:https://mkc.si/koledar/2026/12/21/delavnica-2-not-just-another-mug
 END:VEVENT
 BEGIN:VEVENT
 UID:7e6857c5b035574e@kulturko
@@ -158,6 +149,15 @@ DESCRIPTION: https://mkc.si/koledar/2027/1/20/amulet-d20-druzenja-kjer-fantazija
 URL:https://mkc.si/koledar/2027/1/20/amulet-d20-druzenja-kjer-fantazija-ozivi
 END:VEVENT
 BEGIN:VEVENT
+UID:2b68d27c6939e96e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270210T180000
+DTEND;TZID=Europe/Ljubljana:20270210T200000
+SUMMARY:Pesniške delavnice: poetikrajine
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/2/10/pesnike-delavnice-poetikrajine
+URL:https://mkc.si/koledar/2027/2/10/pesnike-delavnice-poetikrajine
+END:VEVENT
+BEGIN:VEVENT
 UID:6249890d98afaef6@kulturko
 DTSTART;TZID=Europe/Ljubljana:20270217T170000
 DTEND;TZID=Europe/Ljubljana:20270217T200000
@@ -165,6 +165,15 @@ SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2027/2/17/amulet-d20-druzenja-kjer-fantazija-ozivi
 URL:https://mkc.si/koledar/2027/2/17/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:a607708327cc4f8c@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270310T180000
+DTEND;TZID=Europe/Ljubljana:20270310T200000
+SUMMARY:Pesniške delavnice: poetikrajine
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/3/10/pesnike-delavnice-poetikrajine
+URL:https://mkc.si/koledar/2027/3/10/pesnike-delavnice-poetikrajine
 END:VEVENT
 BEGIN:VEVENT
 UID:3ec35b967f0ed77d@kulturko
@@ -176,6 +185,15 @@ DESCRIPTION: https://mkc.si/koledar/2027/3/17/amulet-d20-druzenja-kjer-fantazija
 URL:https://mkc.si/koledar/2027/3/17/amulet-d20-druzenja-kjer-fantazija-ozivi
 END:VEVENT
 BEGIN:VEVENT
+UID:eed6df713c5289cc@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270414T180000
+DTEND;TZID=Europe/Ljubljana:20270414T200000
+SUMMARY:Pesniške delavnice: poetikrajine
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/4/14/pesnike-delavnice-poetikrajine
+URL:https://mkc.si/koledar/2027/4/14/pesnike-delavnice-poetikrajine
+END:VEVENT
+BEGIN:VEVENT
 UID:088651206efbff9d@kulturko
 DTSTART;TZID=Europe/Ljubljana:20270421T170000
 DTEND;TZID=Europe/Ljubljana:20270421T200000
@@ -183,6 +201,15 @@ SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2027/4/21/amulet-d20-druzenja-kjer-fantazija-ozivi
 URL:https://mkc.si/koledar/2027/4/21/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:b81d246b49c1aaa9@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270512T180000
+DTEND;TZID=Europe/Ljubljana:20270512T200000
+SUMMARY:Pesniške delavnice: poetikrajine
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/5/12/pesnike-delavnice-poetikrajine
+URL:https://mkc.si/koledar/2027/5/12/pesnike-delavnice-poetikrajine
 END:VEVENT
 BEGIN:VEVENT
 UID:0ee7078a1885412a@kulturko
@@ -194,6 +221,15 @@ DESCRIPTION: https://mkc.si/koledar/2027/5/19/amulet-d20-druzenja-kjer-fantazija
 URL:https://mkc.si/koledar/2027/5/19/amulet-d20-druzenja-kjer-fantazija-ozivi
 END:VEVENT
 BEGIN:VEVENT
+UID:3495dd54bf9833cf@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270609T180000
+DTEND;TZID=Europe/Ljubljana:20270609T200000
+SUMMARY:Pesniške delavnice: poetikrajine
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/6/9/pesnike-delavnice-poetikrajine
+URL:https://mkc.si/koledar/2027/6/9/pesnike-delavnice-poetikrajine
+END:VEVENT
+BEGIN:VEVENT
 UID:6a58327d10de7e89@kulturko
 DTSTART;TZID=Europe/Ljubljana:20270616T170000
 DTEND;TZID=Europe/Ljubljana:20270616T200000
@@ -201,6 +237,15 @@ SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2027/6/16/amulet-d20-druzenja-kjer-fantazija-ozivi
 URL:https://mkc.si/koledar/2027/6/16/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:dd4b2ae91811e6fb@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270714T180000
+DTEND;TZID=Europe/Ljubljana:20270714T200000
+SUMMARY:Pesniške delavnice: poetikrajine
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/7/14/pesnike-delavnice-poetikrajine
+URL:https://mkc.si/koledar/2027/7/14/pesnike-delavnice-poetikrajine
 END:VEVENT
 BEGIN:VEVENT
 UID:7c1d179eb330405e@kulturko
@@ -212,6 +257,15 @@ DESCRIPTION: https://mkc.si/koledar/2027/7/21/amulet-d20-druzenja-kjer-fantazija
 URL:https://mkc.si/koledar/2027/7/21/amulet-d20-druzenja-kjer-fantazija-ozivi
 END:VEVENT
 BEGIN:VEVENT
+UID:ec63a3f528bbfd74@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270811T180000
+DTEND;TZID=Europe/Ljubljana:20270811T200000
+SUMMARY:Pesniške delavnice: poetikrajine
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/8/11/pesnike-delavnice-poetikrajine
+URL:https://mkc.si/koledar/2027/8/11/pesnike-delavnice-poetikrajine
+END:VEVENT
+BEGIN:VEVENT
 UID:d9a3516cf177bf25@kulturko
 DTSTART;TZID=Europe/Ljubljana:20270818T170000
 DTEND;TZID=Europe/Ljubljana:20270818T200000
@@ -219,6 +273,15 @@ SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2027/8/18/amulet-d20-druzenja-kjer-fantazija-ozivi
 URL:https://mkc.si/koledar/2027/8/18/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:1947a2b5b9aa19dd@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270908T180000
+DTEND;TZID=Europe/Ljubljana:20270908T200000
+SUMMARY:Pesniške delavnice: poetikrajine
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/9/8/pesnike-delavnice-poetikrajine
+URL:https://mkc.si/koledar/2027/9/8/pesnike-delavnice-poetikrajine
 END:VEVENT
 BEGIN:VEVENT
 UID:5c8f2cd4cd7c14ba@kulturko
@@ -230,6 +293,15 @@ DESCRIPTION: https://mkc.si/koledar/2027/9/15/amulet-d20-druzenja-kjer-fantazija
 URL:https://mkc.si/koledar/2027/9/15/amulet-d20-druzenja-kjer-fantazija-ozivi
 END:VEVENT
 BEGIN:VEVENT
+UID:73028ab35a57763a@kulturko
+DTSTART;TZID=Europe/Ljubljana:20271013T180000
+DTEND;TZID=Europe/Ljubljana:20271013T200000
+SUMMARY:Pesniške delavnice: poetikrajine
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/10/13/pesniske-delavnice-poetikrajine
+URL:https://mkc.si/koledar/2027/10/13/pesniske-delavnice-poetikrajine
+END:VEVENT
+BEGIN:VEVENT
 UID:7b880d48735d70f2@kulturko
 DTSTART;TZID=Europe/Ljubljana:20271020T170000
 DTEND;TZID=Europe/Ljubljana:20271020T200000
@@ -237,6 +309,15 @@ SUMMARY:Amulet D20: druženja\, kjer fantazija oživi
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2027/10/20/amulet-d20-druzenja-kjer-fantazija-ozivi
 URL:https://mkc.si/koledar/2027/10/20/amulet-d20-druzenja-kjer-fantazija-ozivi
+END:VEVENT
+BEGIN:VEVENT
+UID:dcdcd6aa15f0917f@kulturko
+DTSTART;TZID=Europe/Ljubljana:20271110T180000
+DTEND;TZID=Europe/Ljubljana:20271110T200000
+SUMMARY:Pesniške delavnice: poetikrajine
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2027/11/10/pesniske-delavnice-poetikrajine
+URL:https://mkc.si/koledar/2027/11/10/pesniske-delavnice-poetikrajine
 END:VEVENT
 BEGIN:VEVENT
 UID:26dbdd332c57a677@kulturko

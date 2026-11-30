@@ -5,15 +5,6 @@ X-WR-CALNAME:Dvorana generala Maistra — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ef8149510a02218e@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261120T200000
-DTEND;TZID=Europe/Ljubljana:20261120T220000
-SUMMARY:Zadnja večerja
-LOCATION:Dvorana generala Maistra
-DESCRIPTION:1. predstava Abonmaja Komedja 2026/2027 \n\n \n\nZadnja večerja je predstava o dveh čisto običajnih ljudeh\, ki se v enem samem popoldnevu znajdeta ujeta v vrtincu nesporazumov\, naključij in »dobronamernih« ljudi okoli sebe.\n\nGre za toplo\, igrivo in povsem odbito komedijo\, ki občinstvo drži v smehu https://nd-mb.si/dogodek/zadnja-vecerja/
-URL:https://nd-mb.si/dogodek/zadnja-vecerja/
-END:VEVENT
-BEGIN:VEVENT
 UID:abd641fcee32d426@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261123T190000
 DTEND;TZID=Europe/Ljubljana:20261123T210000
@@ -102,6 +93,15 @@ SUMMARY:TV Poper v živo
 LOCATION:Dvorana generala Maistra
 DESCRIPTION:Predstava  TV Poper v živo \, ki bo na sporedu  8. januarja 2027 \, je hkrati nadomestni termin za predstavo\, prvotno napovedano 19. novembra 2026\, ki je zaradi nepredvidljivih okoliščin odpadla. Vstopnice\, kupljene za prvotni termin\, veljajo tudi za novi termin. Če vam ta ne ustreza\, ste upravičeni d https://nd-mb.si/dogodek/tv-poper-v-zivo/
 URL:https://nd-mb.si/dogodek/tv-poper-v-zivo/
+END:VEVENT
+BEGIN:VEVENT
+UID:7da741ef2e899bbd@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270114T200000
+DTEND;TZID=Europe/Ljubljana:20270114T220000
+SUMMARY:Koncert ŠTIRIH: Severa Gjurin\, Rudi Bučar\, Vasko Atanasovski\, Dejan Lapanja
+LOCATION:Dvorana generala Maistra
+DESCRIPTION:Štirje prepoznavni avtorji in izvajalci\, štiri samosvoje glasbene poti in ena skupna glasbena zgodba\, ki je zdaj dobila tudi svojo prvo diskografsko podobo. Severa Gjurin\, Rudi Bučar\, Vasko Atanasovski in Dejan Lapanja so posneli svoj prvi skupni album KONCERT ŠTIRIH\, ga izdali na dvojnem vinilnem L https://nd-mb.si/dogodek/koncert-stirih-severa-gjurin-rudi-bucar-vasko-atanasovski-dejan-lapanja/
+URL:https://nd-mb.si/dogodek/koncert-stirih-severa-gjurin-rudi-bucar-vasko-atanasovski-dejan-lapanja/
 END:VEVENT
 BEGIN:VEVENT
 UID:89aad50c817b9d4b@kulturko

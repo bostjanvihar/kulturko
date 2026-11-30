@@ -5,12 +5,84 @@ X-WR-CALNAME:Minoritska cerkev — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d08edb0f5abf96ee@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261108T180000
-DTEND;TZID=Europe/Ljubljana:20261108T200000
-SUMMARY:MED TIŠINO IN SANJAMI  – svetovne uspavanke
+UID:f53a3ed940bfb930@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261128T200000
+DTEND;TZID=Europe/Ljubljana:20261128T220000
+SUMMARY:IMAGINE / ZAMISLI SI: Dragana Alfirević in Dejan Srhoj
 LOCATION:Minoritska cerkev
-DESCRIPTION: https://www.minoriti.si/dogodki/med-tisino-in-sanjami-svetovne-uspavanke
-URL:https://www.minoriti.si/dogodki/med-tisino-in-sanjami-svetovne-uspavanke
+DESCRIPTION: https://www.minoriti.si/dogodki/imagine-zamisli-si-dragana-alfirevic-in-dejan-srhoj
+URL:https://www.minoriti.si/dogodki/imagine-zamisli-si-dragana-alfirevic-in-dejan-srhoj
+END:VEVENT
+BEGIN:VEVENT
+UID:94b2bae95e8fc21d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T170000
+DTEND;TZID=Europe/Ljubljana:20261218T190000
+SUMMARY:Zemljevid spominov: Polifonija neizrečenega
+LOCATION:Minoritska cerkev
+DESCRIPTION: https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+URL:https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3f933f851ef9ec@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261219T170000
+DTEND;TZID=Europe/Ljubljana:20261219T190000
+SUMMARY:Zemljevid spominov: Polifonija neizrečenega
+LOCATION:Minoritska cerkev
+DESCRIPTION: https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+URL:https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+END:VEVENT
+BEGIN:VEVENT
+UID:dd73e2c0e6f7193b@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261220T170000
+DTEND;TZID=Europe/Ljubljana:20261220T190000
+SUMMARY:Zemljevid spominov: Polifonija neizrečenega
+LOCATION:Minoritska cerkev
+DESCRIPTION: https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+URL:https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+END:VEVENT
+BEGIN:VEVENT
+UID:1d0d6d950c02b784@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261221T170000
+DTEND;TZID=Europe/Ljubljana:20261221T190000
+SUMMARY:Zemljevid spominov: Polifonija neizrečenega
+LOCATION:Minoritska cerkev
+DESCRIPTION: https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+URL:https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+END:VEVENT
+BEGIN:VEVENT
+UID:bd6a277e6c86eb32@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261222T170000
+DTEND;TZID=Europe/Ljubljana:20261222T190000
+SUMMARY:Zemljevid spominov: Polifonija neizrečenega
+LOCATION:Minoritska cerkev
+DESCRIPTION: https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+URL:https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+END:VEVENT
+BEGIN:VEVENT
+UID:69bec5f6f5d6c08e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261223T170000
+DTEND;TZID=Europe/Ljubljana:20261223T190000
+SUMMARY:Zemljevid spominov: Polifonija neizrečenega
+LOCATION:Minoritska cerkev
+DESCRIPTION: https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+URL:https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+END:VEVENT
+BEGIN:VEVENT
+UID:bd07fbe901e7bbab@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261226T170000
+DTEND;TZID=Europe/Ljubljana:20261226T190000
+SUMMARY:Zemljevid spominov: Polifonija neizrečenega
+LOCATION:Minoritska cerkev
+DESCRIPTION: https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+URL:https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+END:VEVENT
+BEGIN:VEVENT
+UID:8f9def411d190173@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261227T170000
+DTEND;TZID=Europe/Ljubljana:20261227T190000
+SUMMARY:Zemljevid spominov: Polifonija neizrečenega
+LOCATION:Minoritska cerkev
+DESCRIPTION: https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
+URL:https://www.minoriti.si/dogodki/zemljevid-spominov-polifonija-neizrecenega
 END:VEVENT
 END:VCALENDAR

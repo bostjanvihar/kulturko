@@ -5,12 +5,12 @@ X-WR-CALNAME:Narodni dom Maribor — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:d8c6c0232a52f620@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261119T190000
-DTEND;TZID=Europe/Ljubljana:20261119T210000
-SUMMARY:Bolivija in Peru
+UID:84a8f35361d31b33@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261126T190000
+DTEND;TZID=Europe/Ljubljana:20261126T210000
+SUMMARY:Po gorah Iraškega Kurdistana
 LOCATION:Narodni dom Maribor
-DESCRIPTION:Leta 2017 sva se z ženo Tanjo v lastni režiji podala na enomesečno potovanje po Boliviji in Peruju. Pot naju je vodila od kolonialnih mest Sucre in Potosi\, kjer je bil svoj čas eden največjih rudnikov srebra na svetu na nadmorski višini več kot 4000 m\, preko Altiplana od Tupize do slanih ravnin Sala https://nd-mb.si/dogodek/bolivija-in-peru/
-URL:https://nd-mb.si/dogodek/bolivija-in-peru/
+DESCRIPTION:Kurdistan  je dežela\, razdeljena med štiri države: Turčijo\, Iran\, Irak in Sirijo. Na tokratnem potopisnem predavanju bomo spoznali iraški del\, velik za približno štiri Slovenije. Precejšen del iraškega Kurdistana je zelo hribovit\, ob iranski in turški meji pa zelo gorat – najvišji vrh\, Halgord\, je v https://nd-mb.si/dogodek/po-gorah-iraskega-kurdistana/
+URL:https://nd-mb.si/dogodek/po-gorah-iraskega-kurdistana/
 END:VEVENT
 END:VCALENDAR

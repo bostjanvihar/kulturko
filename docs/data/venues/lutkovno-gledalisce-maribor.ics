@@ -5,13 +5,76 @@ X-WR-CALNAME:Lutkovno gledališče Maribor — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2ad8b4bf6b340f56@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261121T100000
-DTEND;TZID=Europe/Ljubljana:20261121T120000
-SUMMARY:Glej\, tička!
+UID:3ec9caff27955318@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261203T160000
+DTEND;TZID=Europe/Ljubljana:20261203T180000
+SUMMARY:Lutka na rentgenu
 LOCATION:Lutkovno gledališče Maribor
-DESCRIPTION: https://www.minoriti.si/dogodki/glejtika-35141
-URL:https://www.minoriti.si/dogodki/glejtika-35141
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:880275d8e6061a64@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261204T160000
+DTEND;TZID=Europe/Ljubljana:20261204T180000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:8ba976ec1b4a4648@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261205T090000
+DTEND;TZID=Europe/Ljubljana:20261205T110000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:c5330dd4b50f19d7@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261211T160000
+DTEND;TZID=Europe/Ljubljana:20261211T180000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:5dce35b351dc4868@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261212T090000
+DTEND;TZID=Europe/Ljubljana:20261212T110000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:ae5fb5ebeb0001a2@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T160000
+DTEND;TZID=Europe/Ljubljana:20261218T180000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:8aed2a4bcf6f8946@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261219T090000
+DTEND;TZID=Europe/Ljubljana:20261219T110000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:f8c547af52754ef9@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270102T090000
+DTEND;TZID=Europe/Ljubljana:20270102T110000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
 END:VEVENT
 BEGIN:VEVENT
 UID:a581e99e4c8b0d25@kulturko
@@ -21,5 +84,68 @@ SUMMARY:Čarobne sence in lutkovna rokodelnica
 LOCATION:Lutkovno gledališče Maribor
 DESCRIPTION:V programu Kulturnega dnevnika Lutkovno gledališče Maribor sodeluje na področju uprizoritvenih umetnosti z izvedbo kulturnega programa v Minoritski cerkvi in sicer s predstavitvijo senčnih gledališč doma in po svetu: Čarobne sence. V senčnem gledališču nastopajo sence. Tiste\, ki jih mečejo senčne lu https://nd-mb.si/dogodek/carobne-sence-in-lutkovna-rokodelnica-2/
 URL:https://nd-mb.si/dogodek/carobne-sence-in-lutkovna-rokodelnica-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:164cf4c4f1ee5914@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270108T160000
+DTEND;TZID=Europe/Ljubljana:20270108T180000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:f1ab99bd8c7b9648@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270109T090000
+DTEND;TZID=Europe/Ljubljana:20270109T110000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:94957aa3d09b81d0@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270115T160000
+DTEND;TZID=Europe/Ljubljana:20270115T180000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:eb5eaf692bcaa2b9@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270116T090000
+DTEND;TZID=Europe/Ljubljana:20270116T110000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:76728ee228644559@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270122T160000
+DTEND;TZID=Europe/Ljubljana:20270122T180000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:0c6fe66dc411123d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270123T090000
+DTEND;TZID=Europe/Ljubljana:20270123T110000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+END:VEVENT
+BEGIN:VEVENT
+UID:a30eadabd4954a98@kulturko
+DTSTART;TZID=Europe/Ljubljana:20270129T160000
+DTEND;TZID=Europe/Ljubljana:20270129T180000
+SUMMARY:Lutka na rentgenu
+LOCATION:Lutkovno gledališče Maribor
+DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
+URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
 END:VEVENT
 END:VCALENDAR
