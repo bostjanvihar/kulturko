@@ -14,9 +14,72 @@ DESCRIPTION: https://gt22.si/paradiz-premiera/
 URL:https://gt22.si/paradiz-premiera/
 END:VEVENT
 BEGIN:VEVENT
-UID:1c5bc49cd94ba31b@kulturko
-DTSTART;TZID=Europe/Ljubljana:20270709T190000
-DTEND;TZID=Europe/Ljubljana:20270709T210000
+UID:3de4451f8ae3b37d@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T190000
+DTEND;TZID=Europe/Ljubljana:20261218T210000
+SUMMARY:Antologija krika I: Vrečka presenečenja
+LOCATION:GT22
+DESCRIPTION: https://gt22.si/antologija-krika-i-vrecka-presenecenja/
+URL:https://gt22.si/antologija-krika-i-vrecka-presenecenja/
+END:VEVENT
+BEGIN:VEVENT
+UID:7d4957c4fa46dc8b@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T190000
+DTEND;TZID=Europe/Ljubljana:20261218T210000
+SUMMARY:Moment 20 let zabava  ×  VAKUM in Ljudmila: A/V2V: Kikiriki\, Fragmenta\, VXVX
+LOCATION:GT22
+DESCRIPTION: https://gt22.si/moment-20-let-zabava-x-vakum-in-ljudmila-a-v2v-kikiriki-fragmenta-vxvx/
+URL:https://gt22.si/moment-20-let-zabava-x-vakum-in-ljudmila-a-v2v-kikiriki-fragmenta-vxvx/
+END:VEVENT
+BEGIN:VEVENT
+UID:d4e503e4da965c18@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T190000
+DTEND;TZID=Europe/Ljubljana:20261218T210000
+SUMMARY:Dobra družba
+LOCATION:GT22
+DESCRIPTION: https://gt22.si/dobra-druzba/
+URL:https://gt22.si/dobra-druzba/
+END:VEVENT
+BEGIN:VEVENT
+UID:b2b03f81874e77e8@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T190000
+DTEND;TZID=Europe/Ljubljana:20261218T210000
+SUMMARY:Slovenska transverzala
+LOCATION:GT22
+DESCRIPTION: https://gt22.si/slovenska-transverzala/
+URL:https://gt22.si/slovenska-transverzala/
+END:VEVENT
+BEGIN:VEVENT
+UID:3b508c99c05e6853@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T190000
+DTEND;TZID=Europe/Ljubljana:20261218T210000
+SUMMARY:Smrt in mleko
+LOCATION:GT22
+DESCRIPTION: https://gt22.si/death-sound/
+URL:https://gt22.si/death-sound/
+END:VEVENT
+BEGIN:VEVENT
+UID:2710d9c074fc1ba0@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T190000
+DTEND;TZID=Europe/Ljubljana:20261218T210000
+SUMMARY:Damir Avdić: Šivi
+LOCATION:GT22
+DESCRIPTION: https://gt22.si/sivi/
+URL:https://gt22.si/sivi/
+END:VEVENT
+BEGIN:VEVENT
+UID:64e2972f0ac31e0b@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T190000
+DTEND;TZID=Europe/Ljubljana:20261218T210000
+SUMMARY:Črta
+LOCATION:GT22
+DESCRIPTION: https://gt22.si/crta/
+URL:https://gt22.si/crta/
+END:VEVENT
+BEGIN:VEVENT
+UID:7a31b2403ece5a4f@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261218T190000
+DTEND;TZID=Europe/Ljubljana:20261218T210000
 SUMMARY:Človek v morju – RAZPRODANO
 LOCATION:GT22
 DESCRIPTION: https://gt22.si/clovek-v-morju/

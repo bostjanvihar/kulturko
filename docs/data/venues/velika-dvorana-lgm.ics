@@ -5,18 +5,9 @@ X-WR-CALNAME:Velika dvorana LGM — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:94eb493cc8bb7705@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261128T100000
-DTEND;TZID=Europe/Ljubljana:20261128T120000
-SUMMARY:Cesarjeva nova oblačila
-LOCATION:Velika dvorana LGM
-DESCRIPTION: https://www.minoriti.si/dogodki/cesarjevanovaoblaila
-URL:https://www.minoriti.si/dogodki/cesarjevanovaoblaila
-END:VEVENT
-BEGIN:VEVENT
 UID:ff3a2c3b1a4da33e@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T100000
-DTEND;TZID=Europe/Ljubljana:20261205T120000
+DTSTART;TZID=Europe/Ljubljana:20261205T170000
+DTEND;TZID=Europe/Ljubljana:20261205T190000
 SUMMARY:Zlatolaska in trije medvedi
 LOCATION:Velika dvorana LGM
 DESCRIPTION: https://www.minoriti.si/dogodki/zlatolaskaintrijemedvedi

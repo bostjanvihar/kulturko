@@ -5,15 +5,6 @@ X-WR-CALNAME:Minoritska cerkev — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:f53a3ed940bfb930@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261128T200000
-DTEND;TZID=Europe/Ljubljana:20261128T220000
-SUMMARY:IMAGINE / ZAMISLI SI: Dragana Alfirević in Dejan Srhoj
-LOCATION:Minoritska cerkev
-DESCRIPTION: https://www.minoriti.si/dogodki/imagine-zamisli-si-dragana-alfirevic-in-dejan-srhoj
-URL:https://www.minoriti.si/dogodki/imagine-zamisli-si-dragana-alfirevic-in-dejan-srhoj
-END:VEVENT
-BEGIN:VEVENT
 UID:94b2bae95e8fc21d@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261218T170000
 DTEND;TZID=Europe/Ljubljana:20261218T190000

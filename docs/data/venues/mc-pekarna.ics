@@ -5,33 +5,6 @@ X-WR-CALNAME:MC Pekarna — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:0d37c97fea34753a@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261203T180000
-DTEND;TZID=Europe/Ljubljana:20261203T200000
-SUMMARY:Dynatzty + Enforcer
-LOCATION:MC Pekarna
-DESCRIPTION: https://www.pekarna.net/napovednik/dynatzty-enforcer/
-URL:https://www.pekarna.net/napovednik/dynatzty-enforcer/
-END:VEVENT
-BEGIN:VEVENT
-UID:ff2ceee18697360f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261204T210000
-DTEND;TZID=Europe/Ljubljana:20261204T230000
-SUMMARY:peKARAOKE
-LOCATION:MC Pekarna
-DESCRIPTION: https://www.pekarna.net/napovednik/pekaraoke-4.12.2026/
-URL:https://www.pekarna.net/napovednik/pekaraoke-4.12.2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:42906636b967bbd0@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T200000
-DTEND;TZID=Europe/Ljubljana:20261205T220000
-SUMMARY:ARKONA + The Great old Ones + Seth
-LOCATION:MC Pekarna
-DESCRIPTION: https://www.pekarna.net/napovednik/arkona-the-great-old-ones-seth/
-URL:https://www.pekarna.net/napovednik/arkona-the-great-old-ones-seth/
-END:VEVENT
-BEGIN:VEVENT
 UID:daaf541da77219f4@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261211T200000
 DTEND;TZID=Europe/Ljubljana:20261211T220000

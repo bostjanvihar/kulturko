@@ -5,58 +5,13 @@ X-WR-CALNAME:Kulturni inkubator — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:0ece886a6fbfc32a@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261130T180000
-DTEND;TZID=Europe/Ljubljana:20261130T200000
-SUMMARY:Predstavitev zbirke Tanje Špes: Ko se razrasteš vkraj
+UID:7fc8367a983338a4@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261203T120000
+DTEND;TZID=Europe/Ljubljana:20261218T150000
+SUMMARY:[RAZSTAVA] Iz teme prihaja nekdo
 LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/11/30/ko-se-razrastes-vkraj
-URL:https://mkc.si/koledar/2026/11/30/ko-se-razrastes-vkraj
-END:VEVENT
-BEGIN:VEVENT
-UID:d79e0f2afb08404d@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261201T120000
-DTEND;TZID=Europe/Ljubljana:20261204T180000
-SUMMARY:Muzej spolno prenosljivih okužb
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/12/1/muzej-spolno-prenosljivih-okub
-URL:https://mkc.si/koledar/2026/12/1/muzej-spolno-prenosljivih-okub
-END:VEVENT
-BEGIN:VEVENT
-UID:4001dd4926935921@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261202T170000
-DTEND;TZID=Europe/Ljubljana:20261202T183000
-SUMMARY:Podporne skupine za dijake
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/12/2/podporne-skupine-za-dijake
-URL:https://mkc.si/koledar/2026/12/2/podporne-skupine-za-dijake
-END:VEVENT
-BEGIN:VEVENT
-UID:6c74553a88e0231f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261203T180000
-DTEND;TZID=Europe/Ljubljana:20261203T220000
-SUMMARY:Druženje ob barvanju 3D figuric in namiznih igrah
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2025/12/3/druzenje-ob-barvanju-3d-figuric
-URL:https://mkc.si/koledar/2025/12/3/druzenje-ob-barvanju-3d-figuric
-END:VEVENT
-BEGIN:VEVENT
-UID:c4c99c77d38835cf@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261204T200000
-DTEND;TZID=Europe/Ljubljana:20261204T220000
-SUMMARY:Stand up večer z Avtmigeci
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/12/4/stand-up-vecer-z-avtmigeci
-URL:https://mkc.si/koledar/2026/12/4/stand-up-vecer-z-avtmigeci
-END:VEVENT
-BEGIN:VEVENT
-UID:43d4f12ce13358c6@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T110000
-DTEND;TZID=Europe/Ljubljana:20261205T130000
-SUMMARY:Božični brunch
-LOCATION:Kulturni inkubator
-DESCRIPTION: https://mkc.si/koledar/2026/12/05/bozicni-brunch
-URL:https://mkc.si/koledar/2026/12/05/bozicni-brunch
+DESCRIPTION: https://mkc.si/koledar/2026/12/3/iz-teme-prihaja-nekdo
+URL:https://mkc.si/koledar/2026/12/3/iz-teme-prihaja-nekdo
 END:VEVENT
 BEGIN:VEVENT
 UID:67aefaac879c4c96@kulturko
@@ -96,8 +51,8 @@ URL:https://mkc.si/koledar/2026/12/10/kvizkubator-vsepraznino
 END:VEVENT
 BEGIN:VEVENT
 UID:e2dc611d9cbe1432@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261211T150000
-DTEND;TZID=Europe/Ljubljana:20261211T160000
+DTSTART;TZID=Europe/Ljubljana:20261211T200000
+DTEND;TZID=Europe/Ljubljana:20261211T220000
 SUMMARY:Rock 'ma mlade 2026 #3: Štala
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2026/12/11/rock-ma-mlade-2026-stala
@@ -138,6 +93,15 @@ SUMMARY:[Delavnica 2] Not just another mug
 LOCATION:Kulturni inkubator
 DESCRIPTION: https://mkc.si/koledar/2026/12/21/delavnica-2-not-just-another-mug
 URL:https://mkc.si/koledar/2026/12/21/delavnica-2-not-just-another-mug
+END:VEVENT
+BEGIN:VEVENT
+UID:8c56069bd054a05e@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261222T190000
+DTEND;TZID=Europe/Ljubljana:20270115T150000
+SUMMARY:[RAZSTAVA] Odtisi Kreativarne
+LOCATION:Kulturni inkubator
+DESCRIPTION: https://mkc.si/koledar/2026/12/22/odtisi-kreativarne
+URL:https://mkc.si/koledar/2026/12/22/odtisi-kreativarne
 END:VEVENT
 BEGIN:VEVENT
 UID:7e6857c5b035574e@kulturko

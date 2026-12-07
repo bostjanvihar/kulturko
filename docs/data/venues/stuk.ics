@@ -5,60 +5,6 @@ X-WR-CALNAME:ŠTUK — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ccf16253c36c5e5f@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261128T190000
-DTEND;TZID=Europe/Ljubljana:20261128T210000
-SUMMARY:SHTROM || ELY OAKS / TALLBOY / REDHEDII / LEANNE b2b ALIA
-LOCATION:ŠTUK
-DESCRIPTION:SHTROM prihaja na ŠTUK! Dolgoletni dogodek se tokrat seli v Maribor\, na ŠTUK-a. V soboto\, 28. 11. 2026. Line-up: ELY OAKS DJ TALLBOY REDHEDII LEANNE B2B ALIA Lokacija: Štuk\, Maribor Datum: sobota\, 28. 11. REGULAR VSTOPNICE SO RAZPRODANE! Kontakt organizatorja: shtromslovenia@gmail.com https://vstopnice.stuk.org/izdelek/shtrom/
-URL:https://vstopnice.stuk.org/izdelek/shtrom/
-END:VEVENT
-BEGIN:VEVENT
-UID:b64dda7c931d8460@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261130T190000
-DTEND;TZID=Europe/Ljubljana:20261130T210000
-SUMMARY:ŠTUK Winterland || Prižig lučk in božično drevo
-LOCATION:ŠTUK
-DESCRIPTION:🗓️ Ponedeljek\, 30. 11. 2026 🕕 19.30 ✨ PRIŽIG PRAZNIČNIH LUČK NA ŠTUK-U 🎄 Naj se praznična pravljica začne! Kavarna in atrij ŠTUK-a bosta zasijala v prazničnih lučkah\, v atriju pa bo svoje mesto dobilo tudi božično drevo. Prinesi svoj okrasek\, obesi ga na drevo in skupaj z nami ustvari najbolj študen https://vstopnice.stuk.org/izdelek/stuk-winterland-prizig-luck-in-bozicno-drevo/
-URL:https://vstopnice.stuk.org/izdelek/stuk-winterland-prizig-luck-in-bozicno-drevo/
-END:VEVENT
-BEGIN:VEVENT
-UID:d678d4fc174ef1de@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261130T190000
-DTEND;TZID=Europe/Ljubljana:20261130T210000
-SUMMARY:Od ideje do (milijardnega) uspeha || IZA SIA LOGIN
-LOCATION:ŠTUK
-DESCRIPTION:🗓️ Ponedeljek\, 30. 11. 2026 🕕 18.00 📍 Dvorana ŠTUK (vstop prost) Pridružite se nam na večeru podjetniškega navdiha\, drznih idej in zgodb o uspehu! ŠOUM ponosno predstavlja eno najuspešnejših slovenskih podjetnic – Izo Sio Login. Iza Sia Login je skupaj s Samom Loginom soustanovila tehnološko podjetj https://vstopnice.stuk.org/izdelek/od-ideje-do-milijardnega-uspeha-iza-sia-login/
-URL:https://vstopnice.stuk.org/izdelek/od-ideje-do-milijardnega-uspeha-iza-sia-login/
-END:VEVENT
-BEGIN:VEVENT
-UID:d1c9070d7be51189@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261201T190000
-DTEND;TZID=Europe/Ljubljana:20261201T210000
-SUMMARY:Zobl žur v Mariboru || MODRIJANI & Recesija band
-LOCATION:ŠTUK
-DESCRIPTION:📅 torek\, 1. december 2026 🕘 21.00 📍 ŠTUK\, Maribor https://vstopnice.stuk.org/izdelek/zobl-zur-2026/
-URL:https://vstopnice.stuk.org/izdelek/zobl-zur-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:910e089e2294d3b5@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261202T190000
-DTEND;TZID=Europe/Ljubljana:20261202T210000
-SUMMARY:New York Night + BORZA PARTY || Mesto\, ki nikoli ne spi
-LOCATION:ŠTUK
-DESCRIPTION:📅 2. december ⏰ od 19.00 naprej Borza Party ​Kaj imata skupnega ŠTUK in New York? Ja\, v obeh se nikoli ne spi! Zato bomo kulturo in dogajanje tega živahnega mesta pripeljali kar v našo dnevno sobo. V sredo\, 2. 12. 2026\, od 19.00 dalje vas vabimo na New York Night: Mesto\, ki nikoli ne spi! 🗽 Za en ve https://vstopnice.stuk.org/izdelek/new-york-night-borza-party-mesto-ki-nikoli-ne-spi/
-URL:https://vstopnice.stuk.org/izdelek/new-york-night-borza-party-mesto-ki-nikoli-ne-spi/
-END:VEVENT
-BEGIN:VEVENT
-UID:98ae51cafde89893@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261203T190000
-DTEND;TZID=Europe/Ljubljana:20261203T210000
-SUMMARY:GPE x ADUM || Od dirkalne steze do neba
-LOCATION:ŠTUK
-DESCRIPTION:📅 Četrtek\, 3. december 2026 ⏰ 15.00–21.00 Si želiš od blizu ogledati Formula Student dirkalnike\, brezpilotna letala\, pokazati svoje dirkaške sposobnosti na simulatorju vožnje ali pa se preizkusiti v vlogi pilota? ✈️ Študentski ekipi Formula Student UNI Maribor Grand Prix Engineering (GPE) in Aeronav https://vstopnice.stuk.org/izdelek/gpe-x-adum-od-dirkalne-steze-do-neba/
-URL:https://vstopnice.stuk.org/izdelek/gpe-x-adum-od-dirkalne-steze-do-neba/
-END:VEVENT
-BEGIN:VEVENT
 UID:81a409eb1355648e@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261204T190000
 DTEND;TZID=Europe/Ljubljana:20261204T210000
@@ -77,12 +23,12 @@ DESCRIPTION:📺 TRIVIA NIGHT – RISANKE 📺 Decembrska trivia nas bo popeljal
 URL:https://vstopnice.stuk.org/izdelek/trivia-night-risanke/
 END:VEVENT
 BEGIN:VEVENT
-UID:fc7dba66e67b2d59@kulturko
+UID:a0481f40acde9434@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261208T190000
 DTEND;TZID=Europe/Ljubljana:20261208T210000
-SUMMARY:Torek v peklu || D’Kwaschen Retashy
+SUMMARY:Torek v peklu || Parkeljlauf & D’Kwaschen Retashy
 LOCATION:ŠTUK
-DESCRIPTION:👹 SKUPINE PARKLJEV\, EN MIKLAVŽ IN CEL HUDIČ NA ŠTUK-u! 8. decembra bo pred ŠTUK-om rožljalo\, ropotalo in smrdelo po peklu! 🔥 Za red bo skrbel Miklavž\, za nered šest skupin parkljev\, za čago pa D’Kwaschen Retashy! 🎺 Da ne bo vse samo peklensko\, bomo poskrbeli še za palačinke in kuhano vino. 📅 TOREK\,  https://vstopnice.stuk.org/izdelek/torek-v-peklu-dkwaschen-retashy/
+DESCRIPTION:👹 SKUPINE PARKLJEV\, EN MIKLAVŽ IN CEL HUDIČ NA ŠTUK-u! 8. decembra bo pred ŠTUK-om rožljalo\, ropotalo in smrdelo po peklu! 🔥 16.00: začetek dogajanja s palačinkami\, praznično ponudbo pijače in DJ-em 17.30 – 18.30: PARKELJLAUF obhod parkelj skupin 18.30 – 21.00: praznična ponudba na stojnicah in druž https://vstopnice.stuk.org/izdelek/torek-v-peklu-dkwaschen-retashy/
 URL:https://vstopnice.stuk.org/izdelek/torek-v-peklu-dkwaschen-retashy/
 END:VEVENT
 BEGIN:VEVENT
@@ -140,6 +86,15 @@ DESCRIPTION:🚗 ODŠTUKANI VIKENDI: YU-GO KOLEKTIV! 📼 Kasetofon na glas\, š
 URL:https://vstopnice.stuk.org/izdelek/yu-go-kolektiv/
 END:VEVENT
 BEGIN:VEVENT
+UID:91cee1c716b8e3d0@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261219T190000
+DTEND;TZID=Europe/Ljubljana:20261219T210000
+SUMMARY:EMKEJ in Muzičari
+LOCATION:ŠTUK
+DESCRIPTION:📅 SOBOTA\, 19. DECEMBER | ŠTUK 🕕 21.00 EMKEJ IN MUZIČARI @ ŠTUK 19.12.2026 WARM UP: WUDISBAN 3.0 DJ: MRIGO Emkej in Muzičari je koncertni projekt mariborskega raperja Marka Kocjana (Emkeja) in njegove spremljevalne glasbene zasedbe\, ki njegove hip-hop skladbe izvaja v živo z instrumenti. Kavarna ŠTUK https://vstopnice.stuk.org/izdelek/emkej-in-muzicari/
+URL:https://vstopnice.stuk.org/izdelek/emkej-in-muzicari/
+END:VEVENT
+BEGIN:VEVENT
 UID:dc7f73e447412a20@kulturko
 DTSTART;TZID=Europe/Ljubljana:20261225T190000
 DTEND;TZID=Europe/Ljubljana:20261225T210000
@@ -147,6 +102,15 @@ SUMMARY:DEMM || Punk Christmas
 LOCATION:ŠTUK
 DESCRIPTION:📅 PETEK\, 25. DECEMBER | ŠTUK Dovolj je generičnega prazničnega kiča – DEMM 25. 12. na Štuku s svojim pussy punk božičem! DEMM bodo letošnji božič praznovali na Štuku. Siti neizvirnih in dolgočasnih (pred)prazničnih programov ter praznovanj so\, tako kot že kdaj prej\, vzeli stvari v svoje roke in se o https://vstopnice.stuk.org/izdelek/demm-punk-christmas/
 URL:https://vstopnice.stuk.org/izdelek/demm-punk-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:7fbe6fb8a39895e4@kulturko
+DTSTART;TZID=Europe/Ljubljana:20261226T190000
+DTEND;TZID=Europe/Ljubljana:20261226T210000
+SUMMARY:ŠTUK Winterland || 2026
+LOCATION:ŠTUK
+DESCRIPTION:🗓️ 30. 11. – 26. 12. 2026 ✨ Dobrodošli doma. 🎄 Letošnja pravljica na ŠTUKu zajema kar 18 različnih dogodkov. ✨ Torej več kot 18 razlogov\, da se srečamo v dnevni sobi. https://vstopnice.stuk.org/izdelek/stuk-winterland/
+URL:https://vstopnice.stuk.org/izdelek/stuk-winterland/
 END:VEVENT
 BEGIN:VEVENT
 UID:618666af8c25252b@kulturko

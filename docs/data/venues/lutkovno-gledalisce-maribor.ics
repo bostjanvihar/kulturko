@@ -5,27 +5,9 @@ X-WR-CALNAME:Lutkovno gledališče Maribor — dogodki
 X-WR-TIMEZONE:Europe/Ljubljana
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:3ec9caff27955318@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261203T160000
-DTEND;TZID=Europe/Ljubljana:20261203T180000
-SUMMARY:Lutka na rentgenu
-LOCATION:Lutkovno gledališče Maribor
-DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
-URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
-END:VEVENT
-BEGIN:VEVENT
-UID:880275d8e6061a64@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261204T160000
-DTEND;TZID=Europe/Ljubljana:20261204T180000
-SUMMARY:Lutka na rentgenu
-LOCATION:Lutkovno gledališče Maribor
-DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
-URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
-END:VEVENT
-BEGIN:VEVENT
 UID:8ba976ec1b4a4648@kulturko
-DTSTART;TZID=Europe/Ljubljana:20261205T090000
-DTEND;TZID=Europe/Ljubljana:20261205T110000
+DTSTART;TZID=Europe/Ljubljana:20261205T160000
+DTEND;TZID=Europe/Ljubljana:20261205T180000
 SUMMARY:Lutka na rentgenu
 LOCATION:Lutkovno gledališče Maribor
 DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
@@ -75,15 +57,6 @@ SUMMARY:Lutka na rentgenu
 LOCATION:Lutkovno gledališče Maribor
 DESCRIPTION: https://www.minoriti.si/dogodki/lutkanarentgenu-37818
 URL:https://www.minoriti.si/dogodki/lutkanarentgenu-37818
-END:VEVENT
-BEGIN:VEVENT
-UID:a581e99e4c8b0d25@kulturko
-DTSTART;TZID=Europe/Ljubljana:20270105T100000
-DTEND;TZID=Europe/Ljubljana:20270105T120000
-SUMMARY:Čarobne sence in lutkovna rokodelnica
-LOCATION:Lutkovno gledališče Maribor
-DESCRIPTION:V programu Kulturnega dnevnika Lutkovno gledališče Maribor sodeluje na področju uprizoritvenih umetnosti z izvedbo kulturnega programa v Minoritski cerkvi in sicer s predstavitvijo senčnih gledališč doma in po svetu: Čarobne sence. V senčnem gledališču nastopajo sence. Tiste\, ki jih mečejo senčne lu https://nd-mb.si/dogodek/carobne-sence-in-lutkovna-rokodelnica-2/
-URL:https://nd-mb.si/dogodek/carobne-sence-in-lutkovna-rokodelnica-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:164cf4c4f1ee5914@kulturko
